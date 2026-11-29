@@ -241,59 +241,59 @@
    "hash": "42a27ff81e0722c39170974d302bab90b5992e84",
    "at": "2026-11-28",
    "source": "github-actions"
+  },
+  "https://hurfi.com/insights/choosing-an-export-marketing-agency/": {
+   "hash": "d056f9819a5d7a8b64390167a336aaa050a8a4de",
+   "at": "2026-11-29",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/cnc-machining-quote-comparison/": {
+   "hash": "3750274a10190b72c2a2206334352f6fa69de0f8",
+   "at": "2026-11-29",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/commercial-energy-storage-procurement/": {
+   "hash": "9abb778941afed6b2b70216c648f797f6c1f6b24",
+   "at": "2026-11-29",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/export-website-speed-for-overseas-buyers/": {
+   "hash": "0b038fc9608307fd18b2e31af7be887d2fedb2f2",
+   "at": "2026-11-29",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/factory-website-trust-signals/": {
+   "hash": "ee41d9720868aa6d601e31b8662a109a9648311f",
+   "at": "2026-11-29",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/google-ads-for-exporters/": {
+   "hash": "6f8a2cbe2c7e51751a067cd0ff74ec04c7bbe338",
+   "at": "2026-11-29",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/incoterms-2020-explained/": {
+   "hash": "20297627f044864ea34a4a5f39d4abf6da2f38eb",
+   "at": "2026-11-29",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/industrial-product-page-seo/": {
+   "hash": "9156a383918da5d907a7880c8c05f4b54ffaf296",
+   "at": "2026-11-29",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/international-seo-checklist-for-exporters/": {
+   "hash": "8897afd6b8b5f33782c1d3c327aa350b0f6d590b",
+   "at": "2026-11-29",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/linkedin-for-factory-export-sales/": {
+   "hash": "09dd8557ec508cb2c5fcf3971e26ea915f9fab25",
+   "at": "2026-11-29",
+   "source": "github-actions"
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/insights/choosing-an-export-marketing-agency/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/cnc-machining-quote-comparison/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/commercial-energy-storage-procurement/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/export-website-speed-for-overseas-buyers/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/factory-website-trust-signals/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/google-ads-for-exporters/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/incoterms-2020-explained/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/industrial-product-page-seo/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/international-seo-checklist-for-exporters/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/linkedin-for-factory-export-sales/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
   {
    "url": "https://hurfi.com/insights/manufacturer-website-rfq-checklist/",
    "reason": "new",
@@ -682,7 +682,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-11-28",
+ "quotaUsedUpOn": "2026-11-29",
  "runs": [
   {
    "date": "2026-11-24",
@@ -733,17 +733,27 @@
    "remain": 0,
    "stillQueued": 87,
    "calls": 1
+  },
+  {
+   "date": "2026-11-29",
+   "queued": 87,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 77,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-11-28T08:59:19.979Z",
-  "date": "2026-11-28",
-  "queued": 97,
+  "at": "2026-11-29T08:55:14.101Z",
+  "date": "2026-11-29",
+  "queued": 87,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 87,
+  "stillQueued": 77,
   "calls": 1
  }
 }
