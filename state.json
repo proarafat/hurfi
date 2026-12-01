@@ -291,59 +291,59 @@
    "hash": "09dd8557ec508cb2c5fcf3971e26ea915f9fab25",
    "at": "2026-11-29",
    "source": "github-actions"
+  },
+  "https://hurfi.com/insights/manufacturer-website-rfq-checklist/": {
+   "hash": "e601705b9f080f8b4167513f98d66e2d3d28c2fe",
+   "at": "2026-12-02",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/": {
+   "hash": "000981d4272a383a841ac67cde0b965d248ce4a6",
+   "at": "2026-12-02",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/overseas-buyer-inquiries/": {
+   "hash": "3b41aacad83ba0590e5cb73e4d831b212bc86a97",
+   "at": "2026-12-02",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/pdf-catalogue-to-product-pages/": {
+   "hash": "77a712d15b59b493c73f2d9e6befd699a19db8ed",
+   "at": "2026-12-02",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/shipping-logistics-page-for-exporters/": {
+   "hash": "368c9de08081fd866870bfb3ae352b12fc20203d",
+   "at": "2026-12-02",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/standing-out-in-an-industrial-cluster/": {
+   "hash": "5c443eca3c27d201a3dd13eb9ee4ea7c673a8094",
+   "at": "2026-12-02",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/": {
+   "hash": "1cc037fb52007d5404738adae4f5606a72aaffdb",
+   "at": "2026-12-02",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/what-is-an-oem-manufacturer/": {
+   "hash": "6cff1ab63ebaf5aba6361e5110e620e88ba4f4d8",
+   "at": "2026-12-02",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/what-is-international-seo/": {
+   "hash": "8bc2364516f3382b662ddf0bbfb7dfefed313ee7",
+   "at": "2026-12-02",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/": {
+   "hash": "f1da489274bdd005a7acb62f0c00f64dbed37771",
+   "at": "2026-12-02",
+   "source": "github-actions"
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/insights/manufacturer-website-rfq-checklist/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/overseas-buyer-inquiries/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/pdf-catalogue-to-product-pages/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/shipping-logistics-page-for-exporters/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/standing-out-in-an-industrial-cluster/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/what-is-an-oem-manufacturer/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/insights/what-is-international-seo/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
   {
    "url": "https://hurfi.com/locations/china/",
    "reason": "new",
@@ -682,7 +682,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-11-30",
+ "quotaUsedUpOn": "2026-12-02",
  "runs": [
   {
    "date": "2026-11-24",
@@ -753,17 +753,27 @@
    "remain": null,
    "stillQueued": 77,
    "calls": 4
+  },
+  {
+   "date": "2026-12-02",
+   "queued": 77,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 67,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-11-30T10:00:36.072Z",
-  "date": "2026-11-30",
+  "at": "2026-12-01T17:34:54.565Z",
+  "date": "2026-12-02",
   "queued": 77,
-  "posted": 0,
-  "accepted": 0,
+  "posted": 10,
+  "accepted": 10,
   "rejected": 0,
-  "remain": null,
-  "stillQueued": 77,
-  "calls": 4
+  "remain": 0,
+  "stillQueued": 67,
+  "calls": 1
  }
 }
