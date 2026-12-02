@@ -341,59 +341,59 @@
    "hash": "f1da489274bdd005a7acb62f0c00f64dbed37771",
    "at": "2026-12-02",
    "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/": {
+   "hash": "8abaacfc5fc07ce1d67940ec84c2d7aab537e5dd",
+   "at": "2026-12-03",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/anhui/": {
+   "hash": "302fcff89a158adc5a39d833926ece72e41d4afc",
+   "at": "2026-12-03",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/beijing/": {
+   "hash": "a948a61609dfbe295cfc46ed7ded8a1d1259480d",
+   "at": "2026-12-03",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/changsha/": {
+   "hash": "83a2cf9f245a52e5205ddd87149275be45a94650",
+   "at": "2026-12-03",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/changzhou/": {
+   "hash": "8bf318190bd337720bfb797d153975181c5dbefd",
+   "at": "2026-12-03",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/chengdu/": {
+   "hash": "9d792603c0685183c9d598137c4ef2048db936f1",
+   "at": "2026-12-03",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/chongqing/": {
+   "hash": "ecc7210f7910c051257fa05d41b06c576e0f660f",
+   "at": "2026-12-03",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/dalian/": {
+   "hash": "dac87f964444ad22f02e3bbad17643c27587c569",
+   "at": "2026-12-03",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/dongguan/": {
+   "hash": "ce6dd2a8be279a96395c8b1a0b3e92e944595c26",
+   "at": "2026-12-03",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/foshan/": {
+   "hash": "aaeb30d5e21421a594b99b8c9bef0d03ac354452",
+   "at": "2026-12-03",
+   "source": "github-actions"
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/locations/china/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/anhui/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/beijing/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/changsha/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/changzhou/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/chengdu/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/chongqing/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/dalian/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/dongguan/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/foshan/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
   {
    "url": "https://hurfi.com/locations/china/fujian/",
    "reason": "new",
@@ -682,7 +682,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-02",
+ "quotaUsedUpOn": "2026-12-03",
  "runs": [
   {
    "date": "2026-11-24",
@@ -763,17 +763,27 @@
    "remain": 0,
    "stillQueued": 67,
    "calls": 1
+  },
+  {
+   "date": "2026-12-03",
+   "queued": 67,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 57,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-01T17:34:54.565Z",
-  "date": "2026-12-02",
-  "queued": 77,
+  "at": "2026-12-02T22:53:45.112Z",
+  "date": "2026-12-03",
+  "queued": 67,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 67,
+  "stillQueued": 57,
   "calls": 1
  }
 }
