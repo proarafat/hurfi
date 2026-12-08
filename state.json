@@ -591,59 +591,59 @@
    "hash": "7d977cd7613c02b9053d7f54a8a2817440dc1df9",
    "at": "2026-12-07",
    "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/zhongshan/": {
+   "hash": "7bea3053d747576f060f2080c9e950f760998c33",
+   "at": "2026-12-08",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/locations/china/zhuhai/": {
+   "hash": "5a953b401728824a879360e6b0535e89fe3bf061",
+   "at": "2026-12-08",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/privacy-policy/": {
+   "hash": "f540c59d5a972e0169d61bb48ac57baf3e37d871",
+   "at": "2026-12-08",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/projects/": {
+   "hash": "2de140e5da9c630b0d2b517690d0043f732c2174",
+   "at": "2026-12-08",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/refund-policy/": {
+   "hash": "666e70cd0be92d2d28103530ed9e34b0ba6e85a3",
+   "at": "2026-12-08",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/seo-agency-guangzhou/": {
+   "hash": "cdf94511546295c9b4c719c46ddb55a36290da68",
+   "at": "2026-12-08",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/seo-agency-shenzhen/": {
+   "hash": "ff7b9adcbda99a7d161e7b85a8c21ff220a36cd5",
+   "at": "2026-12-08",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/services/": {
+   "hash": "fd37d4d1a7b449f64775ca3dcde910682d3efc45",
+   "at": "2026-12-08",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/services/digital-marketing/": {
+   "hash": "f34416778effe92fc88748b75cfb900973fbd185",
+   "at": "2026-12-08",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/services/seo/": {
+   "hash": "8841db702904c259e3e3abce98cfada70bb19ef0",
+   "at": "2026-12-08",
+   "source": "github-actions"
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/locations/china/zhongshan/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/zhuhai/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/privacy-policy/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/projects/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/refund-policy/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/seo-agency-guangzhou/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/seo-agency-shenzhen/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/services/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/services/digital-marketing/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/services/seo/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
   {
    "url": "https://hurfi.com/services/social-media-management/",
    "reason": "new",
@@ -682,7 +682,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-07",
+ "quotaUsedUpOn": "2026-12-08",
  "runs": [
   {
    "date": "2026-11-24",
@@ -813,17 +813,27 @@
    "remain": 0,
    "stillQueued": 17,
    "calls": 1
+  },
+  {
+   "date": "2026-12-08",
+   "queued": 17,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 7,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-07T10:00:13.255Z",
-  "date": "2026-12-07",
-  "queued": 27,
+  "at": "2026-12-08T11:57:27.828Z",
+  "date": "2026-12-08",
+  "queued": 17,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 17,
+  "stillQueued": 7,
   "calls": 1
  }
 }
