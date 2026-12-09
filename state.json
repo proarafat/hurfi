@@ -641,45 +641,44 @@
    "hash": "8841db702904c259e3e3abce98cfada70bb19ef0",
    "at": "2026-12-08",
    "source": "github-actions"
+  },
+  "https://hurfi.com/services/social-media-management/": {
+   "hash": "5414f6695e25c686d14b64a075e9757525b01023",
+   "at": "2026-12-09",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/services/website-development/": {
+   "hash": "f9f4d33332933f0badf85dc83dd625e5e2c6dfde",
+   "at": "2026-12-09",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/social-media-management-agency-guangzhou/": {
+   "hash": "7be5ee2bc49bd7a560cc8560295501d2a90fb097",
+   "at": "2026-12-09",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/social-media-management-agency-shenzhen/": {
+   "hash": "39071f85ad302bbcaed1548450411ca4acbcff72",
+   "at": "2026-12-09",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/terms/": {
+   "hash": "39cf7c4711f29230627b4cda9d6bee607869ef69",
+   "at": "2026-12-09",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/website-development-agency-guangzhou/": {
+   "hash": "718e89f409d18a85f25c70b3c1bb80807291cab8",
+   "at": "2026-12-09",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/website-development-agency-shenzhen/": {
+   "hash": "bdff398675e45701da2cf5f68747ee54c15b1285",
+   "at": "2026-12-09",
+   "source": "github-actions"
   }
  },
- "pending": [
-  {
-   "url": "https://hurfi.com/services/social-media-management/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/services/website-development/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/social-media-management-agency-guangzhou/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/social-media-management-agency-shenzhen/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/terms/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/website-development-agency-guangzhou/",
-   "reason": "new",
-   "since": "2026-11-24"
-  },
-  {
-   "url": "https://hurfi.com/website-development-agency-shenzhen/",
-   "reason": "new",
-   "since": "2026-11-24"
-  }
- ],
+ "pending": [],
  "rejected": {},
  "dailyQuota": 10,
  "quotaUsedUpOn": "2026-12-08",
@@ -823,17 +822,27 @@
    "remain": 0,
    "stillQueued": 7,
    "calls": 1
+  },
+  {
+   "date": "2026-12-09",
+   "queued": 7,
+   "posted": 7,
+   "accepted": 7,
+   "rejected": 0,
+   "remain": 3,
+   "stillQueued": 0,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-08T11:57:27.828Z",
-  "date": "2026-12-08",
-  "queued": 17,
-  "posted": 10,
-  "accepted": 10,
+  "at": "2026-12-09T12:59:59.315Z",
+  "date": "2026-12-09",
+  "queued": 7,
+  "posted": 7,
+  "accepted": 7,
   "rejected": 0,
-  "remain": 0,
-  "stillQueued": 7,
+  "remain": 3,
+  "stillQueued": 0,
   "calls": 1
  }
 }
