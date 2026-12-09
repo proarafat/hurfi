@@ -1,4 +1,4 @@
-/* Hurfi — base structure styles (full visual design later) */
+/* Hurfi Global — base structure styles (full visual design later) */
 :root {
   --brand: #0076F7;
   --brand-dark: #0056b8;
@@ -2968,7 +2968,7 @@ html[lang="zh-CN"] body {
   }
 }
 
-/* —— Hurfi services / growth system —— */
+/* —— Hurfi Global services / growth system —— */
 .hurfi-services-section {
   position: relative;
   overflow: hidden;
@@ -3400,7 +3400,7 @@ html[lang="zh-CN"] body {
   border-top: none;
 }
 
-/* —— Why Hurfi / value proposition —— */
+/* —— Why Hurfi Global / value proposition —— */
 .why-hurfi-section {
   position: relative;
   overflow: hidden;

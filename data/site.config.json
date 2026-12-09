@@ -1,9 +1,9 @@
 {
   "siteUrl": "https://hurfi.com",
-  "name": "Hurfi",
-  "legalName": "Hurfi",
+  "name": "Hurfi Global",
+  "legalName": "Hurfi Global", "alternateName": "Hurfi",
   "tagline": "Global Growth Partner for Chinese Manufacturers",
-  "description": "Hurfi helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
+  "description": "Hurfi Global helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
   "email": "yasir@hurfi.com",
   "phone": "",
   "brandColor": "#0076F7",
@@ -49,23 +49,23 @@
   "pages": [
     {
       "path": "/",
-      "title": "Hurfi | Global Growth Partner for Chinese Manufacturers",
-      "description": "Hurfi helps Chinese manufacturers and B2B exporters win more international buyers through websites, SEO, digital marketing, and brand positioning.",
+      "title": "Hurfi Global | Global Growth Partner for Chinese Manufacturers",
+      "description": "Hurfi Global helps Chinese manufacturers and B2B exporters win more international buyers through websites, SEO, digital marketing, and brand positioning.",
       "changefreq": "weekly",
       "priority": 1.0,
       "type": "home"
     },
     {
       "path": "/about/",
-      "title": "About Hurfi | B2B Growth Partner for Chinese Companies",
-      "description": "Hurfi is a digital growth partner helping Chinese manufacturers, suppliers, exporters, and B2B companies create strong online identities.",
+      "title": "About Hurfi Global | B2B Growth Partner for Chinese Companies",
+      "description": "Hurfi Global is a digital growth partner helping Chinese manufacturers, suppliers, exporters, and B2B companies create strong online identities.",
       "changefreq": "monthly",
       "priority": 0.8,
       "type": "about"
     },
     {
       "path": "/services/",
-      "title": "Services | Hurfi — Digital Growth for Chinese B2B Companies",
+      "title": "Services | Hurfi Global — Digital Growth for Chinese B2B Companies",
       "description": "Website development, SEO, digital marketing, and social media management for Chinese manufacturers, suppliers, and B2B companies.",
       "changefreq": "weekly",
       "priority": 0.9,
@@ -73,7 +73,7 @@
     },
     {
       "path": "/services/website-development/",
-      "title": "Website Development | Hurfi",
+      "title": "Website Development | Hurfi Global",
       "description": "B2B website design and development for Chinese manufacturers, suppliers, and corporate brands.",
       "changefreq": "monthly",
       "priority": 0.8,
@@ -81,7 +81,7 @@
     },
     {
       "path": "/services/seo/",
-      "title": "SEO | Hurfi",
+      "title": "SEO | Hurfi Global",
       "description": "SEO services for Chinese manufacturers and suppliers — technical, on-page, local, and international SEO.",
       "changefreq": "monthly",
       "priority": 0.8,
@@ -89,7 +89,7 @@
     },
     {
       "path": "/services/digital-marketing/",
-      "title": "Digital Marketing | Hurfi",
+      "title": "Digital Marketing | Hurfi Global",
       "description": "Digital marketing and lead generation for Chinese manufacturers, suppliers, and B2B companies.",
       "changefreq": "monthly",
       "priority": 0.8,
@@ -97,7 +97,7 @@
     },
     {
       "path": "/services/social-media-management/",
-      "title": "Social Media Management | Hurfi",
+      "title": "Social Media Management | Hurfi Global",
       "description": "Social media management for Chinese manufacturers and suppliers — content, LinkedIn, and brand storytelling.",
       "changefreq": "monthly",
       "priority": 0.85,
@@ -105,7 +105,7 @@
     },
     {
       "path": "/projects/",
-      "title": "Projects | Hurfi",
+      "title": "Projects | Hurfi Global",
       "description": "Selected digital projects for Chinese manufacturers, suppliers, and B2B companies.",
       "changefreq": "weekly",
       "priority": 0.7,
@@ -113,7 +113,7 @@
     },
     {
       "path": "/industries/",
-      "title": "Industries | Hurfi",
+      "title": "Industries | Hurfi Global",
       "description": "Digital growth for Chinese manufacturers, industrial suppliers, electronics, machinery, textile, and export businesses.",
       "changefreq": "weekly",
       "priority": 0.85,
@@ -121,7 +121,7 @@
     },
     {
       "path": "/locations/",
-      "title": "Locations | Hurfi — Digital Marketing for Chinese Markets",
+      "title": "Locations | Hurfi Global — Digital Marketing for Chinese Markets",
       "description": "Location-focused digital growth pages for Chinese manufacturers and suppliers in China and key global markets.",
       "changefreq": "monthly",
       "priority": 0.7,
@@ -129,8 +129,8 @@
     },
     {
       "path": "/locations/china/",
-      "title": "Digital Marketing for Chinese Manufacturers | Hurfi China",
-      "description": "Hurfi helps Chinese manufacturers and suppliers in China build global digital presence with websites, SEO, marketing, and social media.",
+      "title": "Digital Marketing for Chinese Manufacturers | Hurfi Global China",
+      "description": "Hurfi Global helps Chinese manufacturers and suppliers in China build global digital presence with websites, SEO, marketing, and social media.",
       "changefreq": "monthly",
       "priority": 0.85,
       "type": "location",
@@ -141,24 +141,24 @@
     },
     {
       "path": "/contact/",
-      "title": "Contact Us | Hurfi",
-      "description": "Contact Hurfi — B2B growth partner for Chinese manufacturers, suppliers, and exporters.",
+      "title": "Contact Us | Hurfi Global",
+      "description": "Contact Hurfi Global — B2B growth partner for Chinese manufacturers, suppliers, and exporters.",
       "changefreq": "yearly",
       "priority": 0.6,
       "type": "contact"
     },
     {
       "path": "/book-consultation/",
-      "title": "Book a Consultation | Hurfi",
-      "description": "Book a free consultation with Hurfi — strategy call for Chinese manufacturers, suppliers, and B2B companies.",
+      "title": "Book a Consultation | Hurfi Global",
+      "description": "Book a free consultation with Hurfi Global — strategy call for Chinese manufacturers, suppliers, and B2B companies.",
       "changefreq": "yearly",
       "priority": 0.9,
       "type": "conversion"
     },
     {
       "path": "/thank-you/",
-      "title": "Thank You | Hurfi",
-      "description": "Thanks for contacting Hurfi. We’ll get back to you soon.",
+      "title": "Thank You | Hurfi Global",
+      "description": "Thanks for contacting Hurfi Global. We’ll get back to you soon.",
       "changefreq": "yearly",
       "priority": 0.2,
       "type": "utility",
@@ -171,7 +171,7 @@
       "answer": "Yes. You get a clear review of your digital presence and the next steps."
     },
     {
-      "question": "What does Hurfi actually do?",
+      "question": "What does Hurfi Global actually do?",
       "answer": "Buyer-ready websites, international SEO, digital campaigns, and social for Chinese manufacturers, suppliers, and exporters."
     },
     {
@@ -184,7 +184,7 @@
     },
     {
       "question": "How is this different from a general agency?",
-      "answer": "Hurfi stays on manufacturer positioning, search, and the path from a visit to an inquiry. Not one-off creative."
+      "answer": "Hurfi Global stays on manufacturer positioning, search, and the path from a visit to an inquiry. Not one-off creative."
     }
   ],
   "services": [

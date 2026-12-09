@@ -1,4 +1,4 @@
-/* Hurfi — styles for generated pages (city guides, insights, zh, enriched sectors).
+/* Hurfi Global — styles for generated pages (city guides, insights, zh, enriched sectors).
    Loaded after style.css; reuses its tokens and dark surfaces. Prefix: hx- */
 body .about-hero.hx-hero h1 {
   max-width: 19ch;
@@ -169,7 +169,7 @@ html[lang^="zh"] body .about-hero.hx-hero h1 { font-family: var(--font-sans); fo
 .hx-cta-row .btn.btn-outline:hover,
 .hx-cta-band .btn.btn-outline:hover { background: rgba(125, 186, 255, 0.12) !important; }
 
-/* Hurfi's own social posts strip */
+/* Hurfi Global's own social posts strip */
 .hx-post-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0; }
 .hx-post { margin: 0; border-radius: 14px; overflow: hidden; border: 1px solid rgba(125, 186, 255, 0.25); background: #0b1630; }
 .hx-post img { display: block; width: 100%; height: auto; }
@@ -182,7 +182,7 @@ html[lang^="zh"] body .about-hero.hx-hero h1 { font-family: var(--font-sans); fo
 .hx-provguide { margin: 0.6rem 0; }
 .hx-prose p a, .hx-prose li a { text-decoration: underline; text-underline-offset: 2px; }
 .hx-post-note a { text-decoration: underline; text-underline-offset: 2px; }
-/* single Hurfi post beside its explanation (industry pages) */
+/* single Hurfi Global post beside its explanation (industry pages) */
 .hx-post-single { display: grid; grid-template-columns: minmax(0, 240px) 1fr; gap: 1.5rem; align-items: center; margin: 1rem auto; max-width: 760px; }
 .hx-post-single p { margin: 0 0 0.8rem; }
 @media (max-width: 620px) { .hx-post-single { grid-template-columns: 1fr; } .hx-post-single .hx-post { max-width: 280px; margin: 0 auto; } }

@@ -213,7 +213,7 @@
 .wd-tags li { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.32rem 0.7rem; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px; background: rgba(255, 255, 255, 0.04); color: #dce7f6; font-size: 0.8rem; font-weight: 600; }
 .wd-tags .wd-ic { width: 15px; height: 15px; color: #4ade80; }
 
-/* why Hurfi */
+/* why Hurfi Global */
 .wd-card--host { background: linear-gradient(135deg, rgba(103, 61, 230, 0.2), rgba(0, 118, 247, 0.1) 60%, var(--wd-card)); border-color: rgba(165, 148, 255, 0.28); }
 .wd-host-badge { display: inline-block; }
 .wd-host-badge img { display: block; height: 52px; width: auto; }

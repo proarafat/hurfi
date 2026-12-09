@@ -1,4 +1,4 @@
-# Hurfi — pages are static HTML. Googlebot, Bingbot, and other unnamed crawlers use the * group.
+# Hurfi Global — pages are static HTML. Googlebot, Bingbot, and other unnamed crawlers use the * group.
 User-agent: *
 Allow: /
 Disallow: /thank-you/

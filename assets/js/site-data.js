@@ -2,9 +2,9 @@
 window.HURFI_SITE = {
   "generatedAt": "2026-08-15T11:50:29.180Z",
   "siteUrl": "https://hurfi.com",
-  "name": "Hurfi",
+  "name": "Hurfi Global",
   "tagline": "Global Growth Partner for Chinese Manufacturers",
-  "description": "Hurfi helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
+  "description": "Hurfi Global helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
   "email": "yasir@hurfi.com",
   "brandColor": "#0076F7",
   "ogImage": "/assets/img/og-default.svg",
@@ -248,23 +248,23 @@ window.HURFI_SITE = {
   "pages": [
     {
       "path": "/",
-      "title": "Hurfi | Global Growth Partner for Chinese Manufacturers",
-      "description": "Hurfi helps Chinese manufacturers and B2B exporters win more international buyers through websites, SEO, digital marketing, and brand positioning.",
+      "title": "Hurfi Global | Global Growth Partner for Chinese Manufacturers",
+      "description": "Hurfi Global helps Chinese manufacturers and B2B exporters win more international buyers through websites, SEO, digital marketing, and brand positioning.",
       "type": "home",
       "geo": null,
       "noindex": false
     },
     {
       "path": "/about/",
-      "title": "About Hurfi | B2B Growth Partner for Chinese Companies",
-      "description": "Hurfi is a digital growth partner helping Chinese manufacturers, suppliers, exporters, and B2B companies create strong online identities.",
+      "title": "About Hurfi Global | B2B Growth Partner for Chinese Companies",
+      "description": "Hurfi Global is a digital growth partner helping Chinese manufacturers, suppliers, exporters, and B2B companies create strong online identities.",
       "type": "about",
       "geo": null,
       "noindex": false
     },
     {
       "path": "/services/",
-      "title": "Services | Hurfi — Digital Growth for Chinese B2B Companies",
+      "title": "Services | Hurfi Global — Digital Growth for Chinese B2B Companies",
       "description": "Website development, SEO, digital marketing, and social media management for Chinese manufacturers, suppliers, and B2B companies.",
       "type": "services",
       "geo": null,
@@ -272,7 +272,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/services/website-development/",
-      "title": "Website Development | Hurfi",
+      "title": "Website Development | Hurfi Global",
       "description": "B2B website design and development for Chinese manufacturers, suppliers, and corporate brands.",
       "type": "service",
       "geo": null,
@@ -280,7 +280,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/services/seo/",
-      "title": "SEO | Hurfi",
+      "title": "SEO | Hurfi Global",
       "description": "SEO services for Chinese manufacturers and suppliers — technical, on-page, local, and international SEO.",
       "type": "service",
       "geo": null,
@@ -288,7 +288,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/services/digital-marketing/",
-      "title": "Digital Marketing | Hurfi",
+      "title": "Digital Marketing | Hurfi Global",
       "description": "Digital marketing and lead generation for Chinese manufacturers, suppliers, and B2B companies.",
       "type": "service",
       "geo": null,
@@ -296,7 +296,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/services/social-media-management/",
-      "title": "Social Media Management | Hurfi",
+      "title": "Social Media Management | Hurfi Global",
       "description": "Social media management for Chinese manufacturers and suppliers — content, LinkedIn, and brand storytelling.",
       "type": "service",
       "geo": null,
@@ -304,7 +304,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/projects/",
-      "title": "Projects | B2B Websites & SEO for Manufacturers | Hurfi",
+      "title": "Projects | B2B Websites & SEO for Manufacturers | Hurfi Global",
       "description": "Selected digital projects for Chinese manufacturers, suppliers, and B2B companies.",
       "type": "projects",
       "geo": null,
@@ -312,7 +312,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/",
-      "title": "Industries We Serve | Manufacturing & B2B Growth — Hurfi",
+      "title": "Industries We Serve | Manufacturing & B2B Growth — Hurfi Global",
       "description": "Digital growth for manufacturers and B2B suppliers — websites, search, positioning, and lead generation, with China-side coordination.",
       "type": "industries",
       "geo": null,
@@ -320,7 +320,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/industrial-automation-robotics/",
-      "title": "Industrial Automation & Robotics | Hurfi",
+      "title": "Industrial Automation & Robotics | Hurfi Global",
       "description": "Digital growth for Industrial Automation & Robotics manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -328,7 +328,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/electronics-semiconductor/",
-      "title": "Electronics & Semiconductor | Hurfi",
+      "title": "Electronics & Semiconductor | Hurfi Global",
       "description": "Digital growth for Electronics & Semiconductor manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -336,7 +336,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/ev-e-mobility/",
-      "title": "EV & E-Mobility | Hurfi",
+      "title": "EV & E-Mobility | Hurfi Global",
       "description": "Digital growth for EV & E-Mobility manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -344,7 +344,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/battery-energy-storage/",
-      "title": "Battery & Energy Storage | Hurfi",
+      "title": "Battery & Energy Storage | Hurfi Global",
       "description": "Digital growth for Battery & Energy Storage manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -352,7 +352,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/power-grid-electrical-equipment/",
-      "title": "Power Grid & Electrical Equipment | Hurfi",
+      "title": "Power Grid & Electrical Equipment | Hurfi Global",
       "description": "Digital growth for Power Grid & Electrical Equipment manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -360,7 +360,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/medical-devices-diagnostics/",
-      "title": "Medical Devices & Diagnostics | Hurfi",
+      "title": "Medical Devices & Diagnostics | Hurfi Global",
       "description": "Digital growth for Medical Devices & Diagnostics manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -368,7 +368,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/laboratory-scientific-equipment/",
-      "title": "Laboratory & Scientific Equipment | Hurfi",
+      "title": "Laboratory & Scientific Equipment | Hurfi Global",
       "description": "Digital growth for Laboratory & Scientific Equipment manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -376,7 +376,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/industrial-machinery-cnc/",
-      "title": "Industrial Machinery & CNC | Hurfi",
+      "title": "Industrial Machinery & CNC | Hurfi Global",
       "description": "Digital growth for Industrial Machinery & CNC manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -384,7 +384,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/industrial-software-data/",
-      "title": "Industrial Software & Data | Hurfi",
+      "title": "Industrial Software & Data | Hurfi Global",
       "description": "Digital growth for Industrial Software & Data manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -392,7 +392,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/data-centers-digital-infrastructure/",
-      "title": "Data Centers & Digital Infrastructure | Hurfi",
+      "title": "Data Centers & Digital Infrastructure | Hurfi Global",
       "description": "Digital growth for Data Centers & Digital Infrastructure manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -400,7 +400,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/optics-photonics/",
-      "title": "Optics & Photonics | Hurfi",
+      "title": "Optics & Photonics | Hurfi Global",
       "description": "Digital growth for Optics & Photonics manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -408,7 +408,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/pharma-bioprocess-manufacturing/",
-      "title": "Pharma & Bioprocess Manufacturing | Hurfi",
+      "title": "Pharma & Bioprocess Manufacturing | Hurfi Global",
       "description": "Digital growth for Pharma & Bioprocess Manufacturing manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -416,7 +416,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/solar-renewable-power/",
-      "title": "Solar & Renewable Power | Hurfi",
+      "title": "Solar & Renewable Power | Hurfi Global",
       "description": "Digital growth for Solar & Renewable Power manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -424,7 +424,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/water-wastewater-technology/",
-      "title": "Water & Wastewater Technology | Hurfi",
+      "title": "Water & Wastewater Technology | Hurfi Global",
       "description": "Digital growth for Water & Wastewater Technology manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -432,7 +432,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/environmental-circular-economy/",
-      "title": "Environmental & Circular Economy | Hurfi",
+      "title": "Environmental & Circular Economy | Hurfi Global",
       "description": "Digital growth for Environmental & Circular Economy manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -440,7 +440,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/agritech-agricultural-equipment/",
-      "title": "Agritech & Agricultural Equipment | Hurfi",
+      "title": "Agritech & Agricultural Equipment | Hurfi Global",
       "description": "Digital growth for Agritech & Agricultural Equipment manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -448,7 +448,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/smart-buildings-urban-infrastructure/",
-      "title": "Smart Buildings & Urban Infrastructure | Hurfi",
+      "title": "Smart Buildings & Urban Infrastructure | Hurfi Global",
       "description": "Digital growth for Smart Buildings & Urban Infrastructure manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -456,7 +456,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/precision-manufacturing-components/",
-      "title": "Precision Manufacturing & Components | Hurfi",
+      "title": "Precision Manufacturing & Components | Hurfi Global",
       "description": "Digital growth for Precision Manufacturing & Components manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -464,7 +464,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/automotive-mobility-components/",
-      "title": "Automotive & Mobility Components | Hurfi",
+      "title": "Automotive & Mobility Components | Hurfi Global",
       "description": "Digital growth for Automotive & Mobility Components manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -472,7 +472,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/aerospace-aviation-supply-chain/",
-      "title": "Aerospace & Aviation Supply Chain | Hurfi",
+      "title": "Aerospace & Aviation Supply Chain | Hurfi Global",
       "description": "Digital growth for Aerospace & Aviation Supply Chain manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -480,7 +480,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/industrial-hvac-building-systems/",
-      "title": "Industrial HVAC & Building Systems | Hurfi",
+      "title": "Industrial HVAC & Building Systems | Hurfi Global",
       "description": "Digital growth for Industrial HVAC & Building Systems manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -488,7 +488,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/construction-materials-systems/",
-      "title": "Construction Materials & Systems | Hurfi",
+      "title": "Construction Materials & Systems | Hurfi Global",
       "description": "Digital growth for Construction Materials & Systems manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -496,7 +496,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/food-processing-equipment/",
-      "title": "Food Processing Equipment | Hurfi",
+      "title": "Food Processing Equipment | Hurfi Global",
       "description": "Digital growth for Food Processing Equipment manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -504,7 +504,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/packaging-printing-manufacturing/",
-      "title": "Packaging & Printing Manufacturing | Hurfi",
+      "title": "Packaging & Printing Manufacturing | Hurfi Global",
       "description": "Digital growth for Packaging & Printing Manufacturing manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -512,7 +512,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/textiles-technical-fabrics/",
-      "title": "Textiles & Technical Fabrics | Hurfi",
+      "title": "Textiles & Technical Fabrics | Hurfi Global",
       "description": "Digital growth for Textiles & Technical Fabrics manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -520,7 +520,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/furniture-interior-manufacturing/",
-      "title": "Furniture & Interior Manufacturing | Hurfi",
+      "title": "Furniture & Interior Manufacturing | Hurfi Global",
       "description": "Digital growth for Furniture & Interior Manufacturing manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -528,7 +528,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/logistics-warehouse-technology/",
-      "title": "Logistics & Warehouse Technology | Hurfi",
+      "title": "Logistics & Warehouse Technology | Hurfi Global",
       "description": "Digital growth for Logistics & Warehouse Technology manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -536,7 +536,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/chemicals-specialty-materials/",
-      "title": "Chemicals & Specialty Materials | Hurfi",
+      "title": "Chemicals & Specialty Materials | Hurfi Global",
       "description": "Digital growth for Chemicals & Specialty Materials manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -544,7 +544,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/mining-mineral-processing-equipment/",
-      "title": "Mining & Mineral Processing Equipment | Hurfi",
+      "title": "Mining & Mineral Processing Equipment | Hurfi Global",
       "description": "Digital growth for Mining & Mineral Processing Equipment manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -552,7 +552,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/marine-shipbuilding-supply-chain/",
-      "title": "Marine & Shipbuilding Supply Chain | Hurfi",
+      "title": "Marine & Shipbuilding Supply Chain | Hurfi Global",
       "description": "Digital growth for Marine & Shipbuilding Supply Chain manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -560,7 +560,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/industrial-safety-testing/",
-      "title": "Industrial Safety & Testing | Hurfi",
+      "title": "Industrial Safety & Testing | Hurfi Global",
       "description": "Digital growth for Industrial Safety & Testing manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -568,7 +568,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/apparel-footwear-production/",
-      "title": "Apparel & Footwear Production | Hurfi",
+      "title": "Apparel & Footwear Production | Hurfi Global",
       "description": "Digital growth for Apparel & Footwear Production manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -576,7 +576,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/commercial-cleaning-hygiene-equipment/",
-      "title": "Commercial Cleaning & Hygiene Equipment | Hurfi",
+      "title": "Commercial Cleaning & Hygiene Equipment | Hurfi Global",
       "description": "Digital growth for Commercial Cleaning & Hygiene Equipment manufacturers and suppliers.",
       "type": "industry",
       "geo": null,
@@ -584,7 +584,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/manufacturing/",
-      "title": "Manufacturing | Hurfi",
+      "title": "Manufacturing | Hurfi Global",
       "description": "Digital presence for factories that sell parts, materials, and finished goods to other businesses.",
       "type": "industry",
       "geo": null,
@@ -592,7 +592,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/industrial-suppliers/",
-      "title": "Industrial Suppliers | Hurfi",
+      "title": "Industrial Suppliers | Hurfi Global",
       "description": "A clear catalog for suppliers whose buyers compare more than one factory.",
       "type": "industry",
       "geo": null,
@@ -600,7 +600,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/electronics/",
-      "title": "Electronics | Hurfi",
+      "title": "Electronics | Hurfi Global",
       "description": "Product discovery for electronics factories, from components to finished devices.",
       "type": "industry",
       "geo": null,
@@ -608,7 +608,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/machinery/",
-      "title": "Machinery | Hurfi",
+      "title": "Machinery | Hurfi Global",
       "description": "Sites and search for machinery makers whose buyers need specs before they inquire.",
       "type": "industry",
       "geo": null,
@@ -616,7 +616,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/textile/",
-      "title": "Textile | Hurfi",
+      "title": "Textile | Hurfi Global",
       "description": "Presence for textile manufacturers selling to brands and wholesalers.",
       "type": "industry",
       "geo": null,
@@ -624,7 +624,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/export/",
-      "title": "Export Businesses | Hurfi",
+      "title": "Export Businesses | Hurfi Global",
       "description": "Reach for exporters who need buyers outside the home market to find them.",
       "type": "industry",
       "geo": null,
@@ -632,7 +632,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/oem-odm/",
-      "title": "OEM and ODM | Hurfi",
+      "title": "OEM and ODM | Hurfi Global",
       "description": "Positioning for factories that build for other brands.",
       "type": "industry",
       "geo": null,
@@ -640,7 +640,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/packaging/",
-      "title": "Packaging | Hurfi",
+      "title": "Packaging | Hurfi Global",
       "description": "Pages for packaging makers whose buyers search by material and use.",
       "type": "industry",
       "geo": null,
@@ -648,7 +648,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/automotive/",
-      "title": "Automotive Parts | Hurfi",
+      "title": "Automotive Parts | Hurfi Global",
       "description": "Search and sites for parts makers whose buyers look up a component.",
       "type": "industry",
       "geo": null,
@@ -656,7 +656,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/building-materials/",
-      "title": "Building Materials | Hurfi",
+      "title": "Building Materials | Hurfi Global",
       "description": "Discovery for factories that supply materials to projects and distributors.",
       "type": "industry",
       "geo": null,
@@ -664,7 +664,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/furniture/",
-      "title": "Furniture | Hurfi",
+      "title": "Furniture | Hurfi Global",
       "description": "Catalog-led sites for furniture makers selling to importers and trade buyers.",
       "type": "industry",
       "geo": null,
@@ -672,7 +672,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/industries/lighting/",
-      "title": "Lighting | Hurfi",
+      "title": "Lighting | Hurfi Global",
       "description": "Ranges and search for lighting factories whose buyers compare specification and supply.",
       "type": "industry",
       "geo": null,
@@ -680,7 +680,7 @@ window.HURFI_SITE = {
     },
     {
       "path": "/locations/",
-      "title": "Locations | Hurfi — Digital Marketing for Chinese Markets",
+      "title": "Locations | Hurfi Global — Digital Marketing for Chinese Markets",
       "description": "Location-focused digital growth pages for Chinese manufacturers and suppliers in China and key global markets.",
       "type": "locations",
       "geo": null,
@@ -688,8 +688,8 @@ window.HURFI_SITE = {
     },
     {
       "path": "/locations/china/",
-      "title": "Digital Growth Across China's Manufacturing Hubs | Hurfi",
-      "description": "Hurfi helps Chinese manufacturers and suppliers in China build global digital presence with websites, SEO, marketing, and social media.",
+      "title": "Digital Growth Across China's Manufacturing Hubs | Hurfi Global",
+      "description": "Hurfi Global helps Chinese manufacturers and suppliers in China build global digital presence with websites, SEO, marketing, and social media.",
       "type": "location",
       "geo": {
         "name": "China",
@@ -699,24 +699,24 @@ window.HURFI_SITE = {
     },
     {
       "path": "/contact/",
-      "title": "Contact Hurfi | Export Marketing for Chinese Manufacturers",
-      "description": "Contact Hurfi — B2B growth partner for Chinese manufacturers, suppliers, and exporters.",
+      "title": "Contact Hurfi Global | Export Marketing for Chinese Manufacturers",
+      "description": "Contact Hurfi Global — B2B growth partner for Chinese manufacturers, suppliers, and exporters.",
       "type": "contact",
       "geo": null,
       "noindex": false
     },
     {
       "path": "/book-consultation/",
-      "title": "Book a Free Export Marketing Consultation | Hurfi",
-      "description": "Book a free consultation with Hurfi — strategy call for Chinese manufacturers, suppliers, and B2B companies.",
+      "title": "Book a Free Export Marketing Consultation | Hurfi Global",
+      "description": "Book a free consultation with Hurfi Global — strategy call for Chinese manufacturers, suppliers, and B2B companies.",
       "type": "conversion",
       "geo": null,
       "noindex": false
     },
     {
       "path": "/thank-you/",
-      "title": "Thank You | Hurfi",
-      "description": "Thanks for contacting Hurfi. We’ll get back to you soon.",
+      "title": "Thank You | Hurfi Global",
+      "description": "Thanks for contacting Hurfi Global. We’ll get back to you soon.",
       "type": "utility",
       "geo": null,
       "noindex": true
@@ -725,15 +725,15 @@ window.HURFI_SITE = {
   "faqs": [
     {
       "question": "Is the consultation free?",
-      "answer": "Yes. Hurfi offers free growth strategy consultations; you get a clear review of your digital presence and next steps."
+      "answer": "Yes. Hurfi Global offers free growth strategy consultations; you get a clear review of your digital presence and next steps."
     },
     {
-      "question": "What digital marketing services does Hurfi provide for Chinese manufacturers?",
-      "answer": "Hurfi provides B2B website development, international SEO, digital marketing, and social media marketing for Chinese manufacturers, OEM/ODM factories, suppliers, and exporters. These services work together to improve global visibility, communicate manufacturing capabilities, build buyer trust, and create clearer paths to international B2B inquiries."
+      "question": "What digital marketing services does Hurfi Global provide for Chinese manufacturers?",
+      "answer": "Hurfi Global provides B2B website development, international SEO, digital marketing, and social media marketing for Chinese manufacturers, OEM/ODM factories, suppliers, and exporters. These services work together to improve global visibility, communicate manufacturing capabilities, build buyer trust, and create clearer paths to international B2B inquiries."
     },
     {
-      "question": "How can Hurfi help a Chinese factory attract international buyers?",
-      "answer": "Hurfi helps Chinese factories improve how they appear online, how their products and capabilities are presented, how international buyers discover them through search and digital campaigns, and how website visitors are guided toward inquiries or RFQs."
+      "question": "How can Hurfi Global help a Chinese factory attract international buyers?",
+      "answer": "Hurfi Global helps Chinese factories improve how they appear online, how their products and capabilities are presented, how international buyers discover them through search and digital campaigns, and how website visitors are guided toward inquiries or RFQs."
     },
     {
       "question": "Why do strong Chinese manufacturers struggle to generate international leads online?",
@@ -744,20 +744,20 @@ window.HURFI_SITE = {
       "answer": "Global buyers research suppliers online first. A strong digital presence helps Chinese manufacturers and suppliers get found, trusted, and contacted by international partners."
     },
     {
-      "question": "How can Hurfi help Chinese manufacturers grow online?",
-      "answer": "Hurfi combines websites, SEO, digital marketing, and social media management to build visibility, credibility, and scalable growth for Chinese manufacturing companies."
+      "question": "How can Hurfi Global help Chinese manufacturers grow online?",
+      "answer": "Hurfi Global combines websites, SEO, digital marketing, and social media management to build visibility, credibility, and scalable growth for Chinese manufacturing companies."
     },
     {
-      "question": "Does Hurfi work with Chinese suppliers and exporters?",
-      "answer": "Yes. Hurfi specializes in helping Chinese suppliers, exporters, and B2B companies create trusted online identities for global markets."
+      "question": "Does Hurfi Global work with Chinese suppliers and exporters?",
+      "answer": "Yes. Hurfi Global specializes in helping Chinese suppliers, exporters, and B2B companies create trusted online identities for global markets."
     },
     {
-      "question": "What makes Hurfi different from a typical digital agency?",
-      "answer": "Hurfi positions as a B2B Growth & Digital Presence Partner — focused on Chinese manufacturers and suppliers, long-term strategy, and global market visibility rather than one-off creative work."
+      "question": "What makes Hurfi Global different from a typical digital agency?",
+      "answer": "Hurfi Global positions as a B2B Growth & Digital Presence Partner — focused on Chinese manufacturers and suppliers, long-term strategy, and global market visibility rather than one-off creative work."
     },
     {
-      "question": "Why is Hurfi different from a general digital marketing agency?",
-      "answer": "Hurfi is focused on the digital growth needs of Chinese manufacturers, OEM/ODM factories, industrial suppliers, and exporters. We combine manufacturer positioning, international search visibility, buyer-focused websites, trust-building content, and digital marketing around how global B2B buyers evaluate suppliers."
+      "question": "Why is Hurfi Global different from a general digital marketing agency?",
+      "answer": "Hurfi Global is focused on the digital growth needs of Chinese manufacturers, OEM/ODM factories, industrial suppliers, and exporters. We combine manufacturer positioning, international search visibility, buyer-focused websites, trust-building content, and digital marketing around how global B2B buyers evaluate suppliers."
     }
   ],
   "services": [

@@ -68,7 +68,7 @@ ${sitemapPages
 </urlset>
 `;
 
-const robots = `# Hurfi — pages are static HTML. Googlebot, Bingbot, and other unnamed crawlers use the * group.
+const robots = `# Hurfi Global — pages are static HTML. Googlebot, Bingbot, and other unnamed crawlers use the * group.
 User-agent: *
 Allow: /
 Disallow: /thank-you/

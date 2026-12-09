@@ -5,7 +5,7 @@
  *                                zh/services/seo/index.html (Chinese twin, hand-made)
  * Same layout in both languages; shared blocks in service-page-lib.mjs. zh_mirror.mjs lists this page in
  * HANDMADE and keeps the Chinese file as it is; scripts/site/build.mjs then builds / and /en/.
- * Images: assets/img/opt/sp-*.webp (screenshots from Hurfi's SEO work) and assets/img/locations/.
+ * Images: assets/img/opt/sp-*.webp (screenshots from Hurfi Global's SEO work) and assets/img/locations/.
  *
  *   node scripts/hurfi-pages/service_seo.mjs
  *
@@ -118,7 +118,7 @@ ${paras(X.paras, "            ")}          </div>
 const TOC = [
   ["seo-services", { en: "SEO services", zh: "SEO服务" }], ["aeo", { en: "AEO", zh: "AEO" }], ["geo", { en: "GEO", zh: "GEO" }],
   ["seo-problems", { en: "SEO problems", zh: "SEO问题" }], ["international-seo", { en: "International SEO", zh: "国际SEO" }],
-  ["ai-search", { en: "AI search", zh: "AI搜索" }], ["process", { en: "Process", zh: "流程" }], ["why-hurfi", { en: "Why Hurfi", zh: "选择 Hurfi" }],
+  ["ai-search", { en: "AI search", zh: "AI搜索" }], ["process", { en: "Process", zh: "流程" }], ["why-hurfi", { en: "Why Hurfi Global", zh: "选择 Hurfi Global" }],
   ["pricing", { en: "Pricing", zh: "价格" }], ["across-china", { en: "Across China", zh: "服务城市" }], ["faq", { en: "FAQ", zh: "常见问答" }],
 ];
 

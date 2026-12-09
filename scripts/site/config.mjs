@@ -79,9 +79,9 @@ export const PRICING = {
 };
 
 export const COMPARE = {
-  title: { en: "How Hurfi compares", zh: "Hurfi 与其他选择的对比" },
+  title: { en: "How Hurfi Global compares", zh: "Hurfi Global 与其他选择的对比" },
   lead: { en: "A plain feature comparison. Typical offers vary, so ask any agency for specifics.", zh: "以下为服务内容的客观对比。各家服务不尽相同，选择前请向服务商了解具体内容。" },
-  cols: { en: ["Hurfi", "Typical local agency", "Typical US agency"], zh: ["Hurfi", "一般本地代理", "一般美国代理"] },
+  cols: { en: ["Hurfi Global", "Typical local agency", "Typical US agency"], zh: ["Hurfi Global", "一般本地代理", "一般美国代理"] },
   rows: [
     { en: "Hands-on US-market experience", zh: "美国市场实战经验", v: ["yes", "varies", "yes"] },
     { en: "China-based team", zh: "中国本地团队", v: ["yes", "yes", "no"] },
@@ -139,7 +139,7 @@ export const TRUST = {
 
 export const UI = {
   trustLabel: { en: "Why buyers trust this", zh: "为什么值得信任" },
-  statsLabel: { en: "Hurfi track record", zh: "Hurfi 业绩" },
+  statsLabel: { en: "Hurfi Global track record", zh: "Hurfi Global 业绩" },
   hot: { en: "Hot", zh: "热门" },
   language: { en: "Language", zh: "语言" },
   termsLabel: { en: "Payment terms", zh: "付款方式" },

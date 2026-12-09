@@ -3,11 +3,11 @@ window.HURFI_SCHEMA = {
   organization: {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Hurfi",
-  "legalName": "Hurfi",
+  "name": "Hurfi Global",
+  "legalName": "Hurfi Global", "alternateName": "Hurfi",
   "url": "https://hurfi.com",
   "email": "yasir@hurfi.com",
-  "description": "Hurfi helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
+  "description": "Hurfi Global helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
   "slogan": "Global Growth Partner for Chinese Manufacturers",
   "logo": "https://hurfi.com/assets/img/hurfi-icon.svg",
   "areaServed": [
@@ -68,13 +68,13 @@ window.HURFI_SCHEMA = {
   website: {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "Hurfi",
+  "name": "Hurfi Global",
   "url": "https://hurfi.com",
-  "description": "Hurfi helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
+  "description": "Hurfi Global helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
-    "name": "Hurfi",
+    "name": "Hurfi Global",
     "url": "https://hurfi.com"
   },
   "potentialAction": {
@@ -97,7 +97,7 @@ window.HURFI_SCHEMA = {
     },
     {
       "@type": "Question",
-      "name": "What does Hurfi actually do?",
+      "name": "What does Hurfi Global actually do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Buyer-ready websites, international SEO, digital campaigns, and social for Chinese manufacturers, suppliers, and exporters."
@@ -124,7 +124,7 @@ window.HURFI_SCHEMA = {
       "name": "How is this different from a general agency?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hurfi stays on manufacturer positioning, search, and the path from a visit to an inquiry. Not one-off creative."
+        "text": "Hurfi Global stays on manufacturer positioning, search, and the path from a visit to an inquiry. Not one-off creative."
       }
     }
   ]
@@ -132,9 +132,9 @@ window.HURFI_SCHEMA = {
   professionalService: {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "Hurfi",
+  "name": "Hurfi Global",
   "url": "https://hurfi.com",
-  "description": "Hurfi helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
+  "description": "Hurfi Global helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
   "areaServed": {
     "@type": "Country",
     "name": "China"

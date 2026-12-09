@@ -135,7 +135,7 @@ ${box(X.improve, "wrench", "wd-choice--improve")}${box(X.rebuild, "layout", "wd-
 const TOC = [
   ["services", { en: "Services", zh: "服务内容" }], ["why-b2b-website", { en: "Why it matters", zh: "为什么重要" }],
   ["website-problems", { en: "Website problems", zh: "网站问题" }], ["export-ready-website", { en: "Export-ready checklist", zh: "出口网站要素" }],
-  ["technology-options", { en: "Technology", zh: "技术选型" }], ["why-hurfi", { en: "Why Hurfi", zh: "选择 Hurfi" }],
+  ["technology-options", { en: "Technology", zh: "技术选型" }], ["why-hurfi", { en: "Why Hurfi Global", zh: "选择 Hurfi Global" }],
   ["process", { en: "Process", zh: "建设流程" }], ["squoobee", { en: "Case study", zh: "项目案例" }],
   ["cost", { en: "Cost", zh: "费用" }], ["across-china", { en: "Across China", zh: "服务城市" }], ["faq", { en: "FAQ", zh: "常见问答" }],
 ];

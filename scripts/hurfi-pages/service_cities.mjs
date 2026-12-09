@@ -96,7 +96,7 @@ ${GTM_HEAD}${GTAG}${CLARITY}  <meta charset="UTF-8">
   <link rel="icon" href="/assets/img/hurfi-icon.svg" type="image/svg+xml">
   <link rel="canonical" href="${SITE}${p.path}">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta property="og:site_name" content="Hurfi">
+  <meta property="og:site_name" content="Hurfi Global">
   <meta property="og:type" content="website">
   <meta property="og:title" content="${E(p.title)}">
   <meta property="og:description" content="${E(p.description)}">
@@ -105,7 +105,7 @@ ${GTM_HEAD}${GTAG}${CLARITY}  <meta charset="UTF-8">
   <meta property="og:image" content="${p.og ? SITE + p.og.src : OG_IMAGE}">
   <meta property="og:image:width" content="${p.og ? p.og.w : 1200}">
   <meta property="og:image:height" content="${p.og ? p.og.h : 630}">
-  <meta property="og:image:alt" content="${p.og ? E(p.og.alt) : "Hurfi — export marketing for Chinese manufacturers"}">
+  <meta property="og:image:alt" content="${p.og ? E(p.og.alt) : "Hurfi Global — export marketing for Chinese manufacturers"}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${E(p.title)}">
   <meta name="twitter:description" content="${E(p.description)}">
@@ -211,7 +211,7 @@ ${figure(imgKey, { cls: "sc-media sc-hero-media", eager: true }).replace(/^/gm, 
 
 function trustStrip() {
   const li = TRUST.map(([ic, txt]) => `        <li>${icon(ic)}<span>${E(t(txt))}</span></li>\n`).join("");
-  return `    <section class="sc-trust" aria-label="${E(pair("Working with Hurfi", "与 Hurfi 合作"))}">\n      <ul>\n${li}      </ul>\n    </section>\n`;
+  return `    <section class="sc-trust" aria-label="${E(pair("Working with Hurfi Global", "与 Hurfi Global 合作"))}">\n      <ul>\n${li}      </ul>\n    </section>\n`;
 }
 
 const checklist = (items) => `      <ul class="sc-check${items.length > 6 ? " sc-check--cols" : ""}">\n${items.map((x) => `        <li>${E(t(x))}</li>\n`).join("")}      </ul>\n`;
@@ -293,13 +293,13 @@ ${figs}
 `;
 }
 
-// Hurfi's own posts (same markup and wording as build.py posts_strip)
+// Hurfi Global's own posts (same markup and wording as build.py posts_strip)
 const POSTS = JSON.parse(rd("scripts/hurfi-pages/content/posts.json"));
 function postsStrip(slugs) {
   const figs = slugs.filter((k) => POSTS[k]).map((k) => `        <figure class="hx-post"><img src="/assets/img/hurfi-post/web/${k}.webp" alt="${E(POSTS[k].alt)}" width="${POSTS[k].w}" height="${POSTS[k].h}" loading="lazy" decoding="async"></figure>\n`).join("");
   return `    <section class="brief hx-posts" aria-labelledby="posts-title">
-      <h2 id="posts-title">Hurfi on social media</h2>
-      <p>A few of Hurfi’s own social media posts for manufacturers. They show our brand work and how we talk to factories; they are not client results.</p>
+      <h2 id="posts-title">Hurfi Global on social media</h2>
+      <p>A few of Hurfi Global’s own social media posts for manufacturers. They show our brand work and how we talk to factories; they are not client results.</p>
       <div class="hx-post-grid">
 ${figs}      </div>
       <p class="hx-post-note">Want posts like these for your factory? See <a href="/services/social-media-management/">social media management</a>.</p>
@@ -401,7 +401,7 @@ function build(pg) {
   main += `    <section class="brief hx-related-block" aria-labelledby="related-title">
       <h2 id="related-title">${E(pair("Related services, pages and guides", "相关服务、页面与指南"))}</h2>
       <div class="hx-related-cols">
-        <div><h3>${E(pair(`More Hurfi services in ${C.name[0]}`, `Hurfi 在${C.name[1]}的其他服务`))}</h3>${linkList(sameCity)}</div>
+        <div><h3>${E(pair(`More Hurfi Global services in ${C.name[0]}`, `Hurfi Global 在${C.name[1]}的其他服务`))}</h3>${linkList(sameCity)}</div>
         <div><h3>${E(pair("Related pages", "相关页面"))}</h3>${linkList(related)}</div>
         <div><h3>Guides</h3>${linkList([...guides, ["All insights", "/insights/"]])}</div>
       </div>
@@ -417,7 +417,7 @@ function build(pg) {
     ORG,
     crumbLd,
     { "@context": "https://schema.org", "@type": "WebPage", "@id": abs + "#webpage", url: abs, name: title, description: desc, inLanguage: "en",
-      isPartOf: { "@type": "WebSite", "@id": SITE + "/#website", name: "Hurfi", url: SITE + "/" }, publisher: { "@id": ORG_ID }, breadcrumb: { "@id": abs + "#breadcrumb" },
+      isPartOf: { "@type": "WebSite", "@id": SITE + "/#website", name: "Hurfi Global", url: SITE + "/" }, publisher: { "@id": ORG_ID }, breadcrumb: { "@id": abs + "#breadcrumb" },
       mainEntity: { "@id": abs + "#service" }, about: area, primaryImageOfPage: imageLd(heroKey), dateModified: UPDATED },
     { "@context": "https://schema.org", "@type": "Service", "@id": abs + "#service", name: myLabel, serviceType: S.crumb, description: desc, url: abs, image: SITE + IMAGES[heroKey].src,
       provider: { "@id": ORG_ID }, areaServed: area,
@@ -475,7 +475,7 @@ ${items}      </ul>
     const [cen, czh] = CITIES[city].name;
     const items = Object.keys(SERVICES).map((svc) => find(svc, city)).filter(Boolean).map((p) => `        <li><a href="${urlOf(p)}">${E(t(label(p.svc, city)))}</a></li>\n`).join("");
     const body = `    <section class="brief hx-prose" aria-labelledby="city-svc-title">
-      <h2 id="city-svc-title">${E(pair(`Hurfi services for ${cen} companies`, `Hurfi 为${czh}企业提供的服务`))}</h2>
+      <h2 id="city-svc-title">${E(pair(`Hurfi Global services for ${cen} companies`, `Hurfi Global 为${czh}企业提供的服务`))}</h2>
       <p>${E(pair("A page for each service, written for local manufacturers, exporters and B2B companies:", "每项服务都有专门页面，面向本地制造商、出口企业和 B2B 公司："))}</p>
       <ul class="hx-list">
 ${items}      </ul>

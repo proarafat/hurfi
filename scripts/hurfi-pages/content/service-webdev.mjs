@@ -10,10 +10,10 @@ const T = (en, zh) => ({ en, zh });
 
 export const META = {
   path: "/services/website-development/",
-  title: T("B2B Website Development for Chinese Manufacturers | Hurfi", "外贸B2B网站建设｜中国制造企业英文独立站 | Hurfi"),
+  title: T("B2B Website Development for Chinese Manufacturers | Hurfi Global", "外贸B2B网站建设｜中国制造企业英文独立站 | Hurfi Global"),
   description: T(
     "B2B website development for Chinese manufacturers and exporters: product catalogues, spec pages, RFQ forms and mobile-ready English sites. From ¥7,999.",
-    "Hurfi为中国制造企业和出口企业建设外贸B2B网站：产品目录、规格参数页、询盘表单和适配手机的英文独立站，¥7,999起。"),
+    "Hurfi Global为中国制造企业和出口企业建设外贸B2B网站：产品目录、规格参数页、询盘表单和适配手机的英文独立站，¥7,999起。"),
   keywordsZh: "外贸网站建设,B2B网站建设,外贸独立站,工厂网站建设,产品目录网站", // same as scripts/site/zh-keywords.mjs (the build uses that file)
   crumb: T("B2B Website Development", "B2B外贸网站建设"),
   serviceName: T("B2B Website Development", "B2B外贸网站建设"),
@@ -25,8 +25,8 @@ export const HERO = {
   paras: [
     T("Your website should help international buyers understand what you manufacture, review your capabilities, and contact your sales team without unnecessary steps.",
       "您的网站应当帮助海外买家了解您生产什么、查看您的制造能力，并且无需多余步骤就能联系到您的销售团队。"),
-    T("Hurfi is a **B2B Website Development Agency** helping Chinese manufacturers, exporters, and industrial suppliers build professional websites for overseas markets. We develop product-focused websites with clear navigation, mobile-friendly layouts, technical information, and simple enquiry paths.",
-      "Hurfi 是一家**B2B外贸网站建设公司**，帮助中国制造商、出口企业和工业供应商建设面向海外市场的专业网站。我们开发以产品为核心的网站：导航清晰、适配手机、技术信息完整、询盘路径简单。"),
+    T("Hurfi Global is a **B2B Website Development Agency** helping Chinese manufacturers, exporters, and industrial suppliers build professional websites for overseas markets. We develop product-focused websites with clear navigation, mobile-friendly layouts, technical information, and simple enquiry paths.",
+      "Hurfi Global 是一家**B2B外贸网站建设公司**，帮助中国制造商、出口企业和工业供应商建设面向海外市场的专业网站。我们开发以产品为核心的网站：导航清晰、适配手机、技术信息完整、询盘路径简单。"),
     T("Whether you need a new factory website, a better product catalogue, or improvements to an existing site, our team can help you plan a website around your products and the buyers you want to reach.",
       "无论您需要新建工厂网站、优化产品目录，还是改进现有网站，我们的团队都可以围绕您的产品和目标买家，帮您规划网站。"),
   ],
@@ -37,11 +37,11 @@ export const HERO = {
   sliderLabel: T("Websites we delivered", "我们交付的网站"),
   floatNote: T("Mobile-ready · SEO foundation", "适配手机 · SEO基础"),
   slides: [
-    { name: "squoobee", label: T("Squoobee online store", "Squoobee 网店"), alt: T("Squoobee online store home page, built by Hurfi", "Hurfi 建设的 Squoobee 网店首页") },
-    { name: "voltdesk", label: T("Delivered website", "已交付网站"), alt: T("Home page of a website delivered by Hurfi", "Hurfi 交付的网站首页") },
-    { name: "agency", label: T("Delivered website", "已交付网站"), alt: T("Home page of a website delivered by Hurfi", "Hurfi 交付的网站首页") },
-    { name: "darling", label: T("Delivered website", "已交付网站"), alt: T("Home page of a website delivered by Hurfi", "Hurfi 交付的网站首页") },
-    { name: "compara", label: T("Delivered website", "已交付网站"), alt: T("Home page of a website delivered by Hurfi", "Hurfi 交付的网站首页") },
+    { name: "squoobee", label: T("Squoobee online store", "Squoobee 网店"), alt: T("Squoobee online store home page, built by Hurfi Global", "Hurfi Global 建设的 Squoobee 网店首页") },
+    { name: "voltdesk", label: T("Delivered website", "已交付网站"), alt: T("Home page of a website delivered by Hurfi Global", "Hurfi Global 交付的网站首页") },
+    { name: "agency", label: T("Delivered website", "已交付网站"), alt: T("Home page of a website delivered by Hurfi Global", "Hurfi Global 交付的网站首页") },
+    { name: "darling", label: T("Delivered website", "已交付网站"), alt: T("Home page of a website delivered by Hurfi Global", "Hurfi Global 交付的网站首页") },
+    { name: "compara", label: T("Delivered website", "已交付网站"), alt: T("Home page of a website delivered by Hurfi Global", "Hurfi Global 交付的网站首页") },
   ],
 };
 
@@ -162,8 +162,8 @@ export const PROBLEMS = {
       T("A website with unclear headings, weak page structure, and limited product information may be difficult for search engines to understand.", "标题不清晰、页面结构薄弱、产品信息有限的网站，搜索引擎可能很难理解。"),
       T("We consider SEO-friendly URLs, descriptive headings, internal linking, mobile usability, and technical page health during development.", "开发过程中，我们会考虑利于SEO的网址、描述性标题、内部链接、手机端易用性和页面技术健康度。"),
       T("These elements create a useful foundation for future SEO, although rankings depend on additional factors.", "这些要素为今后的SEO打下有用的基础，但排名还取决于其他因素。"),
-      T("Hurfi also provides [SEO services for Chinese manufacturers and exporters](/services/seo/) to support organic search visibility after website development.",
-        "Hurfi 还提供[面向中国制造商和出口企业的SEO服务](/services/seo/)，在网站建成后帮助提升自然搜索曝光。"),
+      T("Hurfi Global also provides [SEO services for Chinese manufacturers and exporters](/services/seo/) to support organic search visibility after website development.",
+        "Hurfi Global 还提供[面向中国制造商和出口企业的SEO服务](/services/seo/)，在网站建成后帮助提升自然搜索曝光。"),
     ] },
   ],
 };
@@ -216,7 +216,7 @@ export const TECH = {
     T("Different businesses need different website systems.", "不同的企业需要不同的网站系统。"),
     T("A manufacturer with a limited product range may need a corporate website with a manageable catalogue. A distributor with extensive product data may require advanced filtering or integrations.",
       "产品线不多的制造商，可能只需要一个带有易于管理的产品目录的企业官网；产品数据量大的经销商，则可能需要高级筛选功能或系统集成。"),
-    T("Hurfi's broader development capabilities include WordPress, Shopify, and custom web development technologies.", "Hurfi 的开发能力还涵盖 WordPress、Shopify 以及定制网站开发技术。"),
+    T("Hurfi Global's broader development capabilities include WordPress, Shopify, and custom web development technologies.", "Hurfi Global 的开发能力还涵盖 WordPress、Shopify 以及定制网站开发技术。"),
   ],
   cards: [
     { icon: "edit", h3: T("WordPress Website Development", "WordPress 网站建设"), paras: [
@@ -231,7 +231,7 @@ export const TECH = {
     ] },
     { icon: "code", h3: T("Custom Website Development", "定制网站开发"), paras: [
       T("Some projects require functionality beyond a standard website setup.", "有些项目需要标准网站之外的功能。"),
-      T("Hurfi's supplied development catalogue includes React, Next.js, Node.js, and PHP capabilities, along with booking systems and CRM integrations.", "Hurfi 提供的开发服务目录包括 React、Next.js、Node.js 和 PHP 开发能力，以及预约系统和CRM集成。"),
+      T("Hurfi Global's supplied development catalogue includes React, Next.js, Node.js, and PHP capabilities, along with booking systems and CRM integrations.", "Hurfi Global 提供的开发服务目录包括 React、Next.js、Node.js 和 PHP 开发能力，以及预约系统和CRM集成。"),
       T("The appropriate technology and integration scope should be confirmed during project planning.", "合适的技术方案和集成范围，应在项目规划阶段确认。"),
     ], tags: ["React", "Next.js", "Node.js", "PHP", T("Booking systems", "预约系统"), T("CRM integrations", "CRM集成")] },
   ],
@@ -239,14 +239,14 @@ export const TECH = {
 
 export const CHOOSE = {
   id: "why-hurfi",
-  h2: T("Why Choose Hurfi as Your B2B Website Development Agency?", "为什么选择 Hurfi 作为您的B2B外贸网站建设公司？"),
+  h2: T("Why Choose Hurfi Global as Your B2B Website Development Agency?", "为什么选择 Hurfi Global 作为您的B2B外贸网站建设公司？"),
   cards: [
     { icon: "flag", h3: T("Focused on Chinese Manufacturers and Exporters", "专注中国制造商与出口企业"), paras: [
-      T("Hurfi's website services are designed around manufacturers, industrial suppliers, and Chinese businesses that want to communicate with overseas buyers.", "Hurfi 的网站服务专为制造商、工业供应商，以及希望与海外买家沟通的中国企业而设计。"),
+      T("Hurfi Global's website services are designed around manufacturers, industrial suppliers, and Chinese businesses that want to communicate with overseas buyers.", "Hurfi Global 的网站服务专为制造商、工业供应商，以及希望与海外买家沟通的中国企业而设计。"),
       T("We consider the information buyers need when reviewing products, checking factory capabilities, and preparing quotation requests.", "我们会考虑买家在查看产品、核实工厂能力和准备询价时需要哪些信息。"),
     ] },
     { icon: "search", h3: T("Website Development and SEO Working Together", "网站建设与SEO协同推进"), paras: [
-      T("Hurfi provides both website development and search engine optimization.", "Hurfi 同时提供网站建设和搜索引擎优化（SEO）服务。"),
+      T("Hurfi Global provides both website development and search engine optimization.", "Hurfi Global 同时提供网站建设和搜索引擎优化（SEO）服务。"),
       T("This allows website structure, product information, and technical SEO requirements to be considered together.", "这样，网站结构、产品信息和技术SEO要求可以一并考虑。"),
       T("A search-friendly website does not guarantee rankings, but good foundations can make future optimization easier.", "对搜索友好的网站并不保证排名，但良好的基础能让后续优化更容易。"),
     ] },
@@ -255,7 +255,7 @@ export const CHOOSE = {
       T("These elements help make the website a useful resource for prospective customers rather than just a digital company brochure.", "这些要素让网站成为潜在客户真正有用的资料来源，而不只是一本电子版企业宣传册。"),
     ] },
     { icon: "server", hostinger: true, h3: T("Hosting Support Through Hostinger", "通过 Hostinger 提供主机托管支持"), paras: [
-      T("Hurfi is an Official Hostinger Agency Partner and a verified member of the Hostinger Partner Program.", "Hurfi 是 Hostinger 官方合作伙伴机构，也是 Hostinger 合作伙伴计划的认证成员。"),
+      T("Hurfi Global is an Official Hostinger Agency Partner and a verified member of the Hostinger Partner Program.", "Hurfi Global 是 Hostinger 官方合作伙伴机构，也是 Hostinger 合作伙伴计划的认证成员。"),
       T("Eligible websites can be hosted on Hostinger, with deployment handled by our team. The partnership provides priority technical support for relevant hosted projects.",
         "符合条件的网站可以托管在 Hostinger 上，由我们的团队负责部署。这一合作关系为相关托管项目提供优先技术支持。"),
       T("You can review [Hostinger's official website](https://www.hostinger.com?REFERRALCODE=DSZYASIRA579) for information about its hosting services and platform.", "您可以访问[Hostinger 官方网站](https://www.hostinger.com?REFERRALCODE=DSZYASIRA579)，了解其主机服务和平台信息。"),
@@ -263,7 +263,7 @@ export const CHOOSE = {
     { icon: "chat", h3: T("Clear Consultation and Project Scope", "清晰的咨询流程与项目范围"), paras: [
       T("Before recommending development work, we review your existing website and the requirements of your business.", "在建议任何开发工作之前，我们会先评估您的现有网站和业务需求。"),
       T("You can discuss your priorities in a free 30-minute consultation. The project scope and quotation are then confirmed in writing before work begins.", "您可以在30分钟的免费咨询中谈谈您的优先事项。项目范围和报价会在开工前以书面形式确认。"),
-    ], cta: [T("Discuss Your Website Project With Hurfi", "与 Hurfi 聊聊您的网站项目"), "/contact/"] },
+    ], cta: [T("Discuss Your Website Project With Hurfi Global", "与 Hurfi Global 聊聊您的网站项目"), "/contact/"] },
   ],
   referralNote: T("Referral link", "推荐链接"),
 };
@@ -294,8 +294,8 @@ export const CASE = {
   h2: T("A Real Website Development Project: Squoobee", "真实网站建设案例：Squoobee"),
   paras: [
     T("Squoobee is a product brand based in Zhangzhou, Fujian, serving customers in the US market.", "Squoobee 是一个总部位于福建漳州的产品品牌，服务美国市场的客户。"),
-    T("Hurfi's published project showcases an online store with product categories, mystery boxes, seasonal collections, order tracking, and WhatsApp enquiries.",
-      "Hurfi 公开展示的这个项目是一家网店，包含产品分类、盲盒、季节系列、订单追踪和 WhatsApp 咨询。"),
+    T("Hurfi Global's published project showcases an online store with product categories, mystery boxes, seasonal collections, order tracking, and WhatsApp enquiries.",
+      "Hurfi Global 公开展示的这个项目是一家网店，包含产品分类、盲盒、季节系列、订单追踪和 WhatsApp 咨询。"),
     T("It also includes a custom ordering feature that allows customers to upload their designs for OEM orders.", "网站还提供定制下单功能，客户可以上传自己的设计图来下OEM订单。"),
     T("This is an example of a product-focused ecommerce website rather than a typical industrial RFQ website. It demonstrates how website structure and functionality can change according to the business model.",
       "这是一个以产品为核心的电商网站案例，而不是典型的工业询盘（RFQ）网站。它说明了网站结构和功能会随商业模式而变化。"),
@@ -308,11 +308,11 @@ export const CASE = {
 export const COST = {
   id: "cost",
   h2: T("B2B Website Development Cost in China", "B2B外贸网站建设费用（中国）"),
-  intro: T("Hurfi's published starting price for an export-oriented B2B website is:", "Hurfi 公布的外贸B2B网站起步价为："),
+  intro: T("Hurfi Global's published starting price for an export-oriented B2B website is:", "Hurfi Global 公布的外贸B2B网站起步价为："),
   price: T("From ¥7,999 — One-Time", "¥7,999 起（一次性）"),
   paras: [
     T("The entry-level offering is described as a mobile-ready B2B website with an SEO foundation.", "入门方案是一个适配手机、打好SEO基础的B2B网站。"),
-    T("The final cost depends on the project requirements, and Hurfi confirms the quotation in writing before work begins.", "实际费用取决于项目需求，Hurfi 会在开工前以书面形式确认报价。"),
+    T("The final cost depends on the project requirements, and Hurfi Global confirms the quotation in writing before work begins.", "实际费用取决于项目需求，Hurfi Global 会在开工前以书面形式确认报价。"),
   ],
   factorsIntro: T("Factors that can affect the price include:", "可能影响价格的因素包括："),
   factors: [
@@ -329,7 +329,7 @@ export const CHINA = {
   id: "across-china",
   h2: T("B2B Website Development Services Across China", "覆盖全国的B2B外贸网站建设服务"),
   paras: [
-    T("Hurfi provides remote website development services to Chinese manufacturers, exporters, industrial suppliers, and B2B companies.", "Hurfi 为中国制造商、出口企业、工业供应商和B2B企业提供远程网站建设服务。"),
+    T("Hurfi Global provides remote website development services to Chinese manufacturers, exporters, industrial suppliers, and B2B companies.", "Hurfi Global 为中国制造商、出口企业、工业供应商和B2B企业提供远程网站建设服务。"),
     T("Our primary market is China, including businesses operating in manufacturing and export hubs such as [Shenzhen](/locations/china/shenzhen/), [Guangzhou](/locations/china/guangzhou/), [Dongguan](/locations/china/dongguan/), [Suzhou](/locations/china/suzhou/), [Wuxi](/locations/china/wuxi/), [Changzhou](/locations/china/changzhou/), [Ningbo](/locations/china/ningbo/), [Hangzhou](/locations/china/hangzhou/), [Shanghai](/locations/china/shanghai/), and [Xi'an](/locations/china/xian/).",
       "我们的主要市场是中国，包括位于[深圳](/locations/china/shenzhen/)、[广州](/locations/china/guangzhou/)、[东莞](/locations/china/dongguan/)、[苏州](/locations/china/suzhou/)、[无锡](/locations/china/wuxi/)、[常州](/locations/china/changzhou/)、[宁波](/locations/china/ningbo/)、[杭州](/locations/china/hangzhou/)、[上海](/locations/china/shanghai/)和[西安](/locations/china/xian/)等制造业和出口重镇的企业。"),
   ],
@@ -338,8 +338,8 @@ export const CHINA = {
     { img: "sz-skyline", name: T("Website Development Agency in Shenzhen", "深圳外贸网站建设"), url: "/website-development-agency-shenzhen/" },
     { img: "gz-skyline", name: T("Website Development Agency in Guangzhou", "广州外贸网站建设"), url: "/website-development-agency-guangzhou/" },
   ],
-  after: T("Hurfi's China contact operations are based in Xi'an. Working with a business in another Chinese city does not require a physical Hurfi office in that city.",
-    "Hurfi 的中国联络团队设在西安。与其他城市的企业合作，并不需要 Hurfi 在当地设有实体办公室。"),
+  after: T("Hurfi Global's China contact operations are based in Xi'an. Working with a business in another Chinese city does not require a physical Hurfi Global office in that city.",
+    "Hurfi Global 的中国联络团队设在西安。与其他城市的企业合作，并不需要 Hurfi Global 在当地设有实体办公室。"),
 };
 
 export const REDESIGN = {
@@ -351,7 +351,7 @@ export const REDESIGN = {
   ],
   improve: { label: T("Improve the current site", "改进现有网站"), text: T("If the website's technical foundation remains suitable, improving product pages, navigation, English content, or quotation forms may be enough.", "如果网站的技术基础仍然适用，改进产品页、导航、英文内容或报价表单可能就足够了。") },
   rebuild: { label: T("Build a new website", "新建网站"), text: T("A new website may make more sense when the platform cannot support required functionality, the structure is difficult to maintain, or extensive changes would cost more than rebuilding.", "如果平台无法支持所需功能、结构难以维护，或者大规模修改的成本比重建还高，新建网站可能更合理。") },
-  after: T("Hurfi reviews the existing website before recommending a direction.", "Hurfi 会先评估现有网站，再建议方向。"),
+  after: T("Hurfi Global reviews the existing website before recommending a direction.", "Hurfi Global 会先评估现有网站，再建议方向。"),
 };
 
 export const FAQ = {
@@ -362,11 +362,11 @@ export const FAQ = {
       T("A **B2B Website Development Agency** designs and builds websites for companies that sell products or services to other businesses. This may include corporate pages, product catalogues, technical documentation, and enquiry forms. For manufacturers, the goal is to help potential buyers understand capabilities, assess products, and contact the right sales team.",
         "**B2B外贸网站建设公司**为向其他企业销售产品或服务的公司设计和建设网站，内容可能包括企业页面、产品目录、技术文档和询盘表单。对制造企业而言，目标是帮助潜在买家了解企业能力、评估产品，并联系到对应的销售人员。")],
     [T("How much does B2B website development cost in China?", "在中国做B2B外贸网站要多少钱？"),
-      T("Hurfi's export-oriented B2B websites start from ¥7,999 as a one-time development price. The final quotation depends on the number of pages, product information, design requirements, integrations, and other project details. Custom features and ongoing services may carry additional costs. Hurfi confirms the scope and quotation before starting work.",
-        "Hurfi 的外贸B2B网站一次性开发价格 ¥7,999 起。具体报价取决于页面数量、产品信息、设计需求、系统集成和其他项目细节。定制功能和持续服务可能产生额外费用。Hurfi 会在开工前确认项目范围和报价。")],
+      T("Hurfi Global's export-oriented B2B websites start from ¥7,999 as a one-time development price. The final quotation depends on the number of pages, product information, design requirements, integrations, and other project details. Custom features and ongoing services may carry additional costs. Hurfi Global confirms the scope and quotation before starting work.",
+        "Hurfi Global 的外贸B2B网站一次性开发价格 ¥7,999 起。具体报价取决于页面数量、产品信息、设计需求、系统集成和其他项目细节。定制功能和持续服务可能产生额外费用。Hurfi Global 会在开工前确认项目范围和报价。")],
     [T("How long does it take to develop a manufacturing website?", "建设一个工厂网站需要多长时间？"),
-      T("The development timeline depends on project complexity, content readiness, feedback, and required features. A small corporate website generally involves less work than a large product catalogue with custom integrations. Hurfi discusses the scope before work begins and confirms the expected delivery schedule as part of the project agreement.",
-        "开发周期取决于项目复杂度、内容准备情况、反馈速度和所需功能。小型企业官网的工作量通常少于带有定制集成的大型产品目录网站。Hurfi 会在开工前沟通项目范围，并在项目协议中确认预计交付时间。")],
+      T("The development timeline depends on project complexity, content readiness, feedback, and required features. A small corporate website generally involves less work than a large product catalogue with custom integrations. Hurfi Global discusses the scope before work begins and confirms the expected delivery schedule as part of the project agreement.",
+        "开发周期取决于项目复杂度、内容准备情况、反馈速度和所需功能。小型企业官网的工作量通常少于带有定制集成的大型产品目录网站。Hurfi Global 会在开工前沟通项目范围，并在项目协议中确认预计交付时间。")],
     [T("What should a manufacturing company website include?", "制造企业网站应该包含哪些内容？"),
       T("A manufacturing website should explain what the company makes, its capabilities, product specifications, quality procedures, and how buyers can request information. Useful additions include real factory photographs, relevant certifications, downloadable technical documents, and clear quotation forms. The exact structure depends on the products, target markets, and customer requirements.",
         "制造企业网站应当说明企业生产什么、具备哪些能力、产品规格、质量流程，以及买家如何索取信息。实用的补充内容包括真实的工厂照片、相关认证、可下载的技术文件和清晰的报价表单。具体结构取决于产品、目标市场和客户需求。")],
@@ -382,12 +382,12 @@ export const FAQ = {
     [T("What is the difference between a B2B website and an ecommerce website?", "B2B网站和电商网站有什么区别？"),
       T("A B2B website often supports longer buying decisions involving product specifications, quotations, samples, and negotiated terms. An ecommerce website commonly allows visitors to place orders through an online checkout. Some businesses need both. For custom manufacturers or bulk suppliers, an enquiry-focused website may fit the sales process better than direct online purchasing.",
         "B2B网站通常服务于周期更长的采购决策，涉及产品规格、报价、样品和商定条款。电商网站一般允许访客通过在线结账直接下单。有些企业两者都需要。对于定制型制造商或大批量供应商，以询盘为核心的网站可能比直接在线购买更符合销售流程。")],
-    [T("Can Hurfi improve our existing manufacturing website?", "Hurfi 能改进我们现有的工厂网站吗？"),
-      T("Yes. Hurfi's website service includes reviewing existing websites and identifying whether improvements or a new build would be more appropriate. Depending on the site's condition, work may focus on product organization, mobile usability, technical health, English content, or enquiry paths. Recommendations follow an assessment of the website and business requirements.",
-        "可以。Hurfi 的网站服务包括评估现有网站，判断是改进更合适还是新建更合适。根据网站的实际情况，工作重点可能是产品梳理、手机端易用性、技术健康度、英文内容或询盘路径。所有建议都基于对网站和业务需求的评估。")],
-    [T("Does Hurfi provide website development outside Shenzhen and Guangzhou?", "Hurfi 在深圳、广州以外的城市也提供网站建设吗？"),
-      T("Yes. Hurfi supports Chinese manufacturers and B2B businesses remotely, including companies in other manufacturing and export hubs. Its China contact operation is based in Xi'an, with services available beyond that city. Businesses can discuss their website requirements through Hurfi's online consultation process, email, or China contact number.",
-        "是的。Hurfi 以远程方式服务中国制造商和B2B企业，包括其他制造业和出口重镇的企业。Hurfi 的中国联络团队设在西安，服务范围不限于西安。企业可以通过 Hurfi 的在线咨询、邮件或中国联系电话沟通网站需求。")],
+    [T("Can Hurfi Global improve our existing manufacturing website?", "Hurfi Global 能改进我们现有的工厂网站吗？"),
+      T("Yes. Hurfi Global's website service includes reviewing existing websites and identifying whether improvements or a new build would be more appropriate. Depending on the site's condition, work may focus on product organization, mobile usability, technical health, English content, or enquiry paths. Recommendations follow an assessment of the website and business requirements.",
+        "可以。Hurfi Global 的网站服务包括评估现有网站，判断是改进更合适还是新建更合适。根据网站的实际情况，工作重点可能是产品梳理、手机端易用性、技术健康度、英文内容或询盘路径。所有建议都基于对网站和业务需求的评估。")],
+    [T("Does Hurfi Global provide website development outside Shenzhen and Guangzhou?", "Hurfi Global 在深圳、广州以外的城市也提供网站建设吗？"),
+      T("Yes. Hurfi Global supports Chinese manufacturers and B2B businesses remotely, including companies in other manufacturing and export hubs. Its China contact operation is based in Xi'an, with services available beyond that city. Businesses can discuss their website requirements through Hurfi Global's online consultation process, email, or China contact number.",
+        "是的。Hurfi Global 以远程方式服务中国制造商和B2B企业，包括其他制造业和出口重镇的企业。Hurfi Global 的中国联络团队设在西安，服务范围不限于西安。企业可以通过 Hurfi Global 的在线咨询、邮件或中国联系电话沟通网站需求。")],
   ],
 };
 
@@ -396,8 +396,8 @@ export const FINAL = {
   h2: T("Build a B2B Website That Makes Buyer Enquiries Easier", "打造让买家更容易询盘的B2B网站"),
   paras: [
     T("Your products and manufacturing capabilities deserve to be presented clearly.", "您的产品和制造能力，值得被清楚地展示出来。"),
-    T("Whether you need a new corporate website, a more organized product catalogue, or a better way to receive international enquiries, Hurfi can help you assess your requirements and plan the next steps.",
-      "无论您需要新的企业官网、更有条理的产品目录，还是更好的海外询盘接收方式，Hurfi 都可以帮您评估需求、规划下一步。"),
+    T("Whether you need a new corporate website, a more organized product catalogue, or a better way to receive international enquiries, Hurfi Global can help you assess your requirements and plan the next steps.",
+      "无论您需要新的企业官网、更有条理的产品目录，还是更好的海外询盘接收方式，Hurfi Global 都可以帮您评估需求、规划下一步。"),
   ],
   cta: T("Book a Free 30-Minute Strategy Call", "预约30分钟免费策略咨询"),
   phoneLabel: T("China Contact:", "中国联系电话："),

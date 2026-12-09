@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hurfi page generator (Batches 1-3).
+"""Hurfi Global page generator (Batches 1-3).
 
 Idempotent: new pages are written whole; existing pages are only touched
 inside <!-- hurfi:gen:NAME:start/end --> markers or via exact head-tag swaps.
@@ -193,7 +193,7 @@ def head(p):
   <link rel="icon" href="/assets/img/hurfi-icon.svg" type="image/svg+xml">
   <link rel="canonical" href="{SITE}{path}">
 {alt}  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta property="og:site_name" content="Hurfi">
+  <meta property="og:site_name" content="Hurfi Global">
   <meta property="og:type" content="{p.get('og_type', 'website')}">
   <meta property="og:title" content="{E(t)}">
   <meta property="og:description" content="{E(d)}">
@@ -202,7 +202,7 @@ def head(p):
   <meta property="og:image" content="{OG_IMAGE}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Hurfi — export marketing for Chinese manufacturers">
+  <meta property="og:image:alt" content="Hurfi Global — export marketing for Chinese manufacturers">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{E(t)}">
   <meta name="twitter:description" content="{E(d)}">
@@ -239,7 +239,7 @@ def localize_zh(chunk):
 
 # Hostinger Agency Partner placements on the Chinese pages (same markup as the live pages)
 ZH_PARTNER_PILL = '        <p><a class="rk-hero-partner rk-hero-partner--inline" href="https://www.hostinger.com?REFERRALCODE=DSZYASIRA579" target="_blank" rel="sponsored noopener">\n          <img src="/assets/img/partners/hostinger-partner-brand-dark.svg" alt="Hostinger 合作伙伴徽章" width="72" height="27" decoding="async">\n          <span class="rk-hero-partner-text"><strong>Hostinger® 官方合作伙伴机构</strong><span class="rk-hero-partner-sub"><span aria-hidden="true"> · </span>我们托管的网站享有 Hostinger 优先技术支持</span></span>\n        </a></p>\n'
-ZH_PARTNER_WD = '    <section class="hx-partner" aria-labelledby="hx-partner-title">\n      <div class="hx-partner-card">\n        <a class="hx-partner-badge" href="https://www.hostinger.com?REFERRALCODE=DSZYASIRA579" target="_blank" rel="sponsored noopener"><img src="/assets/img/partners/hostinger-partner-brand-dark.svg" alt="Hostinger 官方合作伙伴机构徽章（Official Hostinger Agency Partner）" width="160" height="60" loading="lazy" decoding="async"></a>\n        <div class="hx-partner-copy">\n          <p class="hx-partner-kicker">主机托管</p>\n          <h2 id="hx-partner-title">由 Hostinger® 官方合作伙伴机构提供主机托管</h2>\n          <p>Hurfi 是 Hostinger® 合作伙伴计划（Hostinger Partner Program）经过认证的成员。我们建设的网站可以托管在 Hostinger 上，由我们的团队完成部署；作为合作伙伴，我们享有 Hostinger 的优先技术支持。</p>\n          <p class="hx-partner-link"><a href="https://www.hostinger.com?REFERRALCODE=DSZYASIRA579" target="_blank" rel="sponsored noopener">查看 Hostinger 为 Hurfi 提供的合作伙伴页面 <span aria-hidden="true">↗</span></a> <span class="hx-partner-note">推荐链接</span></p>\n        </div>\n      </div>\n    </section>\n\n'
+ZH_PARTNER_WD = '    <section class="hx-partner" aria-labelledby="hx-partner-title">\n      <div class="hx-partner-card">\n        <a class="hx-partner-badge" href="https://www.hostinger.com?REFERRALCODE=DSZYASIRA579" target="_blank" rel="sponsored noopener"><img src="/assets/img/partners/hostinger-partner-brand-dark.svg" alt="Hostinger 官方合作伙伴机构徽章（Official Hostinger Agency Partner）" width="160" height="60" loading="lazy" decoding="async"></a>\n        <div class="hx-partner-copy">\n          <p class="hx-partner-kicker">主机托管</p>\n          <h2 id="hx-partner-title">由 Hostinger® 官方合作伙伴机构提供主机托管</h2>\n          <p>Hurfi Global 是 Hostinger® 合作伙伴计划（Hostinger Partner Program）经过认证的成员。我们建设的网站可以托管在 Hostinger 上，由我们的团队完成部署；作为合作伙伴，我们享有 Hostinger 的优先技术支持。</p>\n          <p class="hx-partner-link"><a href="https://www.hostinger.com?REFERRALCODE=DSZYASIRA579" target="_blank" rel="sponsored noopener">查看 Hostinger 为 Hurfi Global 提供的合作伙伴页面 <span aria-hidden="true">↗</span></a> <span class="hx-partner-note">推荐链接</span></p>\n        </div>\n      </div>\n    </section>\n\n'
 ZH_PARTNER_FOOT = ('>Hostinger® 官方合作伙伴机构</a></p>', '>Hostinger® 官方合作伙伴机构（Official Hostinger Agency Partner）</a></p>')
 
 def page(p, main):
@@ -368,7 +368,7 @@ def build_cities(cities, ins=None):
       <h2 id="mean-title">What this means for a {E(c['city'])} manufacturer’s website</h2>
 {meaning}    </section>
     <section class="brief hx-prose" aria-labelledby="appr-title">
-      <h2 id="appr-title">How Hurfi works with {E(c['city'])} manufacturers</h2>
+      <h2 id="appr-title">How Hurfi Global works with {E(c['city'])} manufacturers</h2>
 {ul(c['approach'])}{cards(SERVICES)}    </section>
 '''
         if c.get('start'):
@@ -389,7 +389,7 @@ def build_cities(cities, ins=None):
 '''
         main += f'''    <section class="brief hx-sources" aria-labelledby="src-title">
       <h2 id="src-title">Sources</h2>
-      <p>Figures are quoted from the official sources below and were checked on the date shown. They describe the city, not any Hurfi client.</p>
+      <p>Figures are quoted from the official sources below and were checked on the date shown. They describe the city, not any Hurfi Global client.</p>
       <ol class="hx-src-list">
 {srcs}      </ol>
       <p><a class="desk-link" href="/locations/china/#{c['anchor']}">Back to the China directory</a></p>
@@ -397,7 +397,7 @@ def build_cities(cities, ins=None):
 '''
         ld = [org_ld(), crumbs_ld(bc),
               {"@context": "https://schema.org", "@type": "WebPage", "name": c['h1'], "url": SITE + path, "description": c['description'], "inLanguage": "en",
-               "isPartOf": {"@type": "WebSite", "name": "Hurfi", "url": SITE + "/"}, "about": {"@type": "City", "name": c['city'], "containedInPlace": {"@type": "AdministrativeArea", "name": c['province'] + ", China"}},
+               "isPartOf": {"@type": "WebSite", "name": "Hurfi Global", "url": SITE + "/"}, "about": {"@type": "City", "name": c['city'], "containedInPlace": {"@type": "AdministrativeArea", "name": c['province'] + ", China"}},
                "provider": {"@id": SITE + "/#organization"}, "dateModified": TODAY},
               faq_ld(c['faq'])]
         wr(path.strip('/') + '/index.html', page(dict(title=c['title'], description=c['description'], path=path, data_page='location', ld=ld), main))
@@ -435,7 +435,7 @@ def build_insights(ins, cities=None):
         if v1c:
             rel_more += '\n        <p class="hx-toc-title">City guides</p>\n        <ul>%s<li><a href="/locations/#city-guides">All city guides</a></li></ul>' % ''.join('<li><a href="/locations/china/%s/">%s</a></li>' % (x, E(cities[x]['city'])) for x in v1c if x in cities)
         date_h = human_date(a['published'])
-        main = hero('Insights', a['h1'], a['lead'], meta='By the Hurfi team · <time datetime="%s">%s</time>' % (a['published'], date_h), cta2=('See our work', '/projects/')) + crumbs_nav(bc)
+        main = hero('Insights', a['h1'], a['lead'], meta='By the Hurfi Global team · <time datetime="%s">%s</time>' % (a['published'], date_h), cta2=('See our work', '/projects/')) + crumbs_nav(bc)
         main += f'''    <div class="hx-article">
       <nav class="hx-toc" aria-label="On this page"><p class="hx-toc-title">On this page</p><ol>{toc}</ol></nav>
       <article class="hx-article-body">
@@ -463,7 +463,7 @@ def sid_peek(s):
     return 's-' + b if b[:1].isdigit() else b
 
 def iso_dt(d):
-    """Article dates with a time zone, as Google asks (ISO 8601; Hurfi publishes from Asia/Dhaka)."""
+    """Article dates with a time zone, as Google asks (ISO 8601; Hurfi Global publishes from Asia/Dhaka)."""
     return d + 'T09:00:00+06:00' if len(d) == 10 else d
 
 def human_date(iso):
@@ -495,7 +495,7 @@ def build_zh(zh):
         alts = [('zh-Hans', z['path']), ('en', z['en']), ('x-default', z['en'])]
         ld = [org_ld()]
         if key == 'home':
-            ld.append({"@context": "https://schema.org", "@type": "WebPage", "name": z['h1'], "url": SITE + z['path'], "description": z['description'], "inLanguage": "zh-Hans", "isPartOf": {"@type": "WebSite", "name": "Hurfi", "url": SITE + "/"}})
+            ld.append({"@context": "https://schema.org", "@type": "WebPage", "name": z['h1'], "url": SITE + z['path'], "description": z['description'], "inLanguage": "zh-Hans", "isPartOf": {"@type": "WebSite", "name": "Hurfi Global", "url": SITE + "/"}})
         else:
             ld.append(crumbs_ld(bc))
             ld.append({"@context": "https://schema.org", "@type": "Service", "name": z['h1'], "serviceType": ZH_SVC[key], "url": SITE + z['path'], "description": z['description'],
@@ -589,7 +589,7 @@ def build_sectors(sectors, cities, ins=None):
         s = add_hx_css(s)
         bc = [('Home', '/'), ('Industries', '/industries/'), (x['name'], path)]
         s = set_ld(s, [org_ld(), crumbs_ld(bc), {"@context": "https://schema.org", "@type": "WebPage", "name": x['h1'], "url": SITE + path, "description": x['description'], "inLanguage": "en",
-                       "isPartOf": {"@type": "WebSite", "name": "Hurfi", "url": SITE + "/"}, "provider": {"@id": SITE + "/#organization"}, "dateModified": TODAY}, faq_ld(x['faq'])])
+                       "isPartOf": {"@type": "WebSite", "name": "Hurfi Global", "url": SITE + "/"}, "provider": {"@id": SITE + "/#organization"}, "dateModified": TODAY}, faq_ld(x['faq'])])
         wr(rel, s)
 
 ZH_OF = {'/': '/zh/', '/services/website-development/': '/zh/services/website-development/', '/services/seo/': '/zh/services/seo/',
@@ -610,7 +610,7 @@ def build_services(pages):
         s = set_block(s, 'service-body', body, before='    <section class="brief" aria-labelledby="other-title">')
         s = add_hx_css(s)
         s = set_alternates(s, [('en', path), ('zh-Hans', ZH_OF[path]), ('x-default', path)])
-        name = re.sub(r' \| Hurfi$', '', v['title'])
+        name = re.sub(r' \| Hurfi Global$', '', v['title'])
         bc = [('Home', '/'), ('Services', '/services/'), (name, path)]
         s = set_ld(s, [org_ld(), crumbs_ld(bc), {"@context": "https://schema.org", "@type": "Service", "name": v['h1'], "url": SITE + path, "description": v['description'],
                        "provider": {"@id": SITE + "/#organization"}, "areaServed": {"@type": "Country", "name": "China"}, "audience": {"@type": "BusinessAudience", "name": "Chinese manufacturers, suppliers and exporters"}},
@@ -628,7 +628,7 @@ def build_oem(pg):
     main += faq_block(o['faq'])
     main += '    <p class="brief"><a class="desk-link" href="/industries/">All industries</a></p>\n'
     ld = [org_ld(), crumbs_ld(bc), {"@context": "https://schema.org", "@type": "WebPage", "name": o['h1'], "url": SITE + path, "description": o['description'], "inLanguage": "en",
-          "isPartOf": {"@type": "WebSite", "name": "Hurfi", "url": SITE + "/"}, "provider": {"@id": SITE + "/#organization"}, "dateModified": TODAY}, faq_ld(o['faq'])]
+          "isPartOf": {"@type": "WebSite", "name": "Hurfi Global", "url": SITE + "/"}, "provider": {"@id": SITE + "/#organization"}, "dateModified": TODAY}, faq_ld(o['faq'])]
     wr('industries/oem-odm/index.html', page(dict(title=o['title'], description=o['description'], path=path, data_page='industry', ld=ld), main))
 
 def build_home(pg):
@@ -653,7 +653,7 @@ def build_locations(pg, cities):
     s = set_head(s, l['title'], l['description'])
     s = s.replace('<header class="about-hero">', '<header class="about-hero hx-hero">', 1)
     s = s.replace('<h1>Locations</h1>', '<h1>China manufacturing regions we serve</h1>', 1)
-    body = '    <section class="brief" id="city-guides" aria-labelledby="cityguide-title">\n      <h2 id="cityguide-title">City guides</h2>\n      <p>Guides for manufacturers in %d Chinese cities, based on official industry statistics. Hurfi’s China office is in Xi’an; we work with manufacturers in the other cities remotely, and we do not have local offices there.</p>\n' % len(cities)
+    body = '    <section class="brief" id="city-guides" aria-labelledby="cityguide-title">\n      <h2 id="cityguide-title">City guides</h2>\n      <p>Guides for manufacturers in %d Chinese cities, based on official industry statistics. Hurfi Global’s China office is in Xi’an; we work with manufacturers in the other cities remotely, and we do not have local offices there.</p>\n' % len(cities)
     seen = set()
     for name, slugs in REGIONS:
         cs = [cities[x] for x in slugs if x in cities]
@@ -762,7 +762,7 @@ def prof_ld():
     services, audience = prof.pop('serviceType'), prof.pop('audience')
     prof = _with_id(prof, SITE + '/#professionalservice')
     prof['address'] = ORG['address']
-    prof['hasOfferCatalog'] = {"@type": "OfferCatalog", "name": "Hurfi services", "itemListElement": [
+    prof['hasOfferCatalog'] = {"@type": "OfferCatalog", "name": "Hurfi Global services", "itemListElement": [
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": x, "serviceType": x, "audience": audience,
                                            "provider": {"@id": ORG_ID}}} for x in services]}
     return prof
@@ -883,7 +883,7 @@ def link_list(items):
     return '<ul class="hx-linklist">%s</ul>' % ''.join('<li><a href="%s">%s</a></li>' % (u, E(n)) for n, u in items)
 
 
-# ---------------------------------------------------------------- Hurfi's own social posts (brand work, not client results)
+# ---------------------------------------------------------------- Hurfi Global's own social posts (brand work, not client results)
 _POSTS = None
 def posts():
     global _POSTS
@@ -901,9 +901,9 @@ def pick_posts(key, tags, n=3):
         out.append(pool.pop(h % len(pool))); h //= 7
     return out
 
-def posts_strip(slugs, title='Hurfi on social media', lead=None, ident='posts-title'):
+def posts_strip(slugs, title='Hurfi Global on social media', lead=None, ident='posts-title'):
     P = posts()
-    lead = lead or 'A few of Hurfi’s own social media posts for manufacturers. They show our brand work and how we talk to factories; they are not client results.'
+    lead = lead or 'A few of Hurfi Global’s own social media posts for manufacturers. They show our brand work and how we talk to factories; they are not client results.'
     figs = ''.join('        <figure class="hx-post"><img src="/assets/img/hurfi-post/web/%s.webp" alt="%s" width="%d" height="%d" loading="lazy" decoding="async"></figure>\n' % (k, E(P[k]['alt']), P[k]['w'], P[k]['h']) for k in slugs)
     return f'''    <section class="brief hx-posts" aria-labelledby="{ident}">
       <h2 id="{ident}">{E(title)}</h2>
@@ -942,7 +942,7 @@ def build_city2(c, cities, ins):
         toc += [x for x, ok in ((('zones-title', 'Zones and districts'), bool(c.get('zones'))), (('logi-title', 'Ports, logistics and fairs'), bool(c.get('logistics'))),
                                 (('exp-title', 'Export markets'), True), (('chal-title', 'Online challenges'), True)) if ok]
     toc += [('buyerq-title', 'Buyer questions'), ('play-title', 'Playbook'),
-           ('svc-title', 'How Hurfi helps'), ('rk-faq-title', 'FAQ'), ('related-title', 'Related pages'), ('src-title', 'Sources')]
+           ('svc-title', 'How Hurfi Global helps'), ('rk-faq-title', 'FAQ'), ('related-title', 'Related pages'), ('src-title', 'Sources')]
     main = hero('China · ' + c['province'] if c['province'] != c['city'] else 'China · ' + c['city'], c['h1'], c['lead'], note=c['remote'],
                 cta2=('Contact us', '/contact/')) + crumbs_nav(bc)
     main += '    <nav class="brief hx-onpage" aria-label="On this page"><p class="hx-toc-title">On this page</p><ul>%s</ul></nav>\n' % ''.join('<li><a href="#%s">%s</a></li>' % (i, E(t)) for i, t in toc)
@@ -954,7 +954,7 @@ def build_city2(c, cities, ins):
       <ul class="hx-list">
 {facts}      </ul>
       <p>{md(c['context_after'])}</p>
-{figure(img, 'Infographic of four 2025 official figures for %s: %s.' % (c['city'], tiles), 'Infographic by Hurfi, drawn from the official sources listed below (%s). Figures describe the city, not any Hurfi client.' % c['srcline'])}    </section>
+{figure(img, 'Infographic of four 2025 official figures for %s: %s.' % (c['city'], tiles), 'Infographic by Hurfi Global, drawn from the official sources listed below (%s). Figures describe the city, not any Hurfi Global client.' % c['srcline'])}    </section>
 '''
     cl = ''.join('        <article class="brief-card"><h3><a href="%s">%s</a></h3><p>%s</p></article>\n' % (u, E(t), md(b)) for t, b, u in c['clusters'])
     main += f'''    <section class="brief" aria-labelledby="clusters-title">
@@ -1010,7 +1010,7 @@ def build_city2(c, cities, ins):
     </section>
 '''
     main += cta_band('Want this mapped to your factory?', 'Book a free consultation and we will look at your current site, products and markets, and suggest which of these steps to take first. Prefer to write first? Use the contact form.', 'midcta-title')
-    main += services_block('How Hurfi helps %s manufacturers' % c['city'], c['svc'], extra=c['help'])
+    main += services_block('How Hurfi Global helps %s manufacturers' % c['city'], c['svc'], extra=c['help'])
     main += posts_strip(pick_posts(c['slug'], ('mfg', 'seo', 'web')))
     main += process_block()
     main += faq_block(c['faq'], title='Questions from %s manufacturers' % c['city'])
@@ -1031,11 +1031,11 @@ def build_city2(c, cities, ins):
       <p><a class="desk-link" href="/locations/china/#{c['anchor']}">{city} in the China directory</a></p>
     </section>
 '''
-    main += sources_block(c['sources'], 'Figures are quoted from the official sources below and were checked on the date shown. They describe the city, not any Hurfi client. Guidance links are to the publisher’s own documentation.', refs)
+    main += sources_block(c['sources'], 'Figures are quoted from the official sources below and were checked on the date shown. They describe the city, not any Hurfi Global client. Guidance links are to the publisher’s own documentation.', refs)
     main += cta_band('Talk to us about %s' % c['city'], 'A first consultation is free and there is no obligation. Tell us what you make and where you want to sell.', 'endcta-title')
     ld = [org_ld(), crumbs_ld(bc),
           {"@context": "https://schema.org", "@type": "WebPage", "name": c['h1'], "url": SITE + path, "description": c['description'], "inLanguage": "en",
-           "isPartOf": {"@type": "WebSite", "name": "Hurfi", "url": SITE + "/"}, "about": {"@type": "City", "name": c['city'], "containedInPlace": {"@type": "AdministrativeArea", "name": (c['province'] + ", China") if c['province'] != c['city'] else "China"}},
+           "isPartOf": {"@type": "WebSite", "name": "Hurfi Global", "url": SITE + "/"}, "about": {"@type": "City", "name": c['city'], "containedInPlace": {"@type": "AdministrativeArea", "name": (c['province'] + ", China") if c['province'] != c['city'] else "China"}},
            "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + img, "width": 1200, "height": 675},
            "provider": {"@id": SITE + "/#organization"}, "dateModified": TODAY},
           faq_ld(c['faq'])]
@@ -1054,10 +1054,10 @@ def build_insight2(a, ins, cities):
     for n, s in enumerate(a['sections']):
         secs += section(s, 'hx-article-sec')
         if n == 0:
-            secs += figure(img, 'Diagram of the steps covered in this guide: ' + '; '.join('%d. %s' % (i + 1, t) for i, t in enumerate(a['steps'])) + '.', 'Diagram by Hurfi summarising this guide.')
+            secs += figure(img, 'Diagram of the steps covered in this guide: ' + '; '.join('%d. %s' % (i + 1, t) for i, t in enumerate(a['steps'])) + '.', 'Diagram by Hurfi Global summarising this guide.')
         if n == a.get('mid_after', 2):
             secs += cta_band('Want a second opinion on your site?', 'Book a free consultation and we will review your website against this guide, or send us a question through the contact form.', 'midcta-title').replace('<section class="brief hx-cta-band"', '<section class="hx-cta-band hx-cta-inline"')
-    toc_items = [(sid_peek(s), plain(s['h2'])) for s in a['sections']] + [('svc-title', 'How Hurfi helps'), ('rk-faq-title', 'Common questions'), ('src-title', 'Sources')]
+    toc_items = [(sid_peek(s), plain(s['h2'])) for s in a['sections']] + [('svc-title', 'How Hurfi Global helps'), ('rk-faq-title', 'Common questions'), ('src-title', 'Sources')]
     toc = ''.join('<li><a href="#%s">%s</a></li>' % (i, E(t)) for i, t in toc_items)
     sn = sector_names()
     rel = ''.join('<li><a href="/insights/%s/">%s</a></li>' % (x, E(ins[x]['h1'])) for x in dict.fromkeys(a['related'] + ins_linking(ins, path)) if x in ins)
@@ -1067,7 +1067,7 @@ def build_insight2(a, ins, cities):
     pvs = provinces()
     pvl = ''.join('<li><a href="/locations/china/%s/">%s</a></li>' % (x, E(pvs[x]['name'])) for x in mpv)
     date_h = human_date(a['published'])
-    main = hero('Insights', a['h1'], a['lead'], meta='By the Hurfi team · <time datetime="%s">%s</time>' % (a['published'], date_h), cta2=('See our work', '/projects/')) + crumbs_nav(bc)
+    main = hero('Insights', a['h1'], a['lead'], meta='By the Hurfi Global team · <time datetime="%s">%s</time>' % (a['published'], date_h), cta2=('See our work', '/projects/')) + crumbs_nav(bc)
     main += f'''    <div class="hx-article">
       <nav class="hx-toc" aria-label="On this page"><p class="hx-toc-title">On this page</p><ol>{toc}</ol></nav>
       <article class="hx-article-body">
@@ -1083,14 +1083,14 @@ def build_insight2(a, ins, cities):
       </aside>
     </div>
 '''
-    main += services_block('How Hurfi helps with this', a['svc'], lead='Hurfi offers four services for manufacturers selling abroad. Here is how each one relates to this guide.')
+    main += services_block('How Hurfi Global helps with this', a['svc'], lead='Hurfi Global offers four services for manufacturers selling abroad. Here is how each one relates to this guide.')
     main += posts_strip(pick_posts(a['slug'], INS_POST_TAGS.get(a['slug'], ('seo', 'web'))))
     main += faq_block(a['faq'], title='Common questions')
     main += sources_block(a['sources'], 'External guidance quoted in this article, checked on the date shown. Links open the publisher’s own page.', refs)
     main += cta_band('Put this guide to work', 'A first consultation is free. We will look at your site and tell you which parts of this guide matter most for you.', 'endcta-title')
     ld = [org_ld(), crumbs_ld(bc),
           {"@context": "https://schema.org", "@type": "WebPage", "@id": SITE + path, "name": a['h1'], "url": SITE + path, "description": a['description'], "inLanguage": "en",
-           "isPartOf": {"@type": "WebSite", "name": "Hurfi", "url": SITE + "/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + img, "width": 1200, "height": 675}, "dateModified": a.get('modified', a['published'])},
+           "isPartOf": {"@type": "WebSite", "name": "Hurfi Global", "url": SITE + "/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + img, "width": 1200, "height": 675}, "dateModified": a.get('modified', a['published'])},
           {"@context": "https://schema.org", "@type": "Article", "headline": a['h1'], "description": a['description'], "url": SITE + path, "mainEntityOfPage": SITE + path,
            "datePublished": iso_dt(a['published']), "dateModified": iso_dt(a.get('modified', a['published'])), "inLanguage": "en", "image": SITE + img,
            "author": {"@id": SITE + "/#organization"}, "publisher": {"@id": SITE + "/#organization"}},
@@ -1119,7 +1119,7 @@ def build_sector2(x, cities, provs, ins):
     short = E(x['short'])
     toc = [('figs-title', 'Sector figures'), ('groups-title', 'What buyers compare'), ('std-title', 'Standards and documents'),
            ('buyerq-title', 'Buyer questions'), ('play-title', 'Playbook'), ('where-title', 'Where it is made'),
-           ('svc-title', 'How Hurfi helps'), ('niche-title', 'Niches'), ('rk-faq-title', 'FAQ'), ('related-title', 'Related pages'), ('src-title', 'Sources')]
+           ('svc-title', 'How Hurfi Global helps'), ('niche-title', 'Niches'), ('rk-faq-title', 'FAQ'), ('related-title', 'Related pages'), ('src-title', 'Sources')]
     main = hero('Industries', x['h1'], x['lead'], note=x.get('note'), cta2=('Contact us', '/contact/')) + crumbs_nav(bc)
     main += '    <nav class="brief hx-onpage" aria-label="On this page"><p class="hx-toc-title">On this page</p><ul>%s</ul></nav>\n' % ''.join('<li><a href="#%s">%s</a></li>' % (i, E(t)) for i, t in toc)
     img = '/assets/img/guides/sector-%s.webp' % sl
@@ -1130,7 +1130,7 @@ def build_sector2(x, cities, provs, ins):
       <ul class="hx-list">
 {flist(x['facts'])}      </ul>
       <p>{md(x['figs_after'])}</p>
-{figure(img, 'Infographic of four figures for %s: %s.' % (x['name'], tiles), 'Infographic by Hurfi, drawn from the sources listed below (%s). Figures describe the sector, not any Hurfi client.' % x['srcline'])}    </section>
+{figure(img, 'Infographic of four figures for %s: %s.' % (x['name'], tiles), 'Infographic by Hurfi Global, drawn from the sources listed below (%s). Figures describe the sector, not any Hurfi Global client.' % x['srcline'])}    </section>
 '''
     gr = ''.join('        <article class="brief-card"><h3>%s</h3><p>%s</p></article>\n' % (E(t), md(b)) for t, b in x['groups'])
     main += f'''    <section class="brief" aria-labelledby="groups-title">
@@ -1172,18 +1172,18 @@ def build_sector2(x, cities, provs, ins):
       <p>{md(x['where_intro'])}</p>
       <ul class="hx-list">
 {cl}      </ul>
-      <p>Province guides: {', '.join('<a href="%s">%s</a>' % (u, E(n)) for n, u in pv)}. These pages describe the places, not Hurfi offices; Hurfi works remotely from Xi’an and Bogura.</p>
+      <p>Province guides: {', '.join('<a href="%s">%s</a>' % (u, E(n)) for n, u in pv)}. These pages describe the places, not Hurfi Global offices; Hurfi Global works remotely from Xi’an and Bogura.</p>
     </section>
 '''
-    main += services_block('How Hurfi helps %s manufacturers' % x['short'], x['svc'], lead='Four services, each set up for how buyers in this sector search and compare.')
+    main += services_block('How Hurfi Global helps %s manufacturers' % x['short'], x['svc'], lead='Four services, each set up for how buyers in this sector search and compare.')
     if x.get('post'):
         P = posts(); k = x['post'][0]
         main += f'''    <section class="brief hx-posts" aria-labelledby="posts-title">
-      <h2 id="posts-title">From Hurfi’s own social media</h2>
+      <h2 id="posts-title">From Hurfi Global’s own social media</h2>
       <div class="hx-post-single">
         <figure class="hx-post"><img src="/assets/img/hurfi-post/web/{k}.webp" alt="{E(P[k]['alt'])}" width="{P[k]['w']}" height="{P[k]['h']}" loading="lazy" decoding="async"></figure>
         <div>
-          <p>{md(x['post'][1])} It is Hurfi’s own brand work, not a client result.</p>
+          <p>{md(x['post'][1])} It is Hurfi Global’s own brand work, not a client result.</p>
           <p class="hx-post-note">Want posts like this for your factory? See <a href="/services/social-media-management/">social media management</a>.</p>
         </div>
       </div>
@@ -1212,11 +1212,11 @@ def build_sector2(x, cities, provs, ins):
       </div>
     </section>
 '''
-    main += sources_block(x['sources'], 'Figures and rules are quoted from the sources below and were checked on the date shown. Industry figures describe the sector, not any Hurfi client; check the current text of any regulation or standard before relying on it.', refs)
+    main += sources_block(x['sources'], 'Figures and rules are quoted from the sources below and were checked on the date shown. Industry figures describe the sector, not any Hurfi Global client; check the current text of any regulation or standard before relying on it.', refs)
     main += cta_band('Talk to us about your %s products' % x['short'], 'A first consultation is free and there is no obligation. Tell us what you make, who buys it and where you want to sell.', 'endcta-title')
     ld = [org_ld(), crumbs_ld(bc),
           {"@context": "https://schema.org", "@type": "WebPage", "name": x['h1'], "url": SITE + path, "description": x['description'], "inLanguage": "en",
-           "isPartOf": {"@type": "WebSite", "name": "Hurfi", "url": SITE + "/"}, "about": {"@type": "Thing", "name": x['name']},
+           "isPartOf": {"@type": "WebSite", "name": "Hurfi Global", "url": SITE + "/"}, "about": {"@type": "Thing", "name": x['name']},
            "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + img, "width": 1200, "height": 675},
            "provider": {"@id": SITE + "/#organization"}, "dateModified": TODAY},
           faq_ld(x['faq'])]
@@ -1244,8 +1244,8 @@ def build_smm_posts():
     P = posts()
     car = sorted(k for k in P if P[k]['tag'] == 'carousel')
     single = ['normal-people-vs-digital-marketer', 'attract-the-right-global-buyers', 'global-buyers-dont-just-search-they-verify', 'brand-not-built-by-one-thread', 'make-your-brand-stand-tall-globally', 'your-factory-builds-what-the-world-needs']
-    body = posts_strip(single, title='Examples of Hurfi’s own posts', lead='These are posts from Hurfi’s own social media, shown as examples of the visual style and messages we write for manufacturers. They are our brand work, not client results.', ident='posts-title')
-    body += posts_strip(car, title='A five-slide carousel from Hurfi’s feed', lead='Carousels let a factory explain who it is, what it does and how it works in one swipeable post. This is one of ours.', ident='carousel-title').replace('      <p class="hx-post-note">Want posts like these for your factory? See <a href="/services/social-media-management/">social media management</a>.</p>\n', '')
+    body = posts_strip(single, title='Examples of Hurfi Global’s own posts', lead='These are posts from Hurfi Global’s own social media, shown as examples of the visual style and messages we write for manufacturers. They are our brand work, not client results.', ident='posts-title')
+    body += posts_strip(car, title='A five-slide carousel from Hurfi Global’s feed', lead='Carousels let a factory explain who it is, what it does and how it works in one swipeable post. This is one of ours.', ident='carousel-title').replace('      <p class="hx-post-note">Want posts like these for your factory? See <a href="/services/social-media-management/">social media management</a>.</p>\n', '')
     s = set_block(s, 'smm-posts', body, before='    <section class="brief" aria-labelledby="other-title">')
     wr(rel, s)
 
@@ -1270,7 +1270,7 @@ def ins_out(ins):
 
 def mentioned_places(a):
     """Province hubs and city guides named in an insight's own text (not its sources), so the
-    aside can link them now that the guides exist. Xi'an is skipped: it is named as Hurfi's office."""
+    aside can link them now that the guides exist. Xi'an is skipped: it is named as Hurfi Global's office."""
     body = json.dumps([a.get('lead'), a.get('sections'), a.get('faq')], ensure_ascii=False).replace('\u2019', "'")
     pv = [k for k, p in provinces().items() if re.search(r'\b%s\b' % re.escape(p['name']), body)]
     cs = []
@@ -1418,8 +1418,8 @@ def build_province(p, provs, cities, ins):
             out += '        <li>%s%s</li>\n' % (md(text), sup)
         return out
     toc = [('ctx-title', 'Official figures'), ('guides-title', 'City guides')] + ([('more-title', 'More manufacturing cities')] if p['smaller'] else []) + [
-           ('dir-title', 'Other cities'), ('play-title', 'Priorities'), ('svc-title', 'How Hurfi helps'), ('rk-faq-title', 'FAQ'), ('related-title', 'Related pages'), ('src-title', 'Sources')]
-    main = hero('China · Province guide', p['h1'], p['lead'], note='Hurfi’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in %s; we work with manufacturers there remotely.' % p['name'], cta2=('Contact us', '/contact/')) + crumbs_nav(bc)
+           ('dir-title', 'Other cities'), ('play-title', 'Priorities'), ('svc-title', 'How Hurfi Global helps'), ('rk-faq-title', 'FAQ'), ('related-title', 'Related pages'), ('src-title', 'Sources')]
+    main = hero('China · Province guide', p['h1'], p['lead'], note='Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in %s; we work with manufacturers there remotely.' % p['name'], cta2=('Contact us', '/contact/')) + crumbs_nav(bc)
     main += '    <nav class="brief hx-onpage" aria-label="On this page"><p class="hx-toc-title">On this page</p><ul>%s</ul></nav>\n' % ''.join('<li><a href="#%s">%s</a></li>' % (i, E(t)) for i, t in toc)
     img = '/assets/img/guides/province-%s.webp' % p['slug']
     tiles = '; '.join('%s %s' % (b, l) for b, l in p['tiles'])
@@ -1429,7 +1429,7 @@ def build_province(p, provs, cities, ins):
       <ul class="hx-list">
 {flist(p['facts'])}      </ul>
       <p>{md(p['after'])}</p>
-{figure(img, 'Infographic of four 2025 official figures for %s: %s.' % (p['name'], tiles), 'Infographic by Hurfi, drawn from the official sources listed below (%s). Figures describe the province, not any Hurfi client.' % p['srcline'])}    </section>
+{figure(img, 'Infographic of four 2025 official figures for %s: %s.' % (p['name'], tiles), 'Infographic by Hurfi Global, drawn from the official sources listed below (%s). Figures describe the province, not any Hurfi Global client.' % p['srcline'])}    </section>
 '''
     gl = ''.join('        <a class="ind-card" href="/locations/china/%s/"><h3>%s</h3><p>%s</p><span class="ind-go" aria-hidden="true">→</span></a>\n' % (sl, E(cities[sl]['city']), md(b)) for sl, b in p['guides'] if sl in cities)
     main += f'''    <section class="brief" aria-labelledby="guides-title">
@@ -1471,7 +1471,7 @@ def build_province(p, provs, cities, ins):
     </section>
 '''
     main += cta_band('Want this mapped to your factory?', 'Book a free consultation and we will look at your current site, products and markets, and suggest which of these steps to take first.', 'midcta-title')
-    main += services_block('How Hurfi helps %s manufacturers' % p['name'], p['svc'])
+    main += services_block('How Hurfi Global helps %s manufacturers' % p['name'], p['svc'])
     main += process_block()
     main += faq_block(p['faq'], title='Questions from %s manufacturers' % p['name'])
     sn = sector_names()
@@ -1488,12 +1488,12 @@ def build_province(p, provs, cities, ins):
       <p><a class="desk-link" href="/locations/china/#{p['anchor']}">{name} in the China directory</a></p>
     </section>
 '''
-    main += sources_block(p['sources'], 'Figures are quoted from the official sources below and were checked on the date shown. They describe the province or city, not any Hurfi client.', refs)
+    main += sources_block(p['sources'], 'Figures are quoted from the official sources below and were checked on the date shown. They describe the province or city, not any Hurfi Global client.', refs)
     main += cta_band('Talk to us about %s' % p['name'], 'A first consultation is free and there is no obligation. Tell us what you make and where you want to sell.', 'endcta-title')
     items = [{"@type": "ListItem", "position": n + 1, "name": cities[sl]['city'], "url": SITE + '/locations/china/%s/' % sl} for n, (sl, _) in enumerate(x for x in p['guides'] if x[0] in cities)]
     ld = [org_ld(), crumbs_ld(bc),
           {"@context": "https://schema.org", "@type": "CollectionPage", "name": p['h1'], "url": SITE + path, "description": p['description'], "inLanguage": "en",
-           "isPartOf": {"@type": "WebSite", "name": "Hurfi", "url": SITE + "/"}, "about": {"@type": "AdministrativeArea", "name": p['name'] + ", China"},
+           "isPartOf": {"@type": "WebSite", "name": "Hurfi Global", "url": SITE + "/"}, "about": {"@type": "AdministrativeArea", "name": p['name'] + ", China"},
            "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + img, "width": 1200, "height": 675},
            "mainEntity": {"@type": "ItemList", "name": "City guides in " + p['name'], "itemListElement": items},
            "provider": {"@id": SITE + "/#organization"}, "dateModified": TODAY},

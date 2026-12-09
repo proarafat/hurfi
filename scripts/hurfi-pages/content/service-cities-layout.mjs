@@ -1,9 +1,9 @@
-// Layout for the service × city pages: images, statistics bands, trust strip, Hurfi posts.
+// Layout for the service × city pages: images, statistics bands, trust strip, Hurfi Global posts.
 // Pairs are T(English, Chinese), as in service-cities.mjs.
 //
 // Photos come from Wikimedia Commons under the licence shown (author + licence are printed under
 // each photo, as CC BY-SA requires) and were resized to WebP in assets/img/locations/.
-// "card-*" images are Hurfi's own artwork (assets/img/card-img/), converted to WebP.
+// "card-*" images are Hurfi Global's own artwork (assets/img/card-img/), converted to WebP.
 
 const T = (en, zh) => [en, zh];
 const CC = "https://creativecommons.org/licenses/by-sa/4.0/";
@@ -46,7 +46,7 @@ export const IMAGES = {
   "card-web": { src: "/assets/img/locations/card-b2b-website.webp", w: 1200, h: 530, alt: T("A B2B website shown on a laptop", "笔记本电脑上展示的 B2B 网站") },
   "card-seo": { src: "/assets/img/locations/card-seo.webp", w: 1200, h: 532, alt: T("Google search suggestions for SEO companies", "谷歌上搜索 SEO 公司的联想结果") },
   "card-dm": { src: "/assets/img/locations/card-digital-marketing.webp", w: 1200, h: 530, alt: T("The steps of a growth plan: idea, plan, register", "增长计划的步骤：构想、规划、落地") },
-  "card-social": { src: "/assets/img/locations/card-social-content.webp", w: 1200, h: 530, alt: T("Hurfi’s channels: website, SEO, LinkedIn, Instagram, email and WhatsApp", "Hurfi 的渠道：网站、SEO、领英、Instagram、邮件和 WhatsApp") },
+  "card-social": { src: "/assets/img/locations/card-social-content.webp", w: 1200, h: 530, alt: T("Hurfi Global’s channels: website, SEO, LinkedIn, Instagram, email and WhatsApp", "Hurfi Global 的渠道：网站、SEO、领英、Instagram、邮件和 WhatsApp") },
 };
 
 export const HERO_IMAGE = { shenzhen: "sz-skyline", guangzhou: "gz-skyline" };
@@ -60,7 +60,7 @@ export const TRUST = [
 ];
 
 // Per page: imgs = section index -> image key (sections without cards/sub-blocks become a text +
-// image row, alternating sides); stats = section index -> figures band; posts = Hurfi's own posts.
+// image row, alternating sides); stats = section index -> figures band; posts = Hurfi Global's own posts.
 export const LAYOUT = {
   "website-development-agency-shenzhen": { imgs: { 0: "sz-huaqiangbei", 2: "smt", 6: "card-web" },
     stats: { 2: { items: [

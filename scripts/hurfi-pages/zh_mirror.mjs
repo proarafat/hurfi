@@ -209,7 +209,7 @@ function isProse(v) {
 const TRANSLATABLE_ATTRS = new Set(["aria-label", "placeholder", "alt", "title", "data-label", "data-tip"]);
 
 // Brand and product names that stay in Latin script on the Chinese pages.
-const KEEP = new Set(["Hurfi", "Google", "Trustpilot", "Clutch", "LinkedIn", "WeChat", "Behance", "Instagram",
+const KEEP = new Set(["Hurfi Global", "Google", "Trustpilot", "Clutch", "LinkedIn", "WeChat", "Behance", "Instagram",
   "Facebook", "YouTube", "TikTok", "Alibaba", "Made-in-China", "Global Sources", "Hostinger", "GoodFirms", "Upwork", "Fiverr",
   // client logos (alt text)
   "Gapgastro", "Ghorsajan", "Wosny", "ZorgHulpGids", "Goli", "idsein", "Oppein", "BuyCellFix", "KaMatch", "Avidaze"]);
@@ -227,18 +227,18 @@ function place(name, prov) {
 // Sentence patterns that repeat once per city or province. Each returns undefined
 // when a part is unknown, so the string is reported as missing instead of half-done.
 const TEMPLATES = [
-  [/^Hurfi helps B2B manufacturers and suppliers in (.+?), (.+) with websites, SEO, and digital marketing\.$/, (m) => {
+  [/^Hurfi Global helps B2B manufacturers and suppliers in (.+?), (.+) with websites, SEO, and digital marketing\.$/, (m) => {
     const p = place(m[2]), c = place(m[1], m[2]);
     if (!p || !c) return undefined;
-    return "Hurfi 为" + (c === p ? c : p + c) + "的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。";
+    return "Hurfi Global 为" + (c === p ? c : p + c) + "的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。";
   }],
   [/^(.+) city guide$/, (m) => place(m[1]) && place(m[1]) + "城市指南"],
   [/^(.+) in the (.+) guide$/, (m) => place(m[2]) && place(m[1], m[2]) && place(m[2]) + "指南中的" + place(m[1], m[2])],
   [/^(.+) in the China directory$/, (m) => place(m[1]) && "中国地区目录中的" + place(m[1])],
-  [/^Talk to us about (.+)$/, (m) => place(m[1]) && "联系 Hurfi，聊聊" + place(m[1])],
+  [/^Talk to us about (.+)$/, (m) => place(m[1]) && "联系 Hurfi Global，聊聊" + place(m[1])],
   [/^Questions from (.+) manufacturers$/, (m) => place(m[1]) && place(m[1]) + "制造商常见问题"],
-  [/^How Hurfi helps (.+) manufacturers$/, (m) => place(m[1]) && "Hurfi 如何帮助" + place(m[1]) + "制造商"],
-  [/^Does Hurfi have an office in (.+)\?$/, (m) => place(m[1]) && "Hurfi 在" + place(m[1]) + "有办公室吗？"],
+  [/^How Hurfi Global helps (.+) manufacturers$/, (m) => place(m[1]) && "Hurfi Global 如何帮助" + place(m[1]) + "制造商"],
+  [/^Does Hurfi Global have an office in (.+)\?$/, (m) => place(m[1]) && "Hurfi Global 在" + place(m[1]) + "有办公室吗？"],
   [/^Challenges (.+) manufacturers face online$/, (m) => place(m[1]) && place(m[1]) + "制造商在线上面临的挑战"],
   [/^What (.+) makes, according to official data$/, (m) => place(m[1]) && "官方数据所呈现的" + place(m[1]) + "产业"],
   [/^Questions overseas buyers ask (.+) suppliers$/, (m) => place(m[1]) && "海外买家向" + place(m[1]) + "供应商提出的问题"],

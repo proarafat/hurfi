@@ -418,7 +418,7 @@ ${zh && page.meta.keywordsZh ? `  <meta name="keywords" content="${E(page.meta.k
   <link rel="alternate" hreflang="x-default" href="${LANGS.en.url}">
   <!-- hurfi:gen:hreflang:end -->
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta property="og:site_name" content="Hurfi">
+  <meta property="og:site_name" content="Hurfi Global">
   <meta property="og:type" content="website">
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${desc}">

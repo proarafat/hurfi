@@ -47,8 +47,8 @@ const fileOf = (url, L) => (L.key === "zh" ? "zh" + url : url.slice(1)) + "index
 const HAS_ZH = new Set(pages.filter((u) => fs.existsSync(path.join(ROOT, fileOf(u, ZH)))));
 // noindex pages without a twin (thank-you) get a Chinese version from ZH_PAGE_TEXT below.
 const ZH_PAGE_TEXT = {
-  "/thank-you/": [["Thank You | Hurfi", "提交成功 | Hurfi"], ["Hurfi has your inquiry and will follow up.", "我们已收到您的需求，会按您选择的方式尽快联系您。"], ["Inquiry sent", "已提交"],
-    ["Hurfi has your inquiry.", "我们已收到您的需求。"], ["Your note is on its way. We follow up by WeChat, email, or WhatsApp, using the method you chose.", "您的需求已经发出。我们会按您选择的方式，通过微信、邮件或 WhatsApp 联系您。"],
+  "/thank-you/": [["Thank You | Hurfi Global", "提交成功 | Hurfi Global"], ["Hurfi Global has your inquiry and will follow up.", "我们已收到您的需求，会按您选择的方式尽快联系您。"], ["Inquiry sent", "已提交"],
+    ["Hurfi Global has your inquiry.", "我们已收到您的需求。"], ["Your note is on its way. We follow up by WeChat, email, or WhatsApp, using the method you chose.", "您的需求已经发出。我们会按您选择的方式，通过微信、邮件或 WhatsApp 联系您。"],
     ["We read the note first.", "我们会先认真读完您的需求。"], ["The reply comes from Yasir, or from Shahruk when the work is on the China side.", "回复来自 Yasir；涉及中国区的工作，由 Shahruk 跟进。"],
     ["Nothing starts until the brief is clear.", "需求明确之前，不会开始任何工作。"], ["Scope, timing, and the way we talk are agreed before the work begins.", "工作范围、时间安排和沟通方式，都会在开工前确认。"],
     ["Back home", "返回首页"], ["Explore services", "了解服务"]],
@@ -222,7 +222,7 @@ const F = {
   h2a: { en: "Your Business Deserves", zh: "您的工厂，" }, h2b: { en: "What's Next.", zh: "值得被海外买家看见。" },
   benefits: { en: ["A free US Buyer Audit of your website and listings", "3 fixes you can make yourself", "A clear plan and RMB quote, with no obligation"],
     zh: ["免费美国买家视角诊断（网站 + 店铺）", "3条您可以马上自己改进的建议", "清晰的方案与人民币报价，没有任何义务"] },
-  role: { en: "Head of Strategy & Consulting, Hurfi", zh: "Hurfi 策略与咨询负责人" }, note: { en: "Let's discuss your goals and build a clear path forward.", zh: "一起梳理目标，规划清晰的出海路径。" },
+  role: { en: "Head of Strategy & Consulting, Hurfi Global", zh: "Hurfi Global 策略与咨询负责人" }, note: { en: "Let's discuss your goals and build a clear path forward.", zh: "一起梳理目标，规划清晰的出海路径。" },
   wxY: { en: "Connect with Yasir on WeChat", zh: "添加 Yasir 的微信" }, miniRole: { en: "China Client Relations Coordinator", zh: "中国客户关系协调" },
   chinaContact: { en: "China contact:", zh: "中国联系电话：" }, wxS: { en: "Connect on WeChat", zh: "添加微信" },
   formH: { en: "Tell Us About Your Project", zh: "告诉我们您的项目" }, formLead: { en: "Share your requirements and get your free US Buyer Audit.", zh: "填写需求，即可获得免费的美国买家视角诊断。" },
@@ -242,7 +242,7 @@ const F = {
   method: { en: "Preferred Contact Method", zh: "希望的联系方式" },
   fail: { en: "We could not send this inquiry. Email yasir@hurfi.com and try again.", zh: "提交未成功，请发邮件至 yasir@hurfi.com，或添加微信联系我们。" },
   send: { en: "Send Your Inquiry", zh: "提交需求" }, wait: { en: "Sending…", zh: "正在提交…" },
-  done: { en: "Inquiry received", zh: "已收到您的需求" }, doneP: { en: "Hurfi has your project details and will follow up.", zh: "我们已收到您的项目信息，会尽快与您联系。" },
+  done: { en: "Inquiry received", zh: "已收到您的需求" }, doneP: { en: "Hurfi Global has your project details and will follow up.", zh: "我们已收到您的项目信息，会尽快与您联系。" },
   close: { en: "Close", zh: "关闭" }, scan: { en: "Scan using WeChat to connect directly.", zh: "使用微信扫码，直接添加。" },
   qrAlt: { en: "WeChat QR code for", zh: "微信二维码：" },
   contactLine: { en: "Fastest reply: WhatsApp or email. WeChat works too.", zh: "建议优先通过微信联系，也可以致电或发邮件。" },
@@ -292,7 +292,7 @@ function consultBlock(L, url) {
 ${benefits}          </ul>
           ${contactButtons(L)}
           <article class="rk-consult-person">
-            <figure class="rk-consult-portrait"><img src="/assets/team/yasir.webp" alt="${L.key === "zh" ? "Hurfi 策略与咨询负责人 Yasir Arafat" : "Yasir Arafat, Head of Strategy and Consulting at Hurfi"}" width="200" height="200" loading="lazy" decoding="async"></figure>
+            <figure class="rk-consult-portrait"><img src="/assets/team/yasir.webp" alt="${L.key === "zh" ? "Hurfi Global 策略与咨询负责人 Yasir Arafat" : "Yasir Arafat, Head of Strategy and Consulting at Hurfi Global"}" width="200" height="200" loading="lazy" decoding="async"></figure>
             <div>
               <h3>Yasir Arafat</h3>
               <p class="rk-consult-role">${t("role")}</p>
@@ -301,7 +301,7 @@ ${benefits}          </ul>
             </div>
           </article>
           <article class="rk-consult-mini">
-            <img src="/assets/team/sharuk.webp" alt="${L.key === "zh" ? "Hurfi 中国客户关系协调 Shahruk Karim Simanto" : "Shahruk Karim Simanto, China Client Relations Coordinator at Hurfi"}" width="104" height="104" loading="lazy" decoding="async">
+            <img src="/assets/team/sharuk.webp" alt="${L.key === "zh" ? "Hurfi Global 中国客户关系协调 Shahruk Karim Simanto" : "Shahruk Karim Simanto, China Client Relations Coordinator at Hurfi Global"}" width="104" height="104" loading="lazy" decoding="async">
             <div>
               <h3>Shahruk Karim Simanto</h3>
               <p>${t("miniRole")}</p>
@@ -407,7 +407,7 @@ function footerBlock(L) {
     `<nav aria-label="${E(T(FT.legal, L))}"><p class="footer-kicker">${E(T(FT.legal, L))}</p><ul class="footer-list">${list(FT.links.legal)}</ul></nav></div>` +
     `<div class="footer-partner"><a class="footer-partner-badge" href="https://www.hostinger.com?REFERRALCODE=DSZYASIRA579" target="_blank" rel="sponsored noopener"><img src="/assets/img/partners/hostinger-partner-brand-dark.svg" alt="${E(T(FT.partner, L))}" width="120" height="45" loading="lazy" decoding="async"></a>` +
     `<p class="footer-partner-text"><strong>${E(T(FT.partner, L))}</strong> <span>${E(T(FT.partnerSub, L))}</span></p></div>` +
-    `<div class="footer-meta"><p>© <span id="year">${new Date().getFullYear()}</span> Hurfi. <span>${E(T(FT.rights, L))}</span></p>` +
+    `<div class="footer-meta"><p>© <span id="year">${new Date().getFullYear()}</span> Hurfi Global. <span>${E(T(FT.rights, L))}</span></p>` +
     `<div class="footer-clocks"><p><span>${E(T(FT.xian, L))}</span> <span aria-hidden="true">→</span> <time data-tz="Asia/Shanghai">--:--:--</time></p><p><span>${E(T(FT.bogura, L))}</span> <span aria-hidden="true">→</span> <time data-tz="Asia/Dhaka">--:--:--</time></p></div>` +
     `<button type="button" class="footer-top-btn">${E(T(FT.top, L))}</button></div><p class="footer-mark" aria-hidden="true">Hurfi Global</p></div></footer>`;
 }
@@ -673,7 +673,7 @@ for (const url of pages) {
 // 404: Chinese first, with the English line
 {
   let n = rd("404.html");
-  const zh404 = [["This page drifted off.", "页面不存在"], ["The link does not match a Hurfi page. Head home, or contact us and say what you were looking for.", "该链接没有对应的页面。请返回首页，或联系我们告诉您要找的内容。（English: <a href=\"/en/\">hurfi.com/en/</a>）"], ["Back home", "返回首页"], ["Contact Hurfi", "联系我们"]];
+  const zh404 = [["This page drifted off.", "页面不存在"], ["The link does not match a Hurfi Global page. Head home, or contact us and say what you were looking for.", "该链接没有对应的页面。请返回首页，或联系我们告诉您要找的内容。（English: <a href=\"/en/\">hurfi.com/en/</a>）"], ["Back home", "返回首页"], ["Contact Hurfi Global", "联系我们"]];
   let z = n; for (const [a, b] of zh404) z = z.split(a).join(b);
   const fix404 = (s) => s.replace(/<link rel="canonical"[^>]*>\n?/, "").split('href="/en/404/"').join('href="/en/"').split('href="/404/"').join('href="/"');
   const z404 = applySafe(fix404(transform(z, "/404/", ZH, n, z))).html;
@@ -735,7 +735,7 @@ out("_redirects", `# Chinese-first (scripts/site/build.mjs): the old /zh/ URLs m
   const zhLines = ["/", "/about/", "/services/", "/services/website-development/", "/services/seo/", "/services/digital-marketing/", "/services/social-media-management/", "/projects/", "/industries/", "/locations/china/", "/insights/", "/contact/", "/book-consultation/"]
     .filter((u) => HAS_ZH.has(u)).map((u) => { const t = (rd(fileOf(u, ZH)).match(/<title>([^<]*)<\/title>/) || [])[1] || u; return `- [${t.replace(/&amp;/g, "&")}](${SITE}${u})`; }).join("\n");
   const price = C.PRICING.items.map((i) => `- ${i.zh.name}：${i.zh.unit}`).join("\n");
-  out("llms.txt", `# Hurfi（中文）\n\n> Hurfi 是扎根中国（西安）的出海营销团队，拥有服务150多家欧美客户的实战经验，为中国制造企业提供外贸独立站、谷歌SEO、谷歌广告与海外社媒运营。网站默认中文。\n\n英文版：${SITE}/en/\n\n## 主要页面\n${zhLines}\n\n## 人民币报价（起步价）\n${price}\n\n## 联系方式\n- 微信：Yasir Arafat、Shahruk Karim Simanto（二维码见网站）\n- 电话：${C.CONTACT.phoneCN}\n- 邮箱：${C.CONTACT.email}\n- 小红书：${C.CONTACT.rednote}\n- 中国办公室：${C.ADDRESS.cn.zh}\n- 孟加拉国办公室：${C.ADDRESS.bd.en}\n\n---\n\n${enTxt}`);
+  out("llms.txt", `# Hurfi Global（中文）\n\n> Hurfi Global 是扎根中国（西安）的出海营销团队，拥有服务150多家欧美客户的实战经验，为中国制造企业提供外贸独立站、谷歌SEO、谷歌广告与海外社媒运营。网站默认中文。\n\n英文版：${SITE}/en/\n\n## 主要页面\n${zhLines}\n\n## 人民币报价（起步价）\n${price}\n\n## 联系方式\n- 微信：Yasir Arafat、Shahruk Karim Simanto（二维码见网站）\n- 电话：${C.CONTACT.phoneCN}\n- 邮箱：${C.CONTACT.email}\n- 小红书：${C.CONTACT.rednote}\n- 中国办公室：${C.ADDRESS.cn.zh}\n- 孟加拉国办公室：${C.ADDRESS.bd.en}\n\n---\n\n${enTxt}`);
 }
 
 /* ------------------------------------------------------------ performance pass (China speed) */

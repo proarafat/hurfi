@@ -12,10 +12,10 @@ const INTL_G = "https://developers.google.com/search/docs/specialty/internationa
 
 export const META = {
   path: "/services/seo/",
-  title: T("Best B2B SEO Agency for Manufacturers | Get a Free Call – Hurfi", "B2B外贸谷歌SEO公司｜制造企业免费咨询 | Hurfi"),
+  title: T("Best B2B SEO Agency for Manufacturers | Get a Free Call – Hurfi Global", "B2B外贸谷歌SEO公司｜制造企业免费咨询 | Hurfi Global"),
   description: T(
-    "Need a B2B SEO agency? Hurfi helps Chinese manufacturers improve Google visibility, reach overseas buyers and generate enquiries. Book a free SEO call.",
-    "需要B2B SEO公司？Hurfi帮助中国制造企业提升谷歌曝光、触达海外买家并获取询盘。预约免费SEO咨询。"),
+    "Need a B2B SEO agency? Hurfi Global helps Chinese manufacturers improve Google visibility, reach overseas buyers and generate enquiries. Book a free SEO call.",
+    "需要B2B SEO公司？Hurfi Global帮助中国制造企业提升谷歌曝光、触达海外买家并获取询盘。预约免费SEO咨询。"),
   keywordsZh: "谷歌SEO,外贸SEO,B2B SEO,国际SEO,AI搜索优化", // same as scripts/site/zh-keywords.mjs (the build uses that file)
   crumb: T("B2B SEO", "B2B外贸SEO"),
   serviceName: T("B2B SEO services", "B2B外贸SEO服务"),
@@ -27,8 +27,8 @@ export const HERO = {
   paras: [
     T("Your next customer may already be searching for your products on Google or researching suppliers through AI-powered search tools. The question is whether they can find your company.",
       "您的下一位客户，可能已经在谷歌上搜索您的产品，或者正在用AI搜索工具调研供应商。问题在于，他们能不能找到您的公司。"),
-    T("Hurfi is a **B2B SEO Agency** helping Chinese manufacturers, exporters, and industrial suppliers improve their visibility across Google Search and AI-driven discovery platforms.",
-      "Hurfi 是一家**B2B外贸SEO公司**，帮助中国制造商、出口企业和工业供应商提升在谷歌搜索和AI驱动的发现平台上的曝光。"),
+    T("Hurfi Global is a **B2B SEO Agency** helping Chinese manufacturers, exporters, and industrial suppliers improve their visibility across Google Search and AI-driven discovery platforms.",
+      "Hurfi Global 是一家**B2B外贸SEO公司**，帮助中国制造商、出口企业和工业供应商提升在谷歌搜索和AI驱动的发现平台上的曝光。"),
     T("Our services combine **Search Engine Optimization (SEO)**, **Answer Engine Optimization (AEO)**, and **Generative Engine Optimization (GEO)**. We focus on technical website health, relevant buyer searches, useful product information, and search visibility that supports your business goals.",
       "我们的服务结合了**搜索引擎优化（SEO）**、**答案引擎优化（AEO）**和**生成式引擎优化（GEO）**。我们关注网站的技术健康度、与买家相关的搜索、有用的产品信息，以及能支持您业务目标的搜索曝光。"),
   ],
@@ -38,7 +38,7 @@ export const HERO = {
   sliderLabel: T("Reports from our SEO work", "我们SEO工作中的报告截图"),
   floatNote: T("SEO · AEO · GEO", "SEO · AEO · GEO"),
   slides: [
-    { name: "gsc", label: T("Google Search Console: clicks and impressions", "Google Search Console：点击与展示"), alt: T("Google Search Console performance report from Hurfi's SEO work", "Hurfi SEO 工作中的 Google Search Console 效果报告") },
+    { name: "gsc", label: T("Google Search Console: clicks and impressions", "Google Search Console：点击与展示"), alt: T("Google Search Console performance report from Hurfi Global's SEO work", "Hurfi Global SEO 工作中的 Google Search Console 效果报告") },
     { name: "domain", label: T("Domain overview: SEO and AI search", "域名概览：SEO 与 AI 搜索"), alt: T("Domain overview with SEO and AI search visibility for a client website", "客户网站的域名概览：SEO 与 AI 搜索可见度") },
     { name: "audit", label: T("Technical SEO audit: site health", "技术SEO审计：网站健康度"), alt: T("Technical SEO audit showing the site health score and top issues", "技术SEO审计：网站健康分与主要问题") },
     { name: "organic", label: T("Organic keywords and traffic", "自然关键词与流量"), alt: T("Organic keywords and organic traffic report", "自然关键词与自然流量报告") },
@@ -51,7 +51,7 @@ export const SHOTS = {
   cwv: shot("cwv", 960, 600, "Core Web Vitals report in Google Search Console", "Google Search Console 中的 Core Web Vitals 报告"),
   gbp: shot("gbp", 960, 600, "Google Business Profile interactions for a local business", "某本地企业的 Google 商家资料互动数据"),
   aimode: shot("aimode", 960, 600, "Google AI Mode answer that lists a client business", "列出客户企业的 Google AI 模式回答"),
-  backlinks: shot("backlinks", 960, 600, "Backlink profile report from Hurfi's SEO work", "Hurfi SEO 工作中的外链概况报告"),
+  backlinks: shot("backlinks", 960, 600, "Backlink profile report from Hurfi Global's SEO work", "Hurfi Global SEO 工作中的外链概况报告"),
 };
 
 export const SERVICES = {
@@ -196,7 +196,7 @@ export const AI = {
   h2: T("AI Search Optimization for B2B Companies", "面向B2B企业的AI搜索优化"),
   paras: [
     T("Search behaviour is changing as buyers use Google AI features and AI assistants to research suppliers and products.", "随着买家使用谷歌的AI功能和AI助手来调研供应商和产品，搜索行为正在改变。"),
-    T("Hurfi considers clear product information, descriptive headings, relevant entities, and accessible technical content when reviewing AI search readiness.", "在评估网站是否为AI搜索做好准备时，Hurfi 会考虑清晰的产品信息、描述性标题、相关实体，以及易于获取的技术内容。"),
+    T("Hurfi Global considers clear product information, descriptive headings, relevant entities, and accessible technical content when reviewing AI search readiness.", "在评估网站是否为AI搜索做好准备时，Hurfi Global 会考虑清晰的产品信息、描述性标题、相关实体，以及易于获取的技术内容。"),
     T("Accurate specifications, company information, and well-organized pages can help search systems interpret your website.", "准确的规格参数、企业信息和条理清晰的页面，可以帮助搜索系统理解您的网站。"),
     T("Our guide to [AI search for manufacturers](/insights/ai-search-for-manufacturers/) explains what matters without promising AI citations or placement.", "我们的[制造商AI搜索指南](/insights/ai-search-for-manufacturers/)说明了哪些因素真正重要，但不承诺AI引用或展示位置。"),
   ],
@@ -225,22 +225,22 @@ export const PROCESS = {
 
 export const CHOOSE = {
   id: "why-hurfi",
-  h2: T("Why Choose Hurfi as Your B2B SEO Agency?", "为什么选择 Hurfi 作为您的B2B外贸SEO公司？"),
+  h2: T("Why Choose Hurfi Global as Your B2B SEO Agency?", "为什么选择 Hurfi Global 作为您的B2B外贸SEO公司？"),
   cards: [
     { icon: "factory", h3: T("Focused on Manufacturers and Exporters", "专注制造商与出口企业"), paras: [
-      T("Hurfi's services address the search requirements of Chinese factories, suppliers, and B2B companies seeking international buyers.", "Hurfi 的服务针对希望获得海外买家的中国工厂、供应商和B2B企业的搜索需求。"),
+      T("Hurfi Global's services address the search requirements of Chinese factories, suppliers, and B2B companies seeking international buyers.", "Hurfi Global 的服务针对希望获得海外买家的中国工厂、供应商和B2B企业的搜索需求。"),
       T("Our approach considers procurement research, technical products, and the information buyers need before requesting quotations.", "我们的做法会考虑采购调研、技术型产品，以及买家在询价前需要的信息。"),
     ] },
     { icon: "code", h3: T("SEO and Website Development Together", "SEO与网站建设协同推进"), paras: [
-      T("Hurfi combines SEO expertise with [website development](/services/website-development/) capabilities.", "Hurfi 把SEO专业能力与[网站建设](/services/website-development/)能力结合在一起。"),
+      T("Hurfi Global combines SEO expertise with [website development](/services/website-development/) capabilities.", "Hurfi Global 把SEO专业能力与[网站建设](/services/website-development/)能力结合在一起。"),
       T("This helps when product pages, site structure, or technical limitations need attention before further optimization.", "当产品页、网站结构或技术限制需要先处理、再做进一步优化时，这一点很有帮助。"),
     ] },
     { icon: "chart", h3: T("Transparent Reporting and Responsible SEO", "透明的报告与负责任的SEO"), paras: [
       T("Our website displays [examples of previous search and website work](/projects/). These illustrate completed activities, not guaranteed results for new clients.", "我们的网站展示了[以往的搜索与网站工作案例](/projects/)。这些只说明已完成的工作，并不代表对新客户的效果保证。"),
-      T("Hurfi does not promise specific rankings, traffic volumes, or enquiry counts. We also avoid purchased backlinks and methods that may put a domain at unnecessary risk.", "Hurfi 不承诺具体的排名、流量或询盘数量。我们也不使用购买的外链，以及可能给域名带来不必要风险的手段。"),
+      T("Hurfi Global does not promise specific rankings, traffic volumes, or enquiry counts. We also avoid purchased backlinks and methods that may put a domain at unnecessary risk.", "Hurfi Global 不承诺具体的排名、流量或询盘数量。我们也不使用购买的外链，以及可能给域名带来不必要风险的手段。"),
     ] },
     { icon: "chat", h3: T("Clear Communication and Consultation", "清晰的沟通与咨询"), paras: [
-      T("Hurfi offers a [free consultation](/book-consultation/) and confirms project quotations in writing before work begins.", "Hurfi 提供[免费咨询](/book-consultation/)，并在开工前以书面形式确认项目报价。"),
+      T("Hurfi Global offers a [free consultation](/book-consultation/) and confirms project quotations in writing before work begins.", "Hurfi Global 提供[免费咨询](/book-consultation/)，并在开工前以书面形式确认项目报价。"),
       T("Our China client contact team supports communication with manufacturers and exporters.", "我们的中国客户联络团队负责与制造企业和出口企业沟通。"),
     ] },
   ],
@@ -249,14 +249,14 @@ export const CHOOSE = {
 export const COST = {
   id: "pricing",
   h2: T("B2B SEO Pricing in China", "中国B2B SEO价格"),
-  intro: T("Hurfi's published Google SEO pricing starts at:", "Hurfi 公布的谷歌SEO价格起步为："),
+  intro: T("Hurfi Global's published Google SEO pricing starts at:", "Hurfi Global 公布的谷歌SEO价格起步为："),
   price: T("¥3,800 per month", "每月 ¥3,800 起"),
   paras: [
     T("The starting service covers technical, on-page, and content SEO aimed at overseas buyers. Final pricing depends on website size, competition, target markets, content requirements, and project scope.",
       "起步服务涵盖面向海外买家的技术SEO、站内SEO和内容SEO。实际价格取决于网站规模、竞争程度、目标市场、内容需求和项目范围。"),
   ],
   cta: T("Get a Free B2B SEO Consultation", "获取免费B2B SEO咨询"),
-  factorsIntro: T("Monthly, quarterly, and annual payment options are available. Hurfi also publishes a no-long-term-contract policy.", "可按月、按季或按年付款。Hurfi 还公开承诺无长期合约。"),
+  factorsIntro: T("Monthly, quarterly, and annual payment options are available. Hurfi Global also publishes a no-long-term-contract policy.", "可按月、按季或按年付款。Hurfi Global 还公开承诺无长期合约。"),
   // payment terms: the published terms in scripts/site/config.mjs (PRICING.terms), shown as tiles
   factorIcon: "check",
   covers: [T("Technical SEO", "技术SEO"), T("On-page SEO", "站内SEO"), T("Content SEO", "内容SEO")],
@@ -266,7 +266,7 @@ export const CHINA = {
   id: "across-china",
   h2: T("B2B SEO Services Across China", "覆盖全国的B2B SEO服务"),
   paras: [
-    T("Hurfi supports manufacturers, exporters, and B2B businesses across China through remote SEO services.", "Hurfi 通过远程SEO服务，支持全国各地的制造企业、出口企业和B2B企业。"),
+    T("Hurfi Global supports manufacturers, exporters, and B2B businesses across China through remote SEO services.", "Hurfi Global 通过远程SEO服务，支持全国各地的制造企业、出口企业和B2B企业。"),
     T("Our target markets include [Shenzhen](/locations/china/shenzhen/), [Guangzhou](/locations/china/guangzhou/), [Dongguan](/locations/china/dongguan/), [Shanghai](/locations/china/shanghai/), [Suzhou](/locations/china/suzhou/), [Wuxi](/locations/china/wuxi/), [Changzhou](/locations/china/changzhou/), [Ningbo](/locations/china/ningbo/), and other manufacturing hubs.",
       "我们的目标市场包括[深圳](/locations/china/shenzhen/)、[广州](/locations/china/guangzhou/)、[东莞](/locations/china/dongguan/)、[上海](/locations/china/shanghai/)、[苏州](/locations/china/suzhou/)、[无锡](/locations/china/wuxi/)、[常州](/locations/china/changzhou/)、[宁波](/locations/china/ningbo/)以及其他制造业重镇。"),
   ],
@@ -275,7 +275,7 @@ export const CHINA = {
     { img: "sz-huaqiangbei", name: T("SEO Agency Shenzhen", "深圳谷歌SEO"), url: "/seo-agency-shenzhen/" },
     { img: "gz-zhujiang", name: T("SEO Agency Guangzhou", "广州谷歌SEO"), url: "/seo-agency-guangzhou/" },
   ],
-  after: T("Hurfi's China contact operations are based in Xi'an. We do not claim physical offices in every city we serve.", "Hurfi 的中国联络团队设在西安。我们不会声称在所服务的每座城市都设有实体办公室。"),
+  after: T("Hurfi Global's China contact operations are based in Xi'an. We do not claim physical offices in every city we serve.", "Hurfi Global 的中国联络团队设在西安。我们不会声称在所服务的每座城市都设有实体办公室。"),
 };
 
 export const FAQ = {
@@ -286,26 +286,26 @@ export const FAQ = {
       T("A **B2B SEO Agency** improves website visibility for searches made by business buyers. Its work may include keyword research, technical SEO, page optimization, content planning, and reporting. For manufacturers, the focus often includes product specifications, applications, sourcing requirements, and information procurement teams need before contacting suppliers.",
         "**B2B外贸SEO公司**提升网站在企业买家搜索中的曝光，工作可能包括关键词研究、技术SEO、页面优化、内容规划和报告。对制造企业而言，重点通常包括产品规格、应用、采购要求，以及采购团队在联系供应商之前需要的信息。")],
     [T("How much do B2B SEO services cost?", "B2B SEO服务多少钱？"),
-      T("Hurfi's Google SEO services start from ¥3,800 per month. Pricing depends on website complexity, target markets, competition, and the amount of optimization required. A small manufacturer and a business with hundreds of product pages may need different levels of work. Final project costs are confirmed in writing.",
-        "Hurfi 的谷歌SEO服务每月 ¥3,800 起。价格取决于网站复杂程度、目标市场、竞争程度和所需的优化工作量。一家小型制造企业和一家拥有数百个产品页的企业，所需的工作量可能不同。项目的实际费用会以书面形式确认。")],
+      T("Hurfi Global's Google SEO services start from ¥3,800 per month. Pricing depends on website complexity, target markets, competition, and the amount of optimization required. A small manufacturer and a business with hundreds of product pages may need different levels of work. Final project costs are confirmed in writing.",
+        "Hurfi Global 的谷歌SEO服务每月 ¥3,800 起。价格取决于网站复杂程度、目标市场、竞争程度和所需的优化工作量。一家小型制造企业和一家拥有数百个产品页的企业，所需的工作量可能不同。项目的实际费用会以书面形式确认。")],
     [T("How long does B2B SEO take to show results?", "B2B SEO多久能见效？"),
-      T("SEO results vary according to website condition, competition, technical problems, and existing search visibility. Some changes may be reflected sooner, while competitive keywords and new content can require sustained work. Hurfi monitors available performance data rather than promising results within an unsupported timeline.",
-        "SEO的效果因网站状况、竞争程度、技术问题和现有搜索曝光而异。有些改动可能较快体现，而竞争激烈的关键词和新内容可能需要持续投入。Hurfi 会跟踪现有的效果数据，而不是承诺在没有依据的时间内见效。")],
+      T("SEO results vary according to website condition, competition, technical problems, and existing search visibility. Some changes may be reflected sooner, while competitive keywords and new content can require sustained work. Hurfi Global monitors available performance data rather than promising results within an unsupported timeline.",
+        "SEO的效果因网站状况、竞争程度、技术问题和现有搜索曝光而异。有些改动可能较快体现，而竞争激烈的关键词和新内容可能需要持续投入。Hurfi Global 会跟踪现有的效果数据，而不是承诺在没有依据的时间内见效。")],
     [T("How can SEO help Chinese manufacturers find overseas buyers?", "SEO如何帮助中国制造企业找到海外买家？"),
       T("SEO helps manufacturers make relevant product and company pages discoverable through Google searches. Buyers may search using materials, applications, specifications, or supplier requirements. Optimizing pages around these needs can improve opportunities for qualified discovery, although traffic and enquiries depend on several additional business factors.",
         "SEO帮助制造企业让相关的产品页和企业页面能通过谷歌搜索被找到。买家可能会用材料、应用、规格或供应商要求来搜索。围绕这些需求优化页面，可以增加被合适买家发现的机会，但流量和询盘还取决于其他多项业务因素。")],
-    [T("Does Hurfi provide international SEO?", "Hurfi 提供国际SEO吗？"),
-      T("Yes. Hurfi provides **International SEO** for Chinese manufacturers and exporters targeting overseas markets. Work can involve market-specific keyword research, language planning, page structure, technical optimization, and performance monitoring. The objective is to make the website more relevant and accessible to buyers in the countries the business serves.",
-        "提供。Hurfi 为面向海外市场的中国制造企业和出口企业提供**国际SEO**，工作可能包括针对具体市场的关键词研究、语言规划、页面结构、技术优化和效果监测。目标是让网站对企业所服务国家的买家来说更相关、更容易访问。")],
+    [T("Does Hurfi Global provide international SEO?", "Hurfi Global 提供国际SEO吗？"),
+      T("Yes. Hurfi Global provides **International SEO** for Chinese manufacturers and exporters targeting overseas markets. Work can involve market-specific keyword research, language planning, page structure, technical optimization, and performance monitoring. The objective is to make the website more relevant and accessible to buyers in the countries the business serves.",
+        "提供。Hurfi Global 为面向海外市场的中国制造企业和出口企业提供**国际SEO**，工作可能包括针对具体市场的关键词研究、语言规划、页面结构、技术优化和效果监测。目标是让网站对企业所服务国家的买家来说更相关、更容易访问。")],
     [T("Can B2B SEO help generate RFQ enquiries?", "B2B SEO能带来询价（RFQ）吗？"),
       T("SEO can help potential buyers discover relevant product pages and reach quotation forms. Strong specifications, clear company information, and accessible contact options support the enquiry process. However, enquiry volume also depends on product demand, pricing, competition, website usability, and sales follow-up.",
         "SEO可以帮助潜在买家发现相关的产品页，并找到报价表单。完善的规格参数、清晰的企业信息和方便的联系方式，都有助于询盘流程。不过，询盘数量还取决于产品需求、价格、竞争、网站易用性和销售跟进。")],
-    [T("Does Hurfi provide Baidu SEO?", "Hurfi 提供百度SEO吗？"),
-      T("No. Hurfi's published SEO service focuses on Google and overseas buyer searches rather than domestic Baidu SEO. This approach is intended for Chinese manufacturers, exporters, and suppliers seeking visibility outside China. Businesses targeting domestic Chinese search users may require a separate Baidu-focused strategy.",
-        "不提供。Hurfi 公布的SEO服务专注于谷歌和海外买家的搜索，而不是国内的百度SEO。这项服务面向希望在中国以外获得曝光的中国制造企业、出口企业和供应商。面向国内搜索用户的企业，可能需要另外制定以百度为主的策略。")],
-    [T("Does Hurfi guarantee Google rankings?", "Hurfi 保证谷歌排名吗？"),
-      T("No. Hurfi does not guarantee specific Google rankings, traffic volumes, or enquiry numbers. Search results depend on competition, website quality, algorithm changes, and other factors outside an agency's control. Hurfi focuses on relevant SEO work, transparent reporting, and identifying practical improvements.",
-        "不保证。Hurfi 不保证具体的谷歌排名、流量或询盘数量。搜索结果取决于竞争、网站质量、算法变化以及其他服务机构无法控制的因素。Hurfi 专注于相关的SEO工作、透明的报告，以及找出切实可行的改进点。")],
+    [T("Does Hurfi Global provide Baidu SEO?", "Hurfi Global 提供百度SEO吗？"),
+      T("No. Hurfi Global's published SEO service focuses on Google and overseas buyer searches rather than domestic Baidu SEO. This approach is intended for Chinese manufacturers, exporters, and suppliers seeking visibility outside China. Businesses targeting domestic Chinese search users may require a separate Baidu-focused strategy.",
+        "不提供。Hurfi Global 公布的SEO服务专注于谷歌和海外买家的搜索，而不是国内的百度SEO。这项服务面向希望在中国以外获得曝光的中国制造企业、出口企业和供应商。面向国内搜索用户的企业，可能需要另外制定以百度为主的策略。")],
+    [T("Does Hurfi Global guarantee Google rankings?", "Hurfi Global 保证谷歌排名吗？"),
+      T("No. Hurfi Global does not guarantee specific Google rankings, traffic volumes, or enquiry numbers. Search results depend on competition, website quality, algorithm changes, and other factors outside an agency's control. Hurfi Global focuses on relevant SEO work, transparent reporting, and identifying practical improvements.",
+        "不保证。Hurfi Global 不保证具体的谷歌排名、流量或询盘数量。搜索结果取决于竞争、网站质量、算法变化以及其他服务机构无法控制的因素。Hurfi Global 专注于相关的SEO工作、透明的报告，以及找出切实可行的改进点。")],
   ],
 };
 
@@ -314,7 +314,7 @@ export const FINAL = {
   h2: T("Ready to Improve Your B2B Search Visibility?", "准备好提升您的B2B搜索曝光了吗？"),
   paras: [
     T("Your next international customer may already be searching for the products your factory manufactures.", "您的下一位海外客户，可能已经在搜索您工厂生产的产品。"),
-    T("Hurfi can help you review your current website, identify relevant SEO opportunities, and plan improvements for overseas Google visibility.", "Hurfi 可以帮您评估现有网站、找出相关的SEO机会，并规划提升海外谷歌曝光的改进方案。"),
+    T("Hurfi Global can help you review your current website, identify relevant SEO opportunities, and plan improvements for overseas Google visibility.", "Hurfi Global 可以帮您评估现有网站、找出相关的SEO机会，并规划提升海外谷歌曝光的改进方案。"),
   ],
   cta: T("Book Your Free 30-Minute SEO Consultation", "预约30分钟免费SEO咨询"),
   phoneLabel: T("China Phone:", "中国电话："),

@@ -36,7 +36,7 @@ const ASSET_V = "20261013ze";
 
 const HEADER_BLOCK = `  <header class="site-header">
     <div class="container container-nav header-inner">
-      <a class="logo" href="/" aria-label="Hurfi home"></a>
+      <a class="logo" href="/" aria-label="Hurfi Global home"></a>
       <nav id="site-nav" class="site-nav" aria-label="Main" data-site-nav></nav>
     </div>
   </header>`;

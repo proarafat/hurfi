@@ -99,7 +99,7 @@ def city(path, cityname, province, tiles, src, kicker='City guide · 2025 offici
     save(im, path)
 
 def steps(path, title, items):
-    im, d = base('Hurfi insights', '')
+    im, d = base('Hurfi Global insights', '')
     f = font(40, 'Bold')
     tl = wrap(d, title, f, W - 160)[:2]
     for k, ln in enumerate(tl):
@@ -117,7 +117,7 @@ def steps(path, title, items):
             d.text((x + 24, y + 92 + k * 34), ln, font=font(26, 'SemiBold'), fill=WHITE)
         if i < len(items) - 1 and (i % cols) < cols - 1:
             d.text((x + gw + gap / 2, y + gh / 2), '→', font=font(22, 'Bold'), fill=BLUE, anchor='mm')
-    footer(d, 'Diagram: Hurfi')
+    footer(d, 'Diagram: Hurfi Global')
     save(im, path)
 
 def save(im, path):
