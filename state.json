@@ -3,54 +3,54 @@
  "site": "https://hurfi.com",
  "submitted": {
   "https://hurfi.com/": {
-   "hash": "c79b9837eb70e2f4757ec1b30c2e68f8b17177f8",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "43f79badfec30fa99d6920b77bea309b2d26ce21",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/about/": {
-   "hash": "15b51a742ca44c0d539f9a55ccf93882606468aa",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "bff5d9380e6423b4e0ea86ef19234ca30ff4f08a",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/book-consultation/": {
-   "hash": "7780089955fe928342136edb07f47048e61b39a7",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "a8b9c4310e2d584fce2142dcbc3d540c4ab7e58a",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/brand-guidelines/": {
-   "hash": "61fb830e57320ba13ed4ff19dd217a4cb08bc41c",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "19883fa3e4ebc14664a620f39a3566cd00976b9a",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/contact/": {
-   "hash": "da1d1149c514677429e2163dd3fb40c5be9acbf7",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "7eedb877b257e425f84253c7fd41692b8a6ec552",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/digital-marketing-agency-guangzhou/": {
-   "hash": "e239374cc54d739a0c9b375f739b64e59568ecd5",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "18b564649f3eaa996c1763fe9013503cc03742b3",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/digital-marketing-agency-shenzhen/": {
-   "hash": "b463e2710ca0273c8989df48ffb39c8941d03a15",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "fa6079a7c7ebb291b659e5db099d49abbc38e1c2",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/industries/": {
-   "hash": "37556d0bffef04969cf3ef4034c94b9ef66db753",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "222bc320c351bfddc0c4e57f93bd16048bbabc24",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/industries/aerospace-aviation-supply-chain/": {
-   "hash": "f1537efbb3f60ca31aeba6d2097f8f33f2ed48a9",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "31990e782c8f5e4f880881709ebc6b2b07221688",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/industries/agritech-agricultural-equipment/": {
-   "hash": "afb0dca3cf0342e6aef6bcb89c0eecf278366019",
-   "at": "2026-11-24",
-   "source": "netlify-plugin"
+   "hash": "b328a99fca93a29a2bb6b13f27847c6ce2a87958",
+   "at": "2026-12-10",
+   "source": "github-actions"
   },
   "https://hurfi.com/industries/apparel-footwear-production/": {
    "hash": "a1c287ea0803b90f2df9062a4f0b0b68ad0d1d5f",
@@ -678,10 +678,636 @@
    "source": "github-actions"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "url": "https://hurfi.com/industries/apparel-footwear-production/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/automotive-mobility-components/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/battery-energy-storage/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/chemicals-specialty-materials/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/commercial-cleaning-hygiene-equipment/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/construction-materials-systems/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/data-centers-digital-infrastructure/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/electronics-semiconductor/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/environmental-circular-economy/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/ev-e-mobility/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/food-processing-equipment/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/furniture-interior-manufacturing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/industrial-automation-robotics/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/industrial-hvac-building-systems/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/industrial-machinery-cnc/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/industrial-safety-testing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/industrial-software-data/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/laboratory-scientific-equipment/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/logistics-warehouse-technology/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/marine-shipbuilding-supply-chain/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/medical-devices-diagnostics/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/mining-mineral-processing-equipment/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/oem-odm/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/optics-photonics/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/packaging-printing-manufacturing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/pharma-bioprocess-manufacturing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/power-grid-electrical-equipment/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/precision-manufacturing-components/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/smart-buildings-urban-infrastructure/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/solar-renewable-power/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/textiles-technical-fabrics/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/industries/water-wastewater-technology/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/ai-search-for-manufacturers/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/canton-fair-guide-for-exporters/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/certifications-page-for-export-websites/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/china-export-markets-2025/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/choosing-an-export-marketing-agency/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/cnc-machining-quote-comparison/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/commercial-energy-storage-procurement/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/export-website-speed-for-overseas-buyers/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/factory-website-trust-signals/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/google-ads-for-exporters/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/incoterms-2020-explained/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/industrial-product-page-seo/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/international-seo-checklist-for-exporters/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/linkedin-for-factory-export-sales/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/manufacturer-website-rfq-checklist/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/overseas-buyer-inquiries/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/pdf-catalogue-to-product-pages/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/shipping-logistics-page-for-exporters/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/standing-out-in-an-industrial-cluster/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/what-is-an-oem-manufacturer/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/insights/what-is-international-seo/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/anhui/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/beijing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/changsha/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/changzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/chengdu/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/chongqing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/dalian/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/dongguan/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/foshan/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/fujian/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/fuzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/guangdong/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/guangzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/hangzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/hefei/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/henan/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/hubei/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/huizhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/hunan/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/jiangsu/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/jiaxing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/jinan/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/jinhua/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/kunshan/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/liaoning/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/nanjing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/nantong/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/ningbo/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/qingdao/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/quanzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/shandong/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/shanghai/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/shaoxing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/shenyang/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/shenzhen/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/sichuan/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/suzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/taizhou-zhejiang/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/tianjin/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/weifang/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/wenzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/wuhan/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/wuhu/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/wuxi/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/xiamen/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/xian/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/yantai/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/zhejiang/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/zhengzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/zhongshan/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/locations/china/zhuhai/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/privacy-policy/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/projects/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/refund-policy/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/seo-agency-guangzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/seo-agency-shenzhen/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/services/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/services/digital-marketing/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/services/seo/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/services/social-media-management/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/services/website-development/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/social-media-management-agency-guangzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/social-media-management-agency-shenzhen/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/terms/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/website-development-agency-guangzhou/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/website-development-agency-shenzhen/",
+   "reason": "changed",
+   "since": "2026-12-10"
+  }
+ ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-08",
+ "quotaUsedUpOn": "2026-12-10",
  "runs": [
   {
    "date": "2026-11-24",
@@ -832,17 +1458,27 @@
    "remain": 3,
    "stillQueued": 0,
    "calls": 1
+  },
+  {
+   "date": "2026-12-10",
+   "queued": 135,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 125,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-09T12:59:59.315Z",
-  "date": "2026-12-09",
-  "queued": 7,
-  "posted": 7,
-  "accepted": 7,
+  "at": "2026-12-10T15:30:13.912Z",
+  "date": "2026-12-10",
+  "queued": 135,
+  "posted": 10,
+  "accepted": 10,
   "rejected": 0,
-  "remain": 3,
-  "stillQueued": 0,
+  "remain": 0,
+  "stillQueued": 125,
   "calls": 1
  }
 }
