@@ -350,6 +350,7 @@ export const RELATED = {
     ["/services/website-development/", T("Website Development", "网站建设"), T("Professional B2B websites that help Chinese manufacturers and suppliers showcase products, capabilities, and build buyer trust.", "专业的B2B网站，帮中国制造商和供应商展示产品和能力，赢得买家信任。")],
     ["/services/digital-marketing/", T("Digital Marketing", "数字营销"), T("Campaigns that help Chinese B2B companies build awareness, attract buyers, and create real business opportunities.", "帮中国B2B企业提升知名度、吸引买家、带来真实商机的推广。")],
     ["/services/social-media-management/", T("Social Media Management", "社交媒体运营"), T("Strategic social presence for Chinese manufacturers, suppliers, and B2B brands — content that builds trust and visibility.", "为中国制造商、供应商和B2B品牌做有策略的社媒运营，用内容建立信任、提升曝光。")],
+    ["/services/green-export-marketing/", T("Green Export Marketing", "绿色出海营销"), T("Sustainability pages and green SEO that show EU buyers the certificates and verified carbon data you already hold.", "可持续发展页面与绿色SEO，向欧盟买家展示您已有的证书和经核查的碳数据。")],
   ],
   allServices: T("All services", "全部服务"),
 };

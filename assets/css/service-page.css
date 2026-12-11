@@ -542,3 +542,14 @@ html[lang^="zh"] .wd-kicker { letter-spacing: 0.08em; }
   .wd-related-col .wd-linklist { columns: 1; }
   .wd-related-col .wd-svc-list { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Green Export Marketing page: text under a card grid, the industry links, the free check offer */
+.wd-sec-after { margin: 2rem auto 0; }
+.wd-tags--center { justify-content: center; max-width: 900px; margin: 0 auto; }
+.wd-tags--center li { font-size: 0.88rem; padding: 0.45rem 0.85rem; }
+.wd-tags--center a { display: inline-flex; align-items: center; gap: 0.4rem; }
+.wd-offer-card { max-width: 820px; margin: 0 auto; padding: 2rem 2.1rem; border-color: rgba(74, 222, 128, 0.35); }
+.wd-offer-card h2 { margin: 0 0 0.8rem; color: #fff; }
+.wd-offer-card ul { margin: 1rem 0 1.4rem; }
+.wd-offer-card .wd-note { margin: 0.9rem 0 0; }
+@media (max-width: 560px) { .wd-offer-card { padding: 1.5rem 1.2rem; } }

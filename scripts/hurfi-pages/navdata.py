@@ -5,7 +5,8 @@ VER = '20261023ap'
 HX_VER = '20261116a'
 
 SERVICES = [('Website Development', '/services/website-development/'), ('SEO', '/services/seo/'),
-            ('Digital Marketing', '/services/digital-marketing/'), ('Social Media Management', '/services/social-media-management/', 'Hot')]
+            ('Digital Marketing', '/services/digital-marketing/'), ('Social Media Management', '/services/social-media-management/', 'Hot'),
+            ('Green Export Marketing', '/services/green-export-marketing/')]
 INDUSTRIES = [('Industrial Automation & Robotics', 'industrial-automation-robotics'), ('Electronics & Semiconductor', 'electronics-semiconductor'),
               ('EV & E-Mobility', 'ev-e-mobility'), ('Battery & Energy Storage', 'battery-energy-storage'),
               ('Power Grid & Electrical Equipment', 'power-grid-electrical-equipment'), ('Medical Devices & Diagnostics', 'medical-devices-diagnostics'),

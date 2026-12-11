@@ -11860,3 +11860,25 @@ video.is-pending {
   .footer-partner { margin-top: 1.8rem; }
   .footer-partner-badge img { width: 112px; height: 42px; }
 }
+
+/* Homepage: Green Export Marketing band after the services overview */
+.rk-green-band { padding: 0 clamp(1.1rem, 3vw, 2rem) clamp(3rem, 6vw, 4.5rem); background: #f4f7fb; color: #101426; }
+.rk-green-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem 2rem; width: min(1100px, 100%); margin: 0 auto; padding: clamp(1.4rem, 3vw, 2rem) clamp(1.3rem, 3vw, 2.2rem); border: 1px solid #cfe9d8; border-radius: 24px; background: linear-gradient(135deg, #ffffff 0%, #effaf3 100%); }
+.rk-green-inner > div { flex: 1 1 28rem; }
+.rk-green-kicker { margin: 0; color: #15803d; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; }
+.rk-green-band h2 { margin: 0.5rem 0 0; color: #101426; font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; }
+.rk-green-band p:not(.rk-green-kicker) { margin: 0.7rem 0 0; color: #4b5568; font-size: 1rem; line-height: 1.6; }
+.rk-green-band .rk-svc-cta { margin-top: 0; flex: 0 0 auto; }
+
+/* /services/: the 5th service card (Green Export Marketing); six stacked cards peek a little less */
+.rk-svc-stack:has(> .rk-svc-card:nth-child(6)) { --svc-peek: 5.2rem; }
+.rk-svc-card:nth-child(5):not(.rk-svc-card--close) {
+  background:
+    radial-gradient(520px 240px at 0% 0%, rgba(22, 163, 74, 0.36), transparent 62%),
+    radial-gradient(400px 240px at 100% 110%, rgba(74, 222, 128, 0.36), transparent 58%),
+    linear-gradient(155deg, #ecfdf3 0%, #c7f0d6 52%, #e1f7ea 100%);
+  border-color: rgba(22, 163, 74, 0.24);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 18px 40px rgba(21, 128, 61, 0.14);
+}
+.rk-svc-card:nth-child(5):not(.rk-svc-card--close) .rk-svc-cat { color: #15803d; }
+.rk-svc-card:nth-child(5):not(.rk-svc-card--close) .rk-svc-copy li::before { background: #16a34a; }

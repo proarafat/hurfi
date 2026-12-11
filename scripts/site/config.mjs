@@ -45,6 +45,7 @@ export const CONTACT = {
   instagram: "https://www.instagram.com/hurfi_global/",
   linkedin: "https://www.linkedin.com/company/hurfiglobal/",
   rednote: "https://www.rednote.com/user/profile/6a630d59000000000e03b801", // 小红书
+  zhihu: "https://www.zhihu.com/people/hurfi_global", // 知乎
   wechat: [
     { id: "yasir-wechat", name: { en: "Yasir Arafat", zh: "Yasir Arafat" }, role: { en: "Head of Strategy & Consulting", zh: "策略与咨询负责人" }, qr: "/assets/yasirarafating-wechat.jpeg" },
     { id: "shahruk-wechat", name: { en: "Shahruk Karim Simanto", zh: "Shahruk Karim Simanto" }, role: { en: "China Client Relations Coordinator", zh: "中国客户关系协调" }, qr: "/assets/Shahruk_Karim_Simanto_wechat.jpg" },
@@ -120,8 +121,10 @@ export const TRUST = {
     zh: "美国采购团队会直接忽略“质量好、价格低”式的广告。我们用他们真正会回复的方式来策划广告。" },
   "/services/social-media-management/": { en: "On LinkedIn and Instagram, US buyers follow suppliers who show process, people and proof, not catalog dumps.",
     zh: "在LinkedIn和Instagram上，美国买家关注的是展示生产过程、团队与实证的供应商，而不是堆砌产品目录。" },
-  "/services/": { en: "Four services, one team that has worked with 150+ US & Western clients: pick the one that removes your biggest gap with overseas buyers.",
-    zh: "四项服务，由同一支服务过150多家欧美客户的团队完成：先解决您与海外买家之间差距较大的那一环。" },
+  "/services/green-export-marketing/": { en: "EU buyers check certificates and data before they trust a green claim. We put your verified proof where they look: on your website.",
+    zh: "欧盟买家在相信一项绿色宣称之前，会先核对证书和数据。我们把您经核查的证明放在他们会看的地方：您的网站。" },
+  "/services/": { en: "Five services, one team that has worked with 150+ US & Western clients: pick the one that removes your biggest gap with overseas buyers.",
+    zh: "五项服务，由同一支服务过150多家欧美客户的团队完成：先解决您与海外买家之间差距较大的那一环。" },
   "/projects/": { en: "Real projects for brands selling to US & Western customers.", zh: "面向欧美客户销售的真实项目案例。" },
   "/contact/": { en: "Book a free call. We'll show you proof behind every number on this site and give your factory a free action plan based on what we've learned from 150+ US & Western clients.",
     zh: "预约免费咨询：我们会向您逐一展示本站每个数字背后的真实依据，并基于服务150多家欧美客户的经验，为您的工厂提供一份免费行动方案。" },

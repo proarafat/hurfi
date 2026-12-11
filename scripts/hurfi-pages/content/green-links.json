@@ -1,0 +1,20 @@
+{
+  "_note": "Short Green Export Marketing block on 10 industry pages (build.py build_green_links). Facts only from the sources linked on /services/green-export-marketing/. Hurfi Global presents a client's evidence; it does not verify data or make anyone meet CBAM rules.",
+  "h2": "Selling to Europe? Show buyers your environmental proof",
+  "p2": "[Green Export Marketing](/services/green-export-marketing/) puts the certificates and verified data you already hold, such as ISO 14001, ISO 50001 or a product carbon footprint report, on your website, where buyers can check and request them. Hurfi Global presents your evidence; it does not verify data.",
+  "eprs": "Source: [European Parliament briefing](https://research.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI%282026%29789314.html).",
+  "ec": "Source: [European Commission](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en).",
+  "mayer": "Source: [Mayer Brown](https://www.mayerbrown.com/en/insights/publications/2026/10/the-eu-directive-on-empowering-consumers-for-the-green-transition-two-years-on-what-it-requires-and-where-the-member-states-stand).",
+  "pages": {
+    "battery-energy-storage": ["Battery and energy storage buyers in the EU may ask suppliers for environmental certificates and carbon data during supplier checks."],
+    "solar-renewable-power": ["Solar and renewable power buyers in Europe may ask suppliers for environmental certificates and carbon data during supplier checks."],
+    "environmental-circular-economy": ["Buyers of environmental and recycling equipment may check a supplier's own environmental certificates and data before they place an order."],
+    "automotive-mobility-components": ["Automotive buyers in Europe may ask component suppliers for environmental certificates and emission data during supplier checks."],
+    "industrial-machinery-cnc": ["The European Commission has proposed extending CBAM, the EU Carbon Border Adjustment Mechanism, to about 180 downstream products with a high steel and aluminium content, most of them used in heavy machinery and specialised equipment. The proposal is still being negotiated.", "eprs"],
+    "precision-manufacturing-components": ["Iron, steel and aluminium are already covered by CBAM, the EU Carbon Border Adjustment Mechanism, and the European Commission has proposed adding about 180 downstream products with a high steel and aluminium content. The proposal is still being negotiated.", "eprs"],
+    "construction-materials-systems": ["Cement, iron and steel, and aluminium are covered by CBAM, the EU Carbon Border Adjustment Mechanism, which has applied in full since 1 January 2026. EU importers of these goods need emission data from their suppliers.", "ec"],
+    "power-grid-electrical-equipment": ["Utilities and distributors in Europe may ask equipment suppliers for environmental certificates and carbon data during supplier checks."],
+    "packaging-printing-manufacturing": ["Packaging buyers in Europe may ask suppliers for environmental certificates and data. Since 27 September 2026, EU rules ban generic claims such as “eco” in consumer marketing without recognised proof.", "mayer"],
+    "textiles-technical-fabrics": ["Textile buyers in Europe may ask suppliers for environmental certificates and data. Since 27 September 2026, EU rules ban generic claims such as “green” or “eco” in consumer marketing without recognised proof.", "mayer"]
+  }
+}

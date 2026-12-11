@@ -12,6 +12,7 @@ Languages: every page is published in English and in Simplified Chinese. The Chi
 - [SEO](https://hurfi.com/services/seo/)
 - [Digital Marketing](https://hurfi.com/services/digital-marketing/)
 - [Social Media Management](https://hurfi.com/services/social-media-management/)
+- [Green Export Marketing](https://hurfi.com/services/green-export-marketing/): sustainability pages and green SEO that show EU buyers a manufacturer's existing certificates and verified carbon data (Hurfi Global does not verify data)
 
 ## Services in Shenzhen and Guangzhou
 - [Website Development Agency Shenzhen | B2B Websites | Hurfi Global](https://hurfi.com/website-development-agency-shenzhen/): Website development agency in Shenzhen for manufacturers, exporters and B2B companies: corporate, product and e-commerce websites built to win enquiries.
@@ -125,6 +126,7 @@ Languages: every page is published in English and in Simplified Chinese. The Chi
 - [Websites & SEO for Changzhou New-Energy Manufacturers | Hurfi Global](https://hurfi.com/locations/china/changzhou/): English websites and Google SEO for Changzhou battery, EV, solar, power-equipment, rail-equipment and electronics manufacturers selling abroad.
 - [Export Websites & Google SEO for Xi’an Manufacturers | Hurfi Global](https://hurfi.com/locations/china/xian/): Hurfi Global’s China office is in Xi’an. English websites and Google SEO for Xi’an automotive, solar, aerospace, electrical and electronics manufacturers.
 - [Insights for Chinese Manufacturers Selling Abroad | Hurfi Global](https://hurfi.com/insights/): Practical guides for Chinese manufacturers selling abroad: buyer inquiries, RFQ-ready websites, international SEO, AI search, Google Ads, LinkedIn and trade shows.
+- [What If China Had Never Become the World's Factory? | Hurfi Global](https://hurfi.com/insights/what-if-china-never-became-worlds-factory/): By Yasir Arafat, founder of Hurfi Global. China makes about 28% of the world's manufacturing value. What cheaper solar, phones and EVs from China meant for developing countries, with data and sources.
 - [How Chinese Manufacturers Can Win Overseas Buyer Inquiries | Hurfi Global](https://hurfi.com/insights/overseas-buyer-inquiries/): A guide for Chinese factories: why marketplaces are not enough, what overseas buyers check, and how a website, search and LinkedIn work together to produce inquiries.
 - [Factory Website Trust Signals Overseas Buyers Look For | Hurfi Global](https://hurfi.com/insights/factory-website-trust-signals/): The trust signals overseas buyers look for on a Chinese factory website, the mistakes that make a real factory look unreliable, and how to fix them.
 - [Manufacturer Website RFQ Checklist: Pages That Get Quotes | Hurfi Global](https://hurfi.com/insights/manufacturer-website-rfq-checklist/): A practical checklist of the pages, specifications and inquiry details a Chinese manufacturer website needs so overseas buyers can send a complete RFQ.
@@ -151,6 +153,7 @@ Languages: every page is published in English and in Simplified Chinese. The Chi
 - LinkedIn: https://www.linkedin.com/company/hurfiglobal/
 - Instagram: https://www.instagram.com/hurfi_global/
 - RedNote (小红书): https://www.rednote.com/user/profile/6a630d59000000000e03b801
+- Zhihu (知乎): https://www.zhihu.com/people/hurfi_global
 - Languages on the site: English, Simplified Chinese, and French. Most HTML is English, with Chinese and French applied in the browser. Static Simplified Chinese pages: https://hurfi.com/zh/ and /zh/services/.
 - Book a consultation: https://hurfi.com/book-consultation/
 

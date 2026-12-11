@@ -323,6 +323,8 @@ const pages = englishPages();
 const HANDMADE = {
   "/services/website-development/": "/zh/services/website-development/", // scripts/hurfi-pages/service_webdev.mjs
   "/services/seo/": "/zh/services/seo/", // scripts/hurfi-pages/service_seo.mjs
+  "/services/green-export-marketing/": "/zh/services/green-export-marketing/", // scripts/hurfi-pages/service_green.mjs
+  "/insights/what-if-china-never-became-worlds-factory/": "/zh/insights/what-if-china-never-became-worlds-factory/", // scripts/hurfi-pages/insight_china_factory.mjs
 };
 
 const stats = pages.map((url) => {

@@ -8,3 +8,4 @@ languages: Simplified Chinese at https://hurfi.com/ (default) and English at htt
 linkedin: https://www.linkedin.com/company/hurfiglobal/
 instagram: https://www.instagram.com/hurfi_global/
 rednote: https://www.rednote.com/user/profile/6a630d59000000000e03b801
+zhihu: https://www.zhihu.com/people/hurfi_global

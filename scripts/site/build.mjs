@@ -233,7 +233,7 @@ const F = {
   wc: { en: "WeChat ID", zh: "微信号" }, wcP: { en: "Your WeChat ID", zh: "您的微信号" },
   co: { en: "Company / Brand Name", zh: "公司 / 品牌名称" }, coP: { en: "Your company name", zh: "公司名称" },
   svc: { en: "Service Interested In", zh: "感兴趣的服务" }, svcP: { en: "Select a service", zh: "请选择服务" }, svcE: { en: "Choose a service.", zh: "请选择一项服务。" },
-  svcs: [["Business consulting", "业务咨询"], ["Website Development", "外贸网站建设"], ["SEO", "谷歌SEO"], ["Digital Marketing", "谷歌广告与数字营销"], ["Social Media Management", "海外社媒运营"], ["Other / Not sure", "其他 / 暂不确定"]],
+  svcs: [["Business consulting", "业务咨询"], ["Website Development", "外贸网站建设"], ["SEO", "谷歌SEO"], ["Digital Marketing", "谷歌广告与数字营销"], ["Social Media Management", "海外社媒运营"], ["Green Export Marketing", "绿色出海营销"], ["Other / Not sure", "其他 / 暂不确定"]],
   budget: { en: "Project Budget", zh: "项目预算" },
   budgets: { en: ["Under $1,000", "$1,000 – $3,000", "$3,000 – $5,000", "$5,000 – $10,000", "Above $10,000", "Not Sure Yet"],
     zh: ["¥8,000 以下", "¥8,000 – ¥20,000", "¥20,000 – ¥40,000", "¥40,000 – ¥80,000", "¥80,000 以上", "暂不确定"] },
@@ -395,7 +395,7 @@ function footerBlock(L) {
   const contact = z
     ? wx(C.CONTACT.wechat[0]) + wx(C.CONTACT.wechat[1]) + `<li><a href="${C.CONTACT.phoneCNHref}">${C.CONTACT.phoneCN}</a></li><li><a href="mailto:${C.CONTACT.email}">${C.CONTACT.email}</a></li><li><a href="${C.CONTACT.whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>`
     : `<li><a href="${C.CONTACT.whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp</a></li><li><a href="mailto:${C.CONTACT.email}">${C.CONTACT.email}</a></li>` + wx(C.CONTACT.wechat[0]).replace("：", ": ") + `<li><a href="${C.CONTACT.phoneCNHref}">${C.CONTACT.phoneCN}</a></li>`;
-  const social = `<li><a href="${C.CONTACT.linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="${C.CONTACT.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="${C.CONTACT.rednote}" target="_blank" rel="noopener noreferrer">${z ? "小红书" : "RedNote"}</a></li>`;
+  const social = `<li><a href="${C.CONTACT.linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="${C.CONTACT.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="${C.CONTACT.rednote}" target="_blank" rel="noopener noreferrer">${z ? "小红书" : "RedNote"}</a></li><li><a href="${C.CONTACT.zhihu}" target="_blank" rel="noopener noreferrer">${z ? "知乎" : "Zhihu"}</a></li>`;
   return `<footer class="site-footer"><div class="footer-card"><div class="footer-top footer-top--6">` +
     `<nav aria-label="${E(T(FT.nav, L))}"><p class="footer-kicker">${E(T(FT.nav, L))}</p><ul class="footer-list">${list(FT.links.nav)}<li><a href="${hrefOf("/book-consultation/", L)}#book-form">${E(T(C.OFFER.button, L))}</a></li></ul></nav>` +
     `<nav aria-label="${E(T(FT.res, L))}"><p class="footer-kicker">${E(T(FT.res, L))}</p><ul class="footer-list">${list(FT.links.res)}</ul></nav>` +
@@ -732,10 +732,10 @@ out("_redirects", `# Chinese-first (scripts/site/build.mjs): the old /zh/ URLs m
 {
   const enTxt = rd("llms.txt").replace(/https:\/\/hurfi\.com(\/[^)\s]*)/g, (m, p) => SITE + mapPath(p, EN))
     .replace(/https:\/\/hurfi\.com\/en\/zh\//g, SITE + "/");
-  const zhLines = ["/", "/about/", "/services/", "/services/website-development/", "/services/seo/", "/services/digital-marketing/", "/services/social-media-management/", "/projects/", "/industries/", "/locations/china/", "/insights/", "/contact/", "/book-consultation/"]
+  const zhLines = ["/", "/about/", "/services/", "/services/website-development/", "/services/seo/", "/services/digital-marketing/", "/services/social-media-management/", "/services/green-export-marketing/", "/projects/", "/industries/", "/locations/china/", "/insights/", "/contact/", "/book-consultation/"]
     .filter((u) => HAS_ZH.has(u)).map((u) => { const t = (rd(fileOf(u, ZH)).match(/<title>([^<]*)<\/title>/) || [])[1] || u; return `- [${t.replace(/&amp;/g, "&")}](${SITE}${u})`; }).join("\n");
   const price = C.PRICING.items.map((i) => `- ${i.zh.name}：${i.zh.unit}`).join("\n");
-  out("llms.txt", `# Hurfi Global（中文）\n\n> Hurfi Global 是扎根中国（西安）的出海营销团队，拥有服务150多家欧美客户的实战经验，为中国制造企业提供外贸独立站、谷歌SEO、谷歌广告与海外社媒运营。网站默认中文。\n\n英文版：${SITE}/en/\n\n## 主要页面\n${zhLines}\n\n## 人民币报价（起步价）\n${price}\n\n## 联系方式\n- 微信：Yasir Arafat、Shahruk Karim Simanto（二维码见网站）\n- 电话：${C.CONTACT.phoneCN}\n- 邮箱：${C.CONTACT.email}\n- 小红书：${C.CONTACT.rednote}\n- 中国办公室：${C.ADDRESS.cn.zh}\n- 孟加拉国办公室：${C.ADDRESS.bd.en}\n\n---\n\n${enTxt}`);
+  out("llms.txt", `# Hurfi Global（中文）\n\n> Hurfi Global 是扎根中国（西安）的出海营销团队，拥有服务150多家欧美客户的实战经验，为中国制造企业提供外贸独立站、谷歌SEO、谷歌广告、海外社媒运营与绿色出海营销。网站默认中文。\n\n英文版：${SITE}/en/\n\n## 主要页面\n${zhLines}\n\n## 人民币报价（起步价）\n${price}\n\n## 联系方式\n- 微信：Yasir Arafat、Shahruk Karim Simanto（二维码见网站）\n- 电话：${C.CONTACT.phoneCN}\n- 邮箱：${C.CONTACT.email}\n- 小红书：${C.CONTACT.rednote}\n- 知乎：${C.CONTACT.zhihu}\n- 中国办公室：${C.ADDRESS.cn.zh}\n- 孟加拉国办公室：${C.ADDRESS.bd.en}\n\n---\n\n${enTxt}`);
 }
 
 /* ------------------------------------------------------------ performance pass (China speed) */

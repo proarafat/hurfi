@@ -1708,5 +1708,85 @@
   "method": "Fetched from the box (HTTP 200) and text checked",
   "id": "iso-9001",
   "checked": "22 October 2026"
+ },
+ "cbam-ec": {
+  "publisher": "European Commission, Taxation and Customs Union",
+  "label": "Carbon Border Adjustment Mechanism",
+  "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+  "lang": "en",
+  "grade": "Official source",
+  "method": "Fetched from the box (HTTP 200) and text checked",
+  "id": "cbam-ec",
+  "checked": "11 December 2026"
+ },
+ "cbam-epa-cert": {
+  "publisher": "Environmental Protection Agency (Ireland)",
+  "label": "CBAM certificates",
+  "url": "https://www.epa.ie/our-services/licensing/climate-change/eu-carbon-border-adjustment-mechanism/cbam-certificates/",
+  "lang": "en",
+  "grade": "Official source",
+  "method": "Fetched from the box (HTTP 200) and text checked",
+  "id": "cbam-epa-cert",
+  "checked": "11 December 2026"
+ },
+ "cbam-epa-decl": {
+  "publisher": "Environmental Protection Agency (Ireland)",
+  "label": "Annual CBAM declaration",
+  "url": "https://www.epa.ie/our-services/licensing/climate-change/eu-carbon-border-adjustment-mechanism/annual-cbam-declaration/",
+  "lang": "en",
+  "grade": "Official source",
+  "method": "Fetched from the box (HTTP 200) and text checked",
+  "id": "cbam-epa-decl",
+  "checked": "11 December 2026"
+ },
+ "cbam-lu": {
+  "publisher": "Luxembourg Environment Administration",
+  "label": "Carbon Border Adjustment Mechanism (CBAM)",
+  "url": "https://environnement.public.lu/fr/emweltprozeduren/Autorisations/cbam-en.html",
+  "lang": "en",
+  "grade": "Official source",
+  "method": "Fetched from the box (HTTP 200) and text checked",
+  "id": "cbam-lu",
+  "checked": "11 December 2026"
+ },
+ "cbam-eprs": {
+  "publisher": "European Parliamentary Research Service",
+  "label": "Briefing: extending CBAM to downstream products (July 2026)",
+  "url": "https://research.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI%282026%29789314.html",
+  "lang": "en",
+  "grade": "Official source",
+  "method": "Fetched from the box (HTTP 200) and text checked",
+  "id": "cbam-eprs",
+  "checked": "11 December 2026"
+ },
+ "cbam-linklaters": {
+  "publisher": "Linklaters",
+  "label": "EU Commission proposes to extend CBAM scope and adopts implementing legislation",
+  "url": "https://sustainablefutures.linklaters.com/post/102me4c/eu-commission-proposes-to-extend-cbam-scope-and-adopts-implementing-legislation",
+  "lang": "en",
+  "grade": "Law firm commentary",
+  "method": "Fetched from the box (HTTP 200) and text checked",
+  "id": "cbam-linklaters",
+  "checked": "11 December 2026"
+ },
+ "empco-mayer": {
+  "publisher": "Mayer Brown",
+  "label": "The EU directive on empowering consumers for the green transition two years on (October 2026)",
+  "url": "https://www.mayerbrown.com/en/insights/publications/2026/10/the-eu-directive-on-empowering-consumers-for-the-green-transition-two-years-on-what-it-requires-and-where-the-member-states-stand",
+  "lang": "en",
+  "grade": "Law firm commentary",
+  "method": "Fetched from the box (HTTP 200) and text checked",
+  "id": "empco-mayer",
+  "checked": "11 December 2026"
+ },
+ "cn-adlaw": {
+  "publisher": "Central People's Government of the PRC (gov.cn)",
+  "label": "中华人民共和国广告法 (Advertising Law of the People's Republic of China)",
+  "url": "https://www.gov.cn/guoqing/2021-10/29/content_5647620.htm",
+  "lang": "zh-Hans",
+  "grade": "Official source",
+  "method": "Fetched from the box (HTTP 200) and text checked",
+  "id": "cn-adlaw",
+  "checked": "11 December 2026"
  }
 }

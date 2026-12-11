@@ -83,7 +83,7 @@ def jsonld(obj):
     return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
 # ---------------------------------------------------------------- template
-TPL = rd('services/seo/index.html')
+TPL = rd('services/digital-marketing/index.html')  # the SEO page has its own layout since Nov 2026 (no plain <main>)
 HEADER = TPL[TPL.index('  <header class="site-header">'):TPL.index('  <main>')]
 TAIL = TPL[TPL.index('  <footer class="site-footer">'):]
 CSS_LINK = re.search(r'<link rel="stylesheet" href="/assets/css/style\.css\?v=[^"]+">', TPL).group(0)
@@ -418,6 +418,8 @@ def build_insights(ins, cities=None):
           "hasPart": [{"@type": "Article", "headline": a['h1'], "url": SITE + "/insights/%s/" % a['slug']} for a in arts]}]
     wr('insights/index.html', page(dict(title=hub['title'], description=hub['description'], path='/insights/', data_page='insights', ld=ld), main))
     for a in arts:
+        if a.get('handmade'):  # page written by its own generator (the 'handmade' value names it); listed on the hub only
+            continue
         if a.get('v') == 2:
             build_insight2(a, ins, cities)
             continue
@@ -821,7 +823,8 @@ def sector_names():
     return SECTOR_NAMES
 
 SVC_KEYS = [('Website Development', 'website-development', '外贸网站建设'), ('SEO', 'seo', '谷歌 SEO'),
-            ('Digital Marketing', 'digital-marketing', '海外数字营销'), ('Social Media Management', 'social-media-management', '领英与社交媒体运营')]
+            ('Digital Marketing', 'digital-marketing', '海外数字营销'), ('Social Media Management', 'social-media-management', '领英与社交媒体运营'),
+            ('Green Export Marketing', 'green-export-marketing', '绿色出海营销')]  # pages give 4 or 5 notes; zip() stops at the notes
 
 def services_block(title, notes, lead=None, extra=None):
     out = '    <section class="brief hx-svc" aria-labelledby="svc-title">\n      <h2 id="svc-title">%s</h2>\n' % E(title)
@@ -1083,7 +1086,7 @@ def build_insight2(a, ins, cities):
       </aside>
     </div>
 '''
-    main += services_block('How Hurfi Global helps with this', a['svc'], lead='Hurfi Global offers four services for manufacturers selling abroad. Here is how each one relates to this guide.')
+    main += services_block('How Hurfi Global helps with this', a['svc'], lead=('Hurfi Global offers five services for manufacturers selling abroad. Here is how each one relates to this guide.' if len(a['svc']) == 5 else 'Hurfi Global offers four services for manufacturers selling abroad. Here is how each one relates to this guide.'))
     main += posts_strip(pick_posts(a['slug'], INS_POST_TAGS.get(a['slug'], ('seo', 'web'))))
     main += faq_block(a['faq'], title='Common questions')
     main += sources_block(a['sources'], 'External guidance quoted in this article, checked on the date shown. Links open the publisher’s own page.', refs)
@@ -1223,6 +1226,19 @@ def build_sector2(x, cities, provs, ins):
     wr(path.strip('/') + '/index.html', page(dict(title=x['title'], description=x['description'], path=path, data_page='industry', ld=ld), main))
     import images
     images.city(os.path.join(ROOT, img.lstrip('/')), x['name'], x['name'], x['tiles'], x['srcline'], kicker='Industry guide · official and industry figures')
+
+def build_green_links():
+    """Short Green Export Marketing block (content/green-links.json) on ten industry pages, before the FAQ.
+    Runs after build_sectors / build_sectors2, which write those pages."""
+    g = load('green-links.json')
+    for sl, (opening, *src) in g['pages'].items():
+        f = 'industries/%s/index.html' % sl
+        s = rd(f)
+        p = [opening] + [g[x] for x in src]
+        body = ''.join('      <p>%s</p>\n' % md(x) for x in p + [g['p2']])
+        block = '    <section class="brief hx-prose hx-green" aria-labelledby="green-export-title">\n      <h2 id="green-export-title">%s</h2>\n%s    </section>\n' % (E(g['h2']), body)
+        anchor = '    <!-- hurfi:gen:sector-faq:start -->\n' if '<!-- hurfi:gen:sector-faq:start -->' in s else '    <section class="rk-faq rk-faq-split hx-faq"'
+        wr(f, set_block(s, 'green-export', block, before=anchor))
 
 def build_sectors2(cities, ins):
     S2 = sectors2()
@@ -1515,6 +1531,7 @@ def main():
     build_oem(pg)
     build_sector_links(sectors, cities, ins)
     build_sectors2(cities, ins)
+    build_green_links()
     build_services(pg)
     build_service_links(ins, cities)
     build_smm_posts()
@@ -1543,5 +1560,9 @@ def zh_mirror():
 if __name__ == '__main__':
     if sys.argv[1:] == ['core-ld']:
         build_core_ld()
+    elif sys.argv[1:] == ['green-links']:
+        build_green_links()
+    elif sys.argv[1:] == ['insights']:
+        build_insights(load('insights.json'), load('cities.json'))
     else:
         main()

@@ -5,6 +5,13 @@
   "description": "Practical guides for Chinese manufacturers selling abroad: buyer inquiries, RFQ-ready websites, international SEO, AI search, Google Ads, LinkedIn and trade shows.",
   "lead": "Practical notes for Chinese manufacturers and exporters who want overseas buyers to find them, trust them and send a real inquiry. No growth hacks, no invented numbers."
  },
+ "what-if-china-never-became-worlds-factory": {
+  "slug": "what-if-china-never-became-worlds-factory",
+  "handmade": "scripts/hurfi-pages/insight_china_factory.mjs",
+  "h1": "What if China had never become the world's factory?",
+  "description": "China makes about 28% of the world's manufacturing value. What cheaper solar, phones and EVs from China meant for developing countries, with data.",
+  "card": "By Yasir Arafat. China makes about 28% of the world's manufacturing value. What cheaper solar, phones and EVs from China meant for developing countries, with data."
+ },
  "commercial-energy-storage-procurement": {
   "slug": "commercial-energy-storage-procurement",
   "published": "2026-10-22",
@@ -2546,6 +2553,13 @@
     ]
    },
    {
+    "h2": "ISO 14001, ISO 50001 and carbon data",
+    "p": [
+     "Since the definitive period of CBAM, the EU Carbon Border Adjustment Mechanism, started on 1 January 2026, EU buyers may also ask for environmental evidence. Treat it like any other certificate: ISO 14001 (environmental management) and ISO 50001 (energy management) certificates get the same details as the rest, and carbon or energy figures need the reporting year, the scope, the method and who verified them.",
+     "Hurfi Global’s [Green Export Marketing](/services/green-export-marketing/) service builds this into a sustainability page and certificate library. It presents your evidence; it does not verify data."
+    ]
+   },
+   {
     "h2": "Never overclaim",
     "p": [
      "Only list certificates you hold, for the products they really cover. Do not imply that a quality-system certificate is a product certificate, or that a test report is a certification. A buyer who finds one overstatement will doubt everything else — and in regulated markets it can create legal problems for both of you."
@@ -2638,7 +2652,8 @@
    "ce",
    "g-prod",
    "g-hc",
-   "c-hz"
+   "c-hz",
+   "cbam-ec"
   ],
   "sectors": [
    "electronics-semiconductor",
@@ -2680,9 +2695,14 @@
    [
     "954 Huizhou firms held China Compulsory Certification (CCC).",
     "c-hz"
+   ],
+   [
+    "The CBAM definitive period started on 1 January 2026.",
+    "cbam-ec"
    ]
   ],
-  "v": 2
+  "v": 2,
+  "modified": "2026-12-11"
  },
  "shipping-logistics-page-for-exporters": {
   "slug": "shipping-logistics-page-for-exporters",
@@ -4004,6 +4024,447 @@
    "Capability pages that document processes, tolerances, materials and quality systems.",
    "Compliance pages that connect certificates to the products and markets they cover.",
    "RFQ and sample-approval pages that shorten the first order."
+  ],
+  "v": 2
+ },
+ "cbam-for-chinese-exporters": {
+  "slug": "cbam-for-chinese-exporters",
+  "published": "2026-12-11",
+  "title": "CBAM for Chinese Exporters: What EU Buyers Will Ask in 2027 | Hurfi Global",
+  "h1": "CBAM for Chinese exporters: what EU buyers will ask suppliers for in 2027",
+  "description": "CBAM for Chinese exporters: the 2026 and 2027 dates, the 50-tonne exemption, the proposed downstream extension and the data EU importers will ask suppliers for.",
+  "lead": "Since 1 January 2026, EU importers of cement, iron and steel, aluminium, fertilisers, electricity and hydrogen work under the definitive CBAM regime. The importer carries the obligations, but much of the information has to come from the supplier. This guide sets out the dates that matter in 2027 and the questions EU buyers are likely to send you.",
+  "steps": [
+   "Check which goods are covered",
+   "Note the 2027 dates",
+   "Collect your emission data",
+   "Have the data verified",
+   "Publish what buyers need",
+   "Answer data requests"
+  ],
+  "sections": [
+   {
+    "h2": "What CBAM is and who carries the obligation",
+    "p": [
+     "The EU Carbon Border Adjustment Mechanism (CBAM) puts a carbon price on certain imported goods. The European Commission describes the definitive period as starting on 1 January 2026. It covers cement, iron and steel, aluminium, fertilisers, electricity and hydrogen.",
+     "The obligations sit with the EU side: the importer, through an authorised CBAM declarant, files the declaration and surrenders the certificates. A Chinese exporter files no CBAM declaration, but its buyer needs data that only the producer has."
+    ]
+   },
+   {
+    "h2": "The dates that matter in 2027",
+    "ul": [
+     "February 2027: CBAM certificates go on sale, according to the Environmental Protection Agency of Ireland.",
+     "30 September 2027: the first annual CBAM declaration, covering goods imported in 2026, and the surrender of the matching certificates are due.",
+     "Importers that bring in less than 50 tonnes of CBAM goods a year, counted together, are exempt from the obligations and only indicate code Y137 in the customs declaration, as the Luxembourg Environment Administration explains."
+    ],
+    "p2": [
+     "The 2027 declaration covers goods imported in 2026, so buyers who need your data for it may already be asking."
+    ]
+   },
+   {
+    "h2": "Why your data affects your buyer",
+    "p": [
+     "An importer that does not receive verified actual emissions from its supplier has to use default values. The European Parliamentary Research Service notes that a mark-up is applied to default values. Verified supplier data gives the importer an alternative, which is why buyers ask for it."
+    ]
+   },
+   {
+    "h2": "The proposed extension to downstream products",
+    "p": [
+     "On 17 December 2025 the European Commission proposed extending CBAM to about 180 downstream products with a high steel and aluminium content, 79% on average. According to the European Parliamentary Research Service, about 94% of them are industrial supply-chain products used in heavy machinery and specialised equipment; the rest are household goods such as washing machines.",
+     "Linklaters reports that the extended scope would apply from 1 January 2028. The proposal is still being negotiated, so the final list and dates may change."
+    ]
+   },
+   {
+    "h2": "What EU buyers are likely to ask you for",
+    "p": [
+     "Expect questions such as these:"
+    ],
+    "ul": [
+     "Which of your products fall under CBAM, using the customs codes the buyer declares.",
+     "Emission data for the goods you supplied, the period it covers and who verified it.",
+     "Certificates such as ISO 14001 or ISO 50001 that show how your site manages environmental and energy performance.",
+     "A named contact who can answer follow-up questions."
+    ]
+   },
+   {
+    "h2": "What you can do now",
+    "ol": [
+     "Ask your EU buyers which of your products they declare under CBAM, in what format they need data and by when.",
+     "Work with a qualified verifier on your emission data. Hurfi Global does not verify data.",
+     "Publish your certificates and verified data where buyers can find them, with the year, the scope and the source.",
+     "Give buyers a simple way to request product-level data, and answer quickly."
+    ]
+   },
+   {
+    "h2": "What not to tell buyers",
+    "p": [
+     "Do not tell buyers that your products “meet CBAM” or are exempt from it: the obligations sit with the importer, and a supplier statement cannot replace verified data. Say what you have instead: the data, the period, the method and the verifier.",
+     "Hurfi Global’s [Green Export Marketing](/services/green-export-marketing/) service puts that evidence on your website."
+    ]
+   }
+  ],
+  "mid_after": 3,
+  "faq": [
+   [
+    "Does CBAM apply to Chinese exporters directly?",
+    "No. The obligations sit with the EU importer and its declarant. Exporters are affected because their buyers need emission data from them."
+   ],
+   [
+    "When are CBAM certificates sold?",
+    "From February 2027, according to the Environmental Protection Agency of Ireland."
+   ],
+   [
+    "When is the first annual CBAM declaration due?",
+    "By 30 September 2027, for goods imported in 2026."
+   ],
+   [
+    "Is there an exemption for small importers?",
+    "Yes. Importers below 50 tonnes a year of CBAM goods, counted together, are exempt from the obligations and only indicate code Y137 in the customs declaration."
+   ],
+   [
+    "Will machinery and parts be covered?",
+    "The European Commission has proposed adding about 180 steel- and aluminium-heavy downstream products from 2028. The proposal is still being negotiated."
+   ],
+   [
+    "Can Hurfi Global make our products meet CBAM rules?",
+    "No. Hurfi Global does not verify data or give legal advice. We help you present the certificates and verified data you already hold, so buyers can find and request them."
+   ]
+  ],
+  "sources": [
+   "cbam-ec",
+   "cbam-epa-cert",
+   "cbam-epa-decl",
+   "cbam-lu",
+   "cbam-eprs",
+   "cbam-linklaters"
+  ],
+  "sectors": [
+   "industrial-machinery-cnc",
+   "construction-materials-systems",
+   "precision-manufacturing-components"
+  ],
+  "cities": [],
+  "related": [
+   "sustainability-page-for-manufacturers",
+   "green-claims-for-exporters",
+   "certifications-page-for-export-websites"
+  ],
+  "svc": [
+   "A sustainability section on your site with certificates and data that EU buyers can check.",
+   "Pages for buyer searches about certified products, only where you hold the proof.",
+   "Campaign landing pages for EU buyers that link to your verified data.",
+   "LinkedIn posts that explain your certificates and data without overclaiming.",
+   "A sustainability page, certificate library, carbon data blocks and a request form, built from your own documents."
+  ],
+  "extra_claims": [
+   [
+    "The CBAM definitive period started on 1 January 2026 and covers cement, iron and steel, aluminium, fertilisers, electricity and hydrogen.",
+    "cbam-ec"
+   ],
+   [
+    "CBAM certificates are sold from February 2027.",
+    "cbam-epa-cert"
+   ],
+   [
+    "The first annual declaration and surrender for 2026 imports are due by 30 September 2027.",
+    "cbam-epa-decl"
+   ],
+   [
+    "Importers below 50 tonnes a year of CBAM goods, counted together, only indicate TARIC code Y137.",
+    "cbam-lu"
+   ],
+   [
+    "COM(2025) 989 of 17 December 2025 proposes about 180 downstream products (79% average steel/aluminium content; about 94% industrial); a mark-up applies to default values.",
+    "cbam-eprs"
+   ],
+   [
+    "The extended scope would apply from 1 January 2028.",
+    "cbam-linklaters"
+   ]
+  ],
+  "v": 2
+ },
+ "sustainability-page-for-manufacturers": {
+  "slug": "sustainability-page-for-manufacturers",
+  "published": "2026-12-11",
+  "title": "Sustainability Page for Manufacturers: What Buyers Trust | Hurfi Global",
+  "h1": "How to build a sustainability page overseas buyers trust",
+  "description": "A sustainability page for manufacturers: which certificates and carbon data to show, how to present year, scope and verifier, and what to leave out.",
+  "lead": "Overseas buyers, and EU buyers working under CBAM in particular, want to check a supplier’s environmental evidence quickly. A good sustainability page lets them do that in a few minutes: it shows what you hold, what it covers and who confirmed it. This guide explains how to build one.",
+  "steps": [
+   "List your evidence",
+   "Build a certificate library",
+   "Show data with its source",
+   "Offer an ESG data sheet",
+   "Add a data request form",
+   "Review it every quarter"
+  ],
+  "sections": [
+   {
+    "h2": "Why buyers look for it",
+    "p": [
+     "The definitive CBAM period started on 1 January 2026, and EU importers of CBAM goods need emission data from their suppliers. Other buyers may ask for environmental certificates during supplier checks. A sustainability page answers these first questions before the buyer has to ask them."
+    ]
+   },
+   {
+    "h2": "Start with what you can prove",
+    "p": [
+     "List every document you hold: management-system certificates such as ISO 14001 (environmental management) and ISO 50001 (energy management), product carbon footprint reports, verification statements and energy data. Only what is on this list goes on the page."
+    ]
+   },
+   {
+    "h2": "The certificate library",
+    "p": [
+     "For each certificate, show the details a buyer checks:"
+    ],
+    "ul": [
+     "Standard and certificate number.",
+     "Issuing body.",
+     "Scope: which sites and products it covers.",
+     "Issue and expiry dates.",
+     "A PDF to download, or a way to request it."
+    ],
+    "p2": [
+     "Keep the library as an HTML table rather than an image, so buyers can read it on a phone and search engines can read it too."
+    ]
+   },
+   {
+    "h2": "Carbon and energy data, with its source",
+    "p": [
+     "Every figure needs four things next to it: the reporting year, what it covers (a site, a product or a scope of emissions), the method and who verified it. A figure without these details invites questions; a figure with them answers them.",
+     "If you have no verified figure yet, say what you are working on instead of publishing an estimate as fact."
+    ]
+   },
+   {
+    "h2": "A downloadable ESG data sheet",
+    "p": [
+     "Buyers often forward supplier information to a purchasing or sustainability team. A one- or two-page PDF that repeats the verified figures and certificates from the page makes that easy. Date it, and update it when the data changes."
+    ]
+   },
+   {
+    "h2": "A form for carbon data requests",
+    "p": [
+     "EU importers may need product-level emission data for their declarations. Add a short form that asks for the company, the products, the period and the data needed. Send it to the person who handles these requests, and answer quickly: each request is also a sales lead."
+    ]
+   },
+   {
+    "h2": "Link it to your products",
+    "p": [
+     "On each product page, show the certificates and data that apply to that product and link to the sustainability page. Link back from the sustainability page to the products. Buyers then see the proof in context, and search engines see how the pages relate."
+    ]
+   },
+   {
+    "h2": "What to leave out",
+    "ul": [
+     "Generic claims such as “green”, “eco” or “environmentally friendly” without recognised proof: EU rules ban them in consumer marketing from 27 September 2026.",
+     "Sustainability labels that are not based on a certification scheme or set by public authorities.",
+     "Absolute terms and unverifiable statistics, which China’s Advertising Law prohibits.",
+     "Expired certificates."
+    ]
+   },
+   {
+    "h2": "Keep it current",
+    "p": [
+     "Give one person the job of checking the page every quarter, and whenever a certificate is renewed or a new data period is verified.",
+     "Hurfi Global’s [Green Export Marketing](/services/green-export-marketing/) service builds and maintains this page from your own documents."
+    ]
+   }
+  ],
+  "mid_after": 3,
+  "faq": [
+   [
+    "Do we need a sustainability page if we already show the ISO 14001 logo?",
+    "A logo shows that you hold a certificate. A sustainability page shows what it covers, who issued it and how to check it, together with your data."
+   ],
+   [
+    "Can we publish figures that have not been verified?",
+    "If you do, label them clearly as your own calculation, with the method and the year. Never present them as verified."
+   ],
+   [
+    "Which languages should the page be in?",
+    "The languages your buyers use. A Chinese version also helps your own team and Chinese-speaking buyers."
+   ],
+   [
+    "How often should we update it?",
+    "Every quarter, and whenever a certificate is issued, renewed or expires, or a new data period is verified."
+   ],
+   [
+    "Does Hurfi Global calculate our carbon footprint?",
+    "No. Hurfi Global works with data that you or your verifier provide and presents it on your website."
+   ]
+  ],
+  "sources": [
+   "cbam-ec",
+   "empco-mayer",
+   "cn-adlaw"
+  ],
+  "sectors": [
+   "battery-energy-storage",
+   "solar-renewable-power",
+   "textiles-technical-fabrics"
+  ],
+  "cities": [],
+  "related": [
+   "cbam-for-chinese-exporters",
+   "green-claims-for-exporters",
+   "certifications-page-for-export-websites"
+  ],
+  "svc": [
+   "The sustainability page itself, built into your site’s structure and design.",
+   "Structured data, internal links and green SEO for searches where you hold the proof.",
+   "Landing pages for EU buyer campaigns that point to your verified data.",
+   "Posts that explain new certificates and data, with links to the page.",
+   "The full package: page, certificate library, data blocks, ESG data sheet and request form."
+  ],
+  "extra_claims": [
+   [
+    "The CBAM definitive period started on 1 January 2026.",
+    "cbam-ec"
+   ],
+   [
+    "EmpCo applies from 27 September 2026 and bans generic environmental claims without recognised excellent environmental performance, and sustainability labels not based on a certification scheme or established by public authorities.",
+    "empco-mayer"
+   ],
+   [
+    "China’s Advertising Law bans absolute terms (Art. 9) and unverifiable statistics used as proof (Art. 28).",
+    "cn-adlaw"
+   ]
+  ],
+  "v": 2
+ },
+ "green-claims-for-exporters": {
+  "slug": "green-claims-for-exporters",
+  "published": "2026-12-11",
+  "title": "Green Claims for Exporters: What You Can and Can’t Say | Hurfi Global",
+  "h1": "Green claims: what Chinese exporters can and can’t say on their website",
+  "description": "Green claims for Chinese exporters: what EU consumer rules and China’s Advertising Law restrict, which words to avoid and how to write claims backed by proof.",
+  "lead": "“Green”, “eco” and “low carbon” are easy to write and hard to prove. EU rules that apply from 27 September 2026 and China’s Advertising Law both restrict environmental claims that cannot be checked. This guide explains what to avoid and how to write claims that hold up.",
+  "steps": [
+   "Find every claim",
+   "Match each claim to proof",
+   "Remove generic words",
+   "Write specific claims",
+   "Link to the source",
+   "Review before publishing"
+  ],
+  "sections": [
+   {
+    "h2": "Why this matters now",
+    "p": [
+     "Buyers check claims, and so do regulators. In the EU, the Directive on empowering consumers for the green transition (EmpCo) applies from 27 September 2026. In China, the Advertising Law bans misleading content, absolute terms and unverifiable data. A claim you cannot support is a risk in both markets."
+    ]
+   },
+   {
+    "h2": "What the EU rules ban",
+    "p": [
+     "According to the law firm Mayer Brown, EmpCo bans:"
+    ],
+    "ul": [
+     "Generic environmental claims such as “environmentally friendly”, “green” or “eco” without recognised excellent environmental performance.",
+     "Sustainability labels that are not based on a certification scheme or established by public authorities."
+    ],
+    "p2": [
+     "The rules apply to business-to-consumer practices. Claims that a buyer reuses in EU consumer marketing are caught, and Member States may extend the rules to business-to-business sales. If your product reaches EU consumers, assume your words can reach them too."
+    ]
+   },
+   {
+    "h2": "What China’s Advertising Law says",
+    "ul": [
+     "Article 4: advertisements must not contain false or misleading content, or deceive or mislead consumers.",
+     "Article 9(3): advertisements must not use absolute terms such as “national-level” or “highest-grade”.",
+     "Article 28: using fabricated, falsified or unverifiable research results, statistics or survey results as proof counts as false advertising."
+    ],
+    "p2": [
+     "These rules apply to your Chinese pages and to all Chinese-language marketing."
+    ]
+   },
+   {
+    "h2": "Generic claims, and what to write instead",
+    "ul": [
+     "Instead of “eco-friendly product”: “Made at a site certified to ISO 14001”, with the certificate number, issuer and validity.",
+     "Instead of “low carbon”: the product carbon footprint per unit, the year and the verifier, and only with a verification statement.",
+     "Instead of “green factory”: the name of the specific certification or programme, with its issuer and date.",
+     "Instead of “energy saving”: the measured figure, what it is compared with and the period."
+    ]
+   },
+   {
+    "h2": "Check every claim against a document",
+    "p": [
+     "Before publishing, list every environmental statement on your website, in brochures and on product labels. Next to each, note the document that proves it. If there is no document, remove the claim or rewrite it so it says only what you can prove."
+    ]
+   },
+   {
+    "h2": "Put the proof next to the claim",
+    "p": [
+     "Link each claim to its evidence: a certificate in your certificate library, a verification statement or a data block on your sustainability page. A buyer who can check one claim in a click is more likely to trust the rest."
+    ]
+   },
+   {
+    "h2": "Words to handle with care",
+    "ul": [
+     "“Green”, “eco”, “environmentally friendly”: avoid them as general claims.",
+     "Any claim about carbon: only with verified data, the period and the scope.",
+     "Absolute terms in Chinese copy: avoid them completely."
+    ],
+    "p2": [
+     "Hurfi Global’s [Green Export Marketing](/services/green-export-marketing/) service rewrites risky claims into specific, sourced statements."
+    ]
+   }
+  ],
+  "mid_after": 3,
+  "faq": [
+   [
+    "Does EmpCo apply to B2B websites?",
+    "It applies to business-to-consumer practices. Claims reused in EU consumer marketing are caught, and Member States may extend the rules to business-to-business sales."
+   ],
+   [
+    "Can we still say our factory is ISO 14001 certified?",
+    "Yes, if it is true. Name the standard, the certificate number, the issuer, the scope and the validity, and link to the certificate."
+   ],
+   [
+    "Can we say “low carbon”?",
+    "Only with verified data that shows what it means: the figure, the period, the scope and the verifier. Without that, leave it out."
+   ],
+   [
+    "What does China’s Advertising Law say about such claims?",
+    "It bans false or misleading content (Article 4), absolute terms (Article 9) and unverifiable research results or statistics used as proof (Article 28)."
+   ],
+   [
+    "Can Hurfi Global tell us whether a claim is legal?",
+    "No. Hurfi Global does not give legal advice. We flag claims that look risky from a marketing point of view and rewrite them to match your evidence; for legal questions, ask a qualified adviser."
+   ]
+  ],
+  "sources": [
+   "empco-mayer",
+   "cn-adlaw"
+  ],
+  "sectors": [
+   "packaging-printing-manufacturing",
+   "textiles-technical-fabrics",
+   "environmental-circular-economy"
+  ],
+  "cities": [],
+  "related": [
+   "sustainability-page-for-manufacturers",
+   "cbam-for-chinese-exporters",
+   "certifications-page-for-export-websites"
+  ],
+  "svc": [
+   "Product and company pages that state environmental facts with their source.",
+   "Green SEO built only on claims you can prove.",
+   "Ad copy for EU campaigns without generic environmental claims.",
+   "Posts that describe certificates and data accurately.",
+   "A claim review of your site and pages that put the proof next to each claim."
+  ],
+  "extra_claims": [
+   [
+    "EmpCo applies from 27 September 2026, bans generic claims and unofficial sustainability labels, applies to B2C practices; Member States may extend it to B2B.",
+    "empco-mayer"
+   ],
+   [
+    "Advertising Law Art. 4, Art. 9(3), Art. 28(3).",
+    "cn-adlaw"
+   ]
   ],
   "v": 2
  }

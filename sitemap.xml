@@ -64,6 +64,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/services/seo/"/>
   </url>
   <url>
+    <loc>https://hurfi.com/services/green-export-marketing/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/services/green-export-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/services/green-export-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/services/green-export-marketing/"/>
+  </url>
+  <url>
     <loc>https://hurfi.com/services/digital-marketing/</loc>
     <lastmod>2026-11-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -1189,6 +1198,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/services/seo/"/>
   </url>
   <url>
+    <loc>https://hurfi.com/zh/services/green-export-marketing/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/services/green-export-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/services/green-export-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/services/green-export-marketing/"/>
+  </url>
+  <url>
     <loc>https://hurfi.com/zh/services/social-media-management/</loc>
     <lastmod>2026-11-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -2234,7 +2252,7 @@
   </url>
   <url>
     <loc>https://hurfi.com/insights/certifications-page-for-export-websites/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/certifications-page-for-export-websites/"/>
@@ -2243,12 +2261,84 @@
   </url>
   <url>
     <loc>https://hurfi.com/zh/insights/certifications-page-for-export-websites/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/certifications-page-for-export-websites/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/insights/certifications-page-for-export-websites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/certifications-page-for-export-websites/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/insights/what-if-china-never-became-worlds-factory/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/what-if-china-never-became-worlds-factory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/insights/what-if-china-never-became-worlds-factory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/what-if-china-never-became-worlds-factory/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/insights/what-if-china-never-became-worlds-factory/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/what-if-china-never-became-worlds-factory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/insights/what-if-china-never-became-worlds-factory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/what-if-china-never-became-worlds-factory/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/insights/cbam-for-chinese-exporters/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/cbam-for-chinese-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/insights/cbam-for-chinese-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/cbam-for-chinese-exporters/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/insights/cbam-for-chinese-exporters/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/cbam-for-chinese-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/insights/cbam-for-chinese-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/cbam-for-chinese-exporters/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/insights/sustainability-page-for-manufacturers/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/sustainability-page-for-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/insights/sustainability-page-for-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/sustainability-page-for-manufacturers/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/insights/sustainability-page-for-manufacturers/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/sustainability-page-for-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/insights/sustainability-page-for-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/sustainability-page-for-manufacturers/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/insights/green-claims-for-exporters/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/green-claims-for-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/insights/green-claims-for-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/green-claims-for-exporters/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/insights/green-claims-for-exporters/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/insights/green-claims-for-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/insights/green-claims-for-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/green-claims-for-exporters/"/>
   </url>
   <url>
     <loc>https://hurfi.com/insights/shipping-logistics-page-for-exporters/</loc>
