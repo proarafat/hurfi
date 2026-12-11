@@ -53,53 +53,53 @@
    "source": "github-actions"
   },
   "https://hurfi.com/industries/apparel-footwear-production/": {
-   "hash": "a1c287ea0803b90f2df9062a4f0b0b68ad0d1d5f",
-   "at": "2026-11-25",
+   "hash": "9a0c2f1f60ebc66d70d2f705a3edd16888036fc1",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/automotive-mobility-components/": {
-   "hash": "ea77435a9efc987ce63afe067863ac4d6ccc4ecc",
-   "at": "2026-11-25",
+   "hash": "b116fd3bd4d3fad546a170da9c7d63aa19a5ccfe",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/battery-energy-storage/": {
-   "hash": "c314234cbb0ffa29bbf5e5ca22662e12b83a4b53",
-   "at": "2026-11-25",
+   "hash": "9f3bfb2d8abbb304e2f9f0131a770f2cbf09f33e",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/chemicals-specialty-materials/": {
-   "hash": "c7c78d2bfeb9c7666722d7de65e257bdb187cea1",
-   "at": "2026-11-25",
+   "hash": "ef6552c1e4728438328d89724150ff6209bf2500",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/commercial-cleaning-hygiene-equipment/": {
-   "hash": "291070a7406c1180d8b22ac2ff1c63d7faa54932",
-   "at": "2026-11-25",
+   "hash": "552bfe1989a6ebeb41ab3772d75442453c746a5d",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/construction-materials-systems/": {
-   "hash": "d3c8bb1c0794316c532a24b82b566868665b0f31",
-   "at": "2026-11-25",
+   "hash": "b19c99ad6e1ac09556f75d77af79dfd89e1f7b06",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/data-centers-digital-infrastructure/": {
-   "hash": "bf5379dc124149228448b74ac5da1e393bde2dec",
-   "at": "2026-11-25",
+   "hash": "5978d05cf61040bf21c61d014f2dc7c0a180f45e",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/electronics-semiconductor/": {
-   "hash": "d6c3f0be10bb494731c375dc36ef2b583b2e6f26",
-   "at": "2026-11-25",
+   "hash": "3398f24b335502e1eb146a08f68754e3742100c3",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/environmental-circular-economy/": {
-   "hash": "d16e3f29f221d04a1db700bbe799f13a64abb9e7",
-   "at": "2026-11-26",
+   "hash": "644fdc6ac7ee1696dbaa8471b0e38f93d19f7289",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/ev-e-mobility/": {
-   "hash": "8eabb220e783a175db48a5d99dac90eb45cb1487",
-   "at": "2026-11-26",
+   "hash": "f14da455d22d59875694d1ce74f4f5bc4951e2aa",
+   "at": "2026-12-12",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/food-processing-equipment/": {
@@ -680,56 +680,6 @@
  },
  "pending": [
   {
-   "url": "https://hurfi.com/industries/apparel-footwear-production/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/automotive-mobility-components/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/battery-energy-storage/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/chemicals-specialty-materials/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/commercial-cleaning-hygiene-equipment/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/construction-materials-systems/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/data-centers-digital-infrastructure/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/electronics-semiconductor/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/environmental-circular-economy/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/ev-e-mobility/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
    "url": "https://hurfi.com/industries/food-processing-equipment/",
    "reason": "changed",
    "since": "2026-12-10"
@@ -1303,11 +1253,86 @@
    "url": "https://hurfi.com/website-development-agency-shenzhen/",
    "reason": "changed",
    "since": "2026-12-10"
+  },
+  {
+   "url": "https://hurfi.com/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/about/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/book-consultation/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/brand-guidelines/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/contact/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/digital-marketing-agency-guangzhou/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/digital-marketing-agency-shenzhen/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/industries/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/industries/aerospace-aviation-supply-chain/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/industries/agritech-agricultural-equipment/",
+   "reason": "changed",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/insights/cbam-for-chinese-exporters/",
+   "reason": "new",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/insights/green-claims-for-exporters/",
+   "reason": "new",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/insights/sustainability-page-for-manufacturers/",
+   "reason": "new",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/insights/what-if-china-never-became-worlds-factory/",
+   "reason": "new",
+   "since": "2026-12-12"
+  },
+  {
+   "url": "https://hurfi.com/services/green-export-marketing/",
+   "reason": "new",
+   "since": "2026-12-12"
   }
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-10",
+ "quotaUsedUpOn": "2026-12-12",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1468,17 +1493,27 @@
    "remain": 0,
    "stillQueued": 125,
    "calls": 1
+  },
+  {
+   "date": "2026-12-12",
+   "queued": 140,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 130,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-10T15:30:13.912Z",
-  "date": "2026-12-10",
-  "queued": 135,
+  "at": "2026-12-11T16:38:41.324Z",
+  "date": "2026-12-12",
+  "queued": 140,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 125,
+  "stillQueued": 130,
   "calls": 1
  }
 }
