@@ -109,7 +109,7 @@
     "Business consulting": "商务咨询",
     "Other / Not sure": "其他 / 还不确定",
     "Project Budget": "项目预算",
-    "Under $1,000": "1,000 美元以下",
+    "Under ¥8,000": "¥8,000 以下",
     "Not Sure Yet": "还不确定",
     "Project Details": "项目详情",
     "Tell us about your business, your goals, and what you need help with...": "说说您的业务、目标和需要什么帮助……",
@@ -1162,7 +1162,7 @@
     "Business consulting": "Conseil d’entreprise",
     "Other / Not sure": "Autre / pas encore sûr",
     "Project Budget": "Budget du projet",
-    "Under $1,000": "Moins de 1 000 $",
+    "Under ¥8,000": "Moins de 8 000 ¥",
     "Not Sure Yet": "Pas encore sûr",
     "Project Details": "Détails du projet",
     "Tell us about your business, your goals, and what you need help with...": "Parlez-nous de votre activité, de vos objectifs et de l’aide dont vous avez besoin…",
@@ -17220,11 +17220,11 @@
   zh["Chengdu"] = "成都";
   zh["22 October 2026"] = "2026 年 10 月 22 日";
   zh["21 October 2026"] = "2026 年 10 月 21 日";
-  zh["Above $10,000"] = "10,000 美元以上";
+  zh["Above ¥80,000"] = "¥80,000 以上";
   zh["WeChat"] = "微信";
   fr["22 October 2026"] = "22 octobre 2026";
   fr["21 October 2026"] = "21 octobre 2026";
-  fr["Above $10,000"] = "Plus de 10 000 $";
+  fr["Above ¥80,000"] = "Plus de 80 000 ¥";
   zh["A buyer's checklist for commercial battery storage: load data, system sizing, safety scope, performance guarantees, commissioning and the questions that expose a weak offer."] = "商业储能采购清单：从负载数据、系统容量、安全范围、性能保证到调试，以及能识别薄弱报价的关键问题。";
   fr["A buyer's checklist for commercial battery storage: load data, system sizing, safety scope, performance guarantees, commissioning and the questions that expose a weak offer."] = "Une checklist d'achat pour le stockage batterie commercial : données de charge, dimensionnement, périmètre de sécurité, garanties de performance, mise en service et les questions qui révèlent une offre faible.";
   zh["Why CNC quotes are hard to compare, and how to line up drawing revision, tolerance, material certificates, inspection, quantity breaks and landed cost before choosing a supplier."] = "CNC 报价为何难以比较，以及如何在选定供应商前对齐图纸版本、公差、材质证明、检验、数量阶梯和到岸成本。";

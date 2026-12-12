@@ -4,7 +4,7 @@
 // verify carbon data and does not make anyone meet CBAM rules; never write copy that says or implies that.
 // Facts only from the sources linked on the page (checked 11 December 2026). No certificate price, no invented
 // clients, numbers or results. Chinese copy: formal 您, Advertising Law wording (no absolute terms).
-// Price: placeholder until Yasir sets one (TODO: price from Yasir). Not in the homepage pricing table.
+// Price: starting price set 12 December 2026 (PRICE below). Not in the homepage pricing table.
 // Written into the pages by scripts/hurfi-pages/service_green.mjs.
 
 const T = (en, zh) => ({ en, zh });
@@ -206,15 +206,19 @@ export const INDUSTRIES = {
   ],
 };
 
-// TODO: price from Yasir. Until then the page shows no price, and the service is not in the homepage pricing table.
+/** starting price in RMB, one-time; also used by the Service JSON-LD (service_green.mjs) */
+export const PRICE = 7999;
+const PRICE_TXT = "¥" + PRICE.toLocaleString("en-US");
+
 export const COST = {
   id: "pricing",
-  h2: T("Pricing", "价格"),
-  intro: T("Green Export Marketing is priced per project, in RMB.", "绿色出海营销按项目以人民币报价。"),
-  price: T("Quoted in writing after a free consultation", "免费咨询后书面报价"),
+  h2: T("Green Export Marketing Pricing", "绿色出海营销价格"),
+  intro: T("Hurfi Global's starting price for a Green Export Marketing project is:", "Hurfi Global 绿色出海营销项目的起步价为："),
+  price: T(`From ${PRICE_TXT} per project`, `${PRICE_TXT} 起（一次性）`),
   paras: [
     T("The price depends on how many certificates and data sets you have, the number of product pages and languages, and which parts you need.",
       "价格取决于您的证书和数据的数量、产品页和语言的数量，以及您需要哪些部分。"),
+    T("After a free consultation we confirm your quote in RMB, in writing, before any work starts.", "免费咨询后，我们会在开工前以人民币书面确认您的报价。"),
   ],
   cta: T("Get a Free Consultation", "获取免费咨询"),
   factorsIntro: T("A quote can cover:", "报价可包括："),
@@ -229,6 +233,9 @@ export const FAQ = {
     [T("Will this make our products meet CBAM rules?", "这能让我们的产品符合CBAM的要求吗？"),
       T("No. CBAM obligations sit with the EU importer, and the emission data it uses has to be verified under EU rules. We make your existing certificates and verified data easy for buyers to find and request. We do not verify data and do not give legal advice.",
         "不能。CBAM义务由欧盟进口商承担，其使用的排放数据须按欧盟规则经过核查。我们做的是让买家容易找到、容易申请您已有的证书和经核查的数据。我们不核查数据，也不提供法律意见。")],
+    [T("How much does Green Export Marketing cost?", "绿色出海营销多少钱？"),
+      T(`Projects start from ${PRICE_TXT}, one-time. The final price depends on the number of certificates, data sets, product pages and languages, and we confirm it in writing before any work starts. The EU Buyer Green Check is free.`,
+        `项目起步价为 ${PRICE_TXT}（一次性）。实际价格取决于证书、数据、产品页和语言的数量，我们会在开工前书面确认。欧盟买家绿色检查免费。`)],
     [T("Do you calculate our carbon footprint?", "你们会帮我们核算碳足迹吗？"),
       T("No. We work with data that you or your verifier provide, such as a product carbon footprint report or a verification statement. If you do not have this data yet, we tell you which documents your buyers ask for, and you choose who produces them.",
         "不会。我们使用您或您的核查机构提供的数据，例如产品碳足迹报告或核查声明。如果您还没有这些数据，我们会告诉您买家在要哪些文件，由您选择请谁来出具。")],

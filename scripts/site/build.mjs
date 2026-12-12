@@ -235,7 +235,7 @@ const F = {
   svc: { en: "Service Interested In", zh: "感兴趣的服务" }, svcP: { en: "Select a service", zh: "请选择服务" }, svcE: { en: "Choose a service.", zh: "请选择一项服务。" },
   svcs: [["Business consulting", "业务咨询"], ["Website Development", "外贸网站建设"], ["SEO", "谷歌SEO"], ["Digital Marketing", "谷歌广告与数字营销"], ["Social Media Management", "海外社媒运营"], ["Green Export Marketing", "绿色出海营销"], ["Other / Not sure", "其他 / 暂不确定"]],
   budget: { en: "Project Budget", zh: "项目预算" },
-  budgets: { en: ["Under $1,000", "$1,000 – $3,000", "$3,000 – $5,000", "$5,000 – $10,000", "Above $10,000", "Not Sure Yet"],
+  budgets: { en: ["Under ¥8,000", "¥8,000 – ¥20,000", "¥20,000 – ¥40,000", "¥40,000 – ¥80,000", "Above ¥80,000", "Not Sure Yet"],
     zh: ["¥8,000 以下", "¥8,000 – ¥20,000", "¥20,000 – ¥40,000", "¥40,000 – ¥80,000", "¥80,000 以上", "暂不确定"] },
   details: { en: "Project Details", zh: "项目详情" }, detailsP: { en: "Tell us about your business, your goals, and what you need help with...", zh: "请介绍您的业务、目标，以及需要我们协助的内容……" },
   detailsE: { en: "Tell us about the project.", zh: "请简单介绍一下您的项目。" },

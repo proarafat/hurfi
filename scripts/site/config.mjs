@@ -49,9 +49,6 @@ export const CONSULT_BY_PAGE = {
     formH: { en: "Request Your Green Check", zh: "申请绿色检查" },
     formLead: { en: "Share your website address and get your free EU Buyer Green Check.", zh: "留下您的网址，即可获得免费的欧盟买家绿色检查。" },
     detailsP: { en: "Your website address, your main products, and what EU buyers have asked you for...", zh: "请填写您的网址、主要产品，以及欧盟买家向您提出过的要求……" },
-    // same currency as the price section (RMB)
-    budgets: { en: ["Under ¥8,000", "¥8,000 – ¥20,000", "¥20,000 – ¥40,000", "¥40,000 – ¥80,000", "Above ¥80,000", "Not Sure Yet"],
-      zh: ["¥8,000 以下", "¥8,000 – ¥20,000", "¥20,000 – ¥40,000", "¥40,000 – ¥80,000", "¥80,000 以上", "暂不确定"] },
     extraService: ["EU Buyer Green Check", "欧盟买家绿色检查"],
   },
 };

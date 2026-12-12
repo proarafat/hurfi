@@ -6,7 +6,7 @@
  * Same layout as the SEO page (service-page-lib.mjs). zh_mirror.mjs lists this page in HANDMADE and keeps
  * the Chinese file as it is; scripts/site/build.mjs then builds / and /en/.
  * Images: assets/img/opt/gem-*.webp (own-work example layouts, no client data).
- * Price: none yet (TODO: price from Yasir); the Service JSON-LD has no offer price.
+ * Price: PRICE in the content file; used in the pricing section, the FAQ and the Service JSON-LD.
  *
  *   node scripts/hurfi-pages/service_green.mjs
  */
@@ -81,12 +81,12 @@ writePage({
       { "@context": "https://schema.org", "@type": "Service", name: t(P.META.serviceName), serviceType: t({ en: "Sustainability page and green SEO for exporters", zh: "外贸网站可持续发展页面与绿色SEO" }), url: page,
         description: t(P.META.description), provider: { "@id": ORG_ID }, areaServed: { "@type": "Country", name: "China" },
         audience: { "@type": "BusinessAudience", name: t({ en: "Chinese manufacturers and exporters selling to the EU", zh: "向欧盟出口的中国制造企业与出口企业" }) },
+        offers: { "@type": "Offer", url: page, priceCurrency: "CNY", price: String(P.PRICE), priceSpecification: { "@type": "PriceSpecification", minPrice: P.PRICE, priceCurrency: "CNY" }, description: t(P.COST.price) },
         hasOfferCatalog: { "@type": "OfferCatalog", name: t(P.BUILD.h2), itemListElement: [...P.BUILD.cards.map((c) => c.h3), P.SEO.h2].map((x) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: t(x) } })) } },
       faqLd(P.FAQ),
     ];
   },
-  main: () => `${hero(HERO, P.META.crumb)}${toc(TOC)}${addEnd(cardGrid(P.WHY, "wd-choose", "wd-why-card"), after(P.WHY.after))}${bento(BUILD, "wd-services")}${seo()}${cardRows(P.LIMITS, "wd-limits")}${processSteps(P.PROCESS)}${industries()}    <!-- TODO: price from Yasir. No price is shown until one is set. -->
-${priceBlock(P.COST)}${faq(P.FAQ)}${offer()}${final(P.FINAL)}    <div class="wd-consult" data-consult-slot></div>
+  main: () => `${hero(HERO, P.META.crumb)}${toc(TOC)}${addEnd(cardGrid(P.WHY, "wd-choose", "wd-why-card"), after(P.WHY.after))}${bento(BUILD, "wd-services")}${seo()}${cardRows(P.LIMITS, "wd-limits")}${processSteps(P.PROCESS)}${industries()}${priceBlock(P.COST)}${faq(P.FAQ)}${offer()}${final(P.FINAL)}    <div class="wd-consult" data-consult-slot></div>
 ${related(P.RELATED)}`,
 });
 console.log(written.length ? `written: ${written.join(", ")}` : "no changes");
