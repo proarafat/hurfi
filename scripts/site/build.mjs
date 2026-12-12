@@ -273,21 +273,23 @@ function dialogs(L) {
 }
 
 function consultBlock(L, url) {
-  const t = (k) => E(T(F[k], L));
-  const opts = F.svcs.map(([en, zh]) => `                <option value="${E(en)}">${E(L.key === "zh" ? zh : en)}</option>\n`).join("");
-  const budgets = T(F.budgets, L).map((b) => `                <label><input type="radio" name="budget" value="${E(b)}"><span>${E(b)}</span></label>\n`).join("");
+  const own = C.CONSULT_BY_PAGE[url] || {}, pick = (k) => T(own[k] || F[k], L);
+  const t = (k) => E(pick(k));
+  const svcs = own.extraService ? F.svcs.flatMap((s) => (s[0] === "Green Export Marketing" ? [s, own.extraService] : [s])) : F.svcs;
+  const opts = svcs.map(([en, zh]) => `                <option value="${E(en)}">${E(L.key === "zh" ? zh : en)}</option>\n`).join("");
+  const budgets = pick("budgets").map((b) => `                <label><input type="radio" name="budget" value="${E(b)}"><span>${E(b)}</span></label>\n`).join("");
   const methods = (L.key === "zh" ? [["WeChat", "微信", WX], ["WhatsApp", "WhatsApp", WA_SVG], ["Email", "邮箱", MAIL_SVG]] : [["WhatsApp", "WhatsApp", WA_SVG], ["Email", "Email", MAIL_SVG], ["WeChat", "WeChat", WX]])
     .map(([v, l, svg], i) => `                <label><input type="radio" name="contact_method" value="${v}"${i === 0 ? " checked" : ""}><span>${svg}${E(l)}</span></label>\n`).join("");
-  const benefits = T(F.benefits, L).map((b) => `            <li>${E(b)}</li>\n`).join("");
+  const benefits = pick("benefits").map((b) => `            <li>${E(b)}</li>\n`).join("");
   return `    <section class="rk-consult" aria-labelledby="rk-consult-title">
       <div class="rk-consult-card">
         <div class="rk-consult-intro">
-          <p class="rk-consult-badge">${E(T(C.OFFER.title, L))}</p>
+          <p class="rk-consult-badge">${E(T(own.badge || C.OFFER.title, L))}</p>
           <h2 id="rk-consult-title">
             <span>${t("h2a")}</span>
             <em>${t("h2b")}</em>
           </h2>
-          <p class="rk-consult-lead">${E(T(C.OFFER.text, L))}</p>
+          <p class="rk-consult-lead">${E(T(own.lead || C.OFFER.text, L))}</p>
           <ul class="rk-consult-benefits">
 ${benefits}          </ul>
           ${contactButtons(L)}

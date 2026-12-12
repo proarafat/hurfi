@@ -54,7 +54,7 @@ function offer() {
         <div class="wd-checklist wd-offer-card">
           <h2 id="${X.id}-title">${E(t(X.h2))}</h2>
 ${paras(X.paras, "          ")}          <ul>${X.list.map((x) => `<li>${icon("check", "wd-ic")}${md(x)}</li>`).join("")}</ul>
-          <p><a class="wd-btn wd-btn--primary" href="#book-form">${E(t(X.cta))} ${icon("arrow", "wd-ic wd-ic--btn")}</a></p>
+          <p><a class="wd-btn wd-btn--primary" href="#book-form" data-service="EU Buyer Green Check">${E(t(X.cta))} ${icon("arrow", "wd-ic wd-ic--btn")}</a></p>
           <p class="wd-note">${md(X.note)}</p>
         </div>
       </div>
@@ -71,6 +71,8 @@ const TOC = [
 
 writePage({
   pathname: P.META.path, generator: "service_green.mjs", content: "content/service-green.mjs", meta: P.META,
+  // no GTM <noscript> here: text readers print its iframe code at the top of the page, and the container has no no-JS tags
+  gtmNoscript: false,
   og: { src: "/assets/img/opt/gem-page-960.webp", w: 960, h: 600, alt: P.HERO.slides[0].alt },
   ld: () => {
     const page = SITE + P.META.path; // the build maps it to / (Chinese) or /en/ (English)

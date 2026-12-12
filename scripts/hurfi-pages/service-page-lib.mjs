@@ -434,7 +434,7 @@ ${zh && page.meta.keywordsZh ? `  <meta name="keywords" content="${E(page.meta.k
   <meta name="twitter:image" content="${SITE}${og.src}">
 ${[ORG, ...page.ld()].map(jsonld).join("")}</head>
 <body data-page="service">
-${GTM_BODY}`;
+${page.gtmNoscript === false ? "" : GTM_BODY}`;
     const tpl = rd(LANGS[k].tpl);
     const header = tpl.slice(tpl.indexOf('  <header class="site-header">'), tpl.indexOf("  <main>"));
     const tail = tpl.slice(tpl.indexOf('  <footer class="site-footer">'));

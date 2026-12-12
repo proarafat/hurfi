@@ -210,7 +210,7 @@ export const INDUSTRIES = {
 export const COST = {
   id: "pricing",
   h2: T("Pricing", "价格"),
-  intro: T("Green Export Marketing is priced per project.", "绿色出海营销按项目报价。"),
+  intro: T("Green Export Marketing is priced per project, in RMB.", "绿色出海营销按项目以人民币报价。"),
   price: T("Quoted in writing after a free consultation", "免费咨询后书面报价"),
   paras: [
     T("The price depends on how many certificates and data sets you have, the number of product pages and languages, and which parts you need.",

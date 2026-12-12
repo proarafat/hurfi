@@ -37,6 +37,25 @@ export const OFFER = {
   button: { en: "Book a free consultation", zh: "预约免费咨询" },
 };
 
+// Pages whose contact block makes its own offer instead of OFFER. Any key of F in build.mjs can be overridden;
+// extraService is added to the form's service list, and a link with data-service="<value>" preselects it (site.js).
+export const CONSULT_BY_PAGE = {
+  "/services/green-export-marketing/": {
+    badge: { en: "Free EU Buyer Green Check", zh: "免费欧盟买家绿色检查" },
+    h2a: { en: "See Your Website", zh: "用欧盟买家的眼光，" }, h2b: { en: "as an EU Buyer Does.", zh: "看看您的网站。" },
+    lead: { en: "We look at your website the way an EU buyer would and reply in writing on three points.", zh: "我们以欧盟买家的视角查看您的网站，并就以下三点给您书面回复。" },
+    benefits: { en: ["Whether your environmental certificates are there, with number, issuer, scope and validity", "Whether a buyer can request carbon or energy data from the right person", "Whether any “green” or “eco” claim is risky without proof"],
+      zh: ["环境类证书是否在网站上，并写明编号、颁发机构、范围和有效期", "买家能否向对的人申请碳数据或能耗数据", "是否有“绿色”“环保”之类缺少证明、存在风险的说法"] },
+    formH: { en: "Request Your Green Check", zh: "申请绿色检查" },
+    formLead: { en: "Share your website address and get your free EU Buyer Green Check.", zh: "留下您的网址，即可获得免费的欧盟买家绿色检查。" },
+    detailsP: { en: "Your website address, your main products, and what EU buyers have asked you for...", zh: "请填写您的网址、主要产品，以及欧盟买家向您提出过的要求……" },
+    // same currency as the price section (RMB)
+    budgets: { en: ["Under ¥8,000", "¥8,000 – ¥20,000", "¥20,000 – ¥40,000", "¥40,000 – ¥80,000", "Above ¥80,000", "Not Sure Yet"],
+      zh: ["¥8,000 以下", "¥8,000 – ¥20,000", "¥20,000 – ¥40,000", "¥40,000 – ¥80,000", "¥80,000 以上", "暂不确定"] },
+    extraService: ["EU Buyer Green Check", "欧盟买家绿色检查"],
+  },
+};
+
 export const CONTACT = {
   phoneCN: "+86 17792239260", phoneCNHref: "tel:+8617792239260",
   phoneBD: "+880 1925 026696", phoneBDHref: "tel:+8801925026696",

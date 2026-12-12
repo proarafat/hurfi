@@ -101,7 +101,7 @@
             escapeHtml(child.label) +
             "</span>" +
             (child.badge
-              ? '<span class="badge badge-hot" aria-label="' +
+              ? ' <span class="badge badge-hot" aria-label="' +
                 escapeHtml(child.badge) +
                 '"><span class="badge-hot-text">' +
                 escapeHtml(child.badge) +
@@ -1539,6 +1539,19 @@
       dialog.addEventListener("click", function (event) {
         if (event.target === dialog) dialog.close();
       });
+    });
+
+    // a link with data-service="<option value>" (e.g. "Request the free check") preselects that service in the form
+    document.addEventListener("click", function (event) {
+      var link = event.target.closest ? event.target.closest("a[data-service]") : null;
+      var select = link && root.querySelector('select[name="service"]');
+      if (!select) return;
+      var value = link.getAttribute("data-service");
+      if (!Array.prototype.some.call(select.options, function (o) { return o.value === value; })) return;
+      select.value = value;
+      select.setAttribute("aria-invalid", "false");
+      var note = document.getElementById(select.getAttribute("aria-describedby"));
+      if (note) note.hidden = true;
     });
 
     var form = root.querySelector("form");
