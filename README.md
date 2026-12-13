@@ -3,7 +3,7 @@
 B2B growth partner for Chinese manufacturers, suppliers and exporters.
 
 **Live:** [hurfi.com](https://hurfi.com)
-**Host:** Netlify. The publish directory is the repository root (`publish = "."`). A push to `main` deploys production.
+**Host:** Hostinger (shared hosting, LiteSpeed/Apache). `npm run build` builds `dist/`, which is exactly what goes into `public_html`. On every push to `main`, GitHub Actions (`.github/workflows/deploy-hostinger.yml`) builds `dist/` and commits it to the `hostinger` branch; Hostinger deploys that branch automatically.
 
 > This file is in the publish directory. `_redirects` returns 404 for it, so it is not served publicly.
 
@@ -20,7 +20,7 @@ Every English page has a static Simplified Chinese twin at the same path under `
 - **Generator:** `node scripts/hurfi-pages/zh_mirror.mjs` (also the last step of `npm run pages`). It applies the `zh` dictionary in `assets/js/i18n.js`, plus `scripts/hurfi-pages/content/zh-meta.json` (titles, descriptions, leftover body text) and `content/zh-places.json` (place names), to each English page. It also writes the reciprocal hreflang on the English page, the sitemap entries, `netlify/edge-functions/lang-redirect/zh-paths.js` and the runtime script `assets/js/i18n-run.js` (+ `i18n-fr.js`). Netlify also runs it on every deploy, so a dictionary or page change committed without it still goes live in Chinese. The 5 hand-written pages in `content/zh.json` (`/zh/`, `/zh/services/*`) are kept; only their links and English leftovers are updated.
 - **After editing an English page,** rerun the generator. `--report` shows dictionary coverage per page and `--missing` lists every untranslated string (JSON). Add those strings to `zh-meta.json`. A page below 90% coverage gets no Chinese twin until it is translated.
 - **Never edit files under `/zh/` by hand** (except through `content/zh.json` for the 5 hand-written ones). The next run overwrites them.
-- **Visitors:** `netlify/edge-functions/lang-redirect/index.js` sends a 302 to the `/zh/` twin when the visitor is in China, Hong Kong, Macao or Taiwan (Cloudflare `CF-IPCountry`), or when their browser's top language is Chinese. The EN / 中文 / FR switch sets the `hurfi-lang` cookie, and that choice always wins. `?lang=en` forces English and remembers it. Crawlers are never redirected.
+- **Visitors:** no redirect by IP or browser language. Chinese is at `/`, English at `/en/`; the language switch links the twins.
 
 ## Do NOT run
 
@@ -38,7 +38,7 @@ python -m http.server 8080
 # or: npx --yes serve .
 ```
 
-`_redirects` rules (legacy 301s, 404 blocks) only work on Netlify, not in a local static server.
+Redirects and headers live in `scripts/site/hostinger/redirects.txt` and `scripts/site/hostinger.mjs`, which writes `dist/.htaccess`. They only work on Hostinger (Apache/LiteSpeed), not in a local static server.
 
 ## Regenerate generated pages
 

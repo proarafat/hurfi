@@ -1604,7 +1604,7 @@
     if (wait) wait.hidden = false;
     form.setAttribute("aria-busy", "true");
 
-    // Netlify Forms: same-origin POST, so it works in mainland China (no Google reCAPTCHA).
+    // Same-origin POST to the site's own handler (api/inquiry.php), so it works in mainland China (no Google reCAPTCHA).
     var body = new URLSearchParams();
     new FormData(form).forEach(function (value, key) {
       if (typeof value !== "string") return;
@@ -1751,7 +1751,7 @@
   }
 
   // GA4 lead tracking. Never sends names, emails, phone numbers, WeChat IDs or message text.
-  // generate_lead fires once, on the thank-you page, only after Netlify confirmed the submission (see submitInquiry).
+  // generate_lead fires once, on the thank-you page, only after the server confirmed the submission (see submitInquiry).
   var LEAD_KEY = "hurfi_lead_pending";
   var LEAD_MAX_AGE_MS = 30 * 60 * 1000;
   function gaEvent(name, params) {

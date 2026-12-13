@@ -13,13 +13,13 @@ It does **not** regenerate the site. It writes only the pages and blocks listed 
 | `content/insights.json` | `/insights/` hub + 3 articles (sections, FAQ, publish date) |
 | `service_cities.mjs` + `content/service-cities.mjs` | 8 service × city landing pages (`/website-development-agency-shenzhen/`, `/seo-agency-guangzhou/` …): English + Chinese pairs in one file; also writes their links on the 4 service pages and the Shenzhen/Guangzhou guides, sitemap entries, the llms.txt section and the Chinese into `zh-meta.json`. `build.py` runs it before `zh_mirror.mjs` |
 | `content/zh.json` | 5 hand-written Simplified Chinese pages (`/zh/`, `/zh/services/*`) with their English alternates |
-| `zh_mirror.mjs` | Static Chinese twin of every other English page under `/zh/`, hreflang on both, sitemap alternates, `netlify/edge-functions/lang-redirect/zh-paths.js`, the runtime `assets/js/i18n-run.js` / `i18n-fr.js`. Runs last in `build.py`. `--report` / `--missing` show translation gaps |
+| `zh_mirror.mjs` | Static Chinese twin of every other English page under `/zh/`, hreflang on both, sitemap alternates, the runtime `assets/js/i18n-run.js` / `i18n-fr.js`. Runs last in `build.py`. `--report` / `--missing` show translation gaps |
 | `content/zh-meta.json` | Chinese for strings the `i18n.js` dictionary lacks (titles, descriptions, leftover text); keys are the exact English |
 | `content/zh-places.json` | Chinese place names; keys like `Yulin` plus `province` (joined by a pipe) settle shared names (Yulin, Yichun, Taizhou, Fuzhou, Suzhou) |
 | `content/pages.json` | OEM/ODM rewrite, service-page additions, homepage title/H1 line, locations hub title |
 | `assets/css/hurfi-pages.css` | Styles for generated blocks (`hx-` prefix); loaded after `style.css` |
 
-`scripts/` is already 404-blocked on Netlify (`/scripts/*  /404.html  404!`), so none of this is public.
+`scripts/` is not part of the built site (`dist/`), and `.htaccess` returns 404 for `/scripts/`, so none of this is public.
 
 ## Run
 

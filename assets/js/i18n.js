@@ -20401,8 +20401,7 @@
     bindLang(group);
   }
 
-  // The language cookie is read by netlify/edge-functions/lang-redirect.js, so a visitor
-  // who picks EN in China (or 中文 in the US) keeps that choice on every later visit.
+  // The language cookie remembers the visitor's choice (EN or 中文) for later visits.
   function remember(lang) {
     try {
       document.cookie = "hurfi-lang=" + lang + "; Path=/; Max-Age=31536000; SameSite=Lax" +

@@ -170,7 +170,7 @@ Focus: ${config.targetMarket}
 
 /* SITE */
 Standards: HTML5, CSS3
-Hosting: Netlify
+Hosting: Hostinger
 Source: GitHub
 Last update: ${today}
 `;

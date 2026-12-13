@@ -1,15 +1,16 @@
 #!/usr/bin/env node
 /**
- * Assembles the published site in dist/ (Netlify publishes dist/):
+ * Assembles the published site in dist/ (what goes into public_html on Hostinger):
  *   - Simplified Chinese (zh-CN) is the default at /, from the zh/ twins zh_mirror.mjs builds.
  *   - English moves to /en/, from the English source pages at the repo root.
  *   - Old /zh/* URLs 301 to /*. No language redirect by IP or browser language.
  * and writes the shared content from config.mjs into every page of both languages (server-rendered,
  * so crawlers and visitors without JavaScript see it): header language links, footer, consultation
- * form (Netlify Forms), stats, trust lines, pricing, comparison, case study, client feedback,
+ * form (posts to api/inquiry.php), stats, trust lines, pricing, comparison, case study, client feedback,
  * self-hosted fonts, Baidu Tongji switch, hreflang / canonical / Open Graph / JSON-LD, sitemap, llms.txt.
  *
- *   node scripts/hurfi-pages/zh_mirror.mjs && node scripts/site/build.mjs
+ *   node scripts/hurfi-pages/zh_mirror.mjs && node scripts/site/build.mjs   (or: npm run build)
+ * The last step adds the Hostinger files (.htaccess, api/, Markdown copies): scripts/site/hostinger.mjs.
  */
 import fs from "fs";
 import path from "path";
@@ -22,13 +23,14 @@ import { applySafe, findBanned } from "./adlaw.mjs";
 import { ZH_KEYWORDS } from "./zh-keywords.mjs";
 import { pageKey } from "./page-key.mjs";
 import * as CSS from "./css.mjs";
+import { hostingerize } from "./hostinger.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..", "..");
 const DIST = path.join(ROOT, "dist");
 const SITE = C.SITE;
 const ZH = LOCALES.find((l) => l.key === "zh"), EN = LOCALES.find((l) => l.key === "en");
-const SKIP = new Set([".git", ".github", "node_modules", "dist", "dist-hostinger", "scripts", "assets", "data", "netlify", "zh"]);
+const SKIP = new Set([".git", ".github", "node_modules", "dist", "scripts", "assets", "data", "zh"]);
 const rd = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8").replace(/\r\n/g, "\n");
 const E = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const T = (o, L) => (o && typeof o === "object" ? o[L.key] ?? o.en : o);
@@ -217,7 +219,7 @@ ${figs}      </div>
 `;
 }
 
-/* ------------------------------------------------------------ consultation section (Netlify Forms) */
+/* ------------------------------------------------------------ consultation section (form → api/inquiry.php) */
 const F = {
   h2a: { en: "Your Business Deserves", zh: "您的工厂，" }, h2b: { en: "What's Next.", zh: "值得被海外买家看见。" },
   benefits: { en: ["A free US Buyer Audit of your website and listings", "3 fixes you can make yourself", "A clear plan and RMB quote, with no obligation"],
@@ -316,7 +318,7 @@ ${benefits}          </ul>
         <div class="rk-consult-form-wrap" id="book-form">
           <h3>${t("formH")}</h3>
           <p class="rk-consult-form-lead">${t("formLead")}</p>
-          <form class="rk-consult-form" name="project-inquiry" toolname="request_consultation" tooldescription="Send a project inquiry to Hurfi Global: websites, SEO, Google Ads, social media or Green Export Marketing for Chinese manufacturers. Needs name, email, service and project details; Hurfi Global replies by email." method="POST" action="${hrefOf("/thank-you/", L)}" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <form class="rk-consult-form" name="project-inquiry" toolname="request_consultation" tooldescription="Send a project inquiry to Hurfi Global: websites, SEO, Google Ads, social media or Green Export Marketing for Chinese manufacturers. Needs name, email, service and project details; Hurfi Global replies by email." method="POST" action="${hrefOf("/thank-you/", L)}" novalidate>
             <input type="hidden" name="form-name" value="project-inquiry">
             <input type="hidden" name="page" value="${E((L.prefix || "") + url)}">
             <input type="hidden" name="language" value="${L.code}">
@@ -613,9 +615,9 @@ function transform(html, url, L, enHtml, zhHtml) {
     }
     // consultation form on every page except 404 / thank-you
     if (page !== "404" && page !== "thanks") m = m.includes("data-consult-slot") ? m.replace(/(<[^>]*data-consult-slot[^>]*>)/, (x) => x + "\n" + consultBlock(L, url)) : m + consultBlock(L, url);
-    // other inquiry forms (China directory): Netlify Forms instead of formsubmit.co
+    // other inquiry forms (China directory): the site's own form handler instead of formsubmit.co
     m = m.replace(/<form class="rk-consult-form" name="([^"]+)" method="POST" action="https:\/\/formsubmit\.co\/[^"]*"([^>]*)>/g,
-      (x, name, rest) => `<form class="rk-consult-form" name="${name}" toolname="request_consultation" tooldescription="Send a project inquiry to Hurfi Global: websites, SEO, Google Ads, social media or Green Export Marketing for Chinese manufacturers. Needs name, email, service and project details; Hurfi Global replies by email." method="POST" action="${hrefOf("/thank-you/", L)}" data-netlify="true" netlify-honeypot="bot-field"${rest}>\n            <input type="hidden" name="page" value="${E((L.prefix || "") + url)}">`);
+      (x, name, rest) => `<form class="rk-consult-form" name="${name}" toolname="request_consultation" tooldescription="Send a project inquiry to Hurfi Global: websites, SEO, Google Ads, social media or Green Export Marketing for Chinese manufacturers. Needs name, email, service and project details; Hurfi Global replies by email." method="POST" action="${hrefOf("/thank-you/", L)}"${rest}>\n            <input type="hidden" name="page" value="${E((L.prefix || "") + url)}">`);
     m = m.replace(/[ \t]*<input type="hidden" name="_(subject|template|captcha|cc|next)" value="[^"]*">\n/g, "");
     return m;
   });
@@ -649,7 +651,6 @@ fs.mkdirSync(DIST, { recursive: true });
 const out = (rel, s) => { const p = path.join(DIST, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); };
 const report = { pages: 0, zh: 0, en: 0, fallback: [], rewrites: {} };
 const adlawFail = [];
-const redirects = [];
 for (const url of pages) {
   const enHtml = rd(fileOf(url, EN));
   let zhHtml = HAS_ZH.has(url) ? rd(fileOf(url, ZH)) : null;
@@ -669,7 +670,7 @@ for (const url of pages) {
     for (const s of findBanned(safe.html)) adlawFail.push(`${url}  →  ${s}`);
     out(url.slice(1) + "index.html", safe.html);
     report.zh++;
-  } else { report.fallback.push(url); redirects.push(`${url}    /en${url}    302`); }
+  } else report.fallback.push(url);
   report.pages++;
 }
 // 404: Chinese first, with the English line
@@ -689,20 +690,6 @@ copyDir("assets", "assets");
 for (const f of fs.readdirSync(ROOT)) {
   if (/\.(txt|svg|ico|png|webmanifest|xml)$/.test(f) && !["sitemap.xml", "llms.txt"].includes(f)) fs.copyFileSync(path.join(ROOT, f), path.join(DIST, f));
 }
-if (fs.existsSync(path.join(ROOT, "_headers"))) fs.copyFileSync(path.join(ROOT, "_headers"), path.join(DIST, "_headers"));
-// Netlify builds other than production (deploy previews, branch deploys): keep them out of search engines.
-// Netlify already sends "X-Robots-Tag: noindex" on these; this adds it on every file and a robots.txt that
-// disallows crawling. Production and local builds (no CONTEXT) are unchanged.
-const CONTEXT = process.env.CONTEXT || "";
-if (CONTEXT && CONTEXT !== "production") {
-  fs.appendFileSync(path.join(DIST, "_headers"), `\n# non-production build (${CONTEXT})\n/*\n  X-Robots-Tag: noindex, nofollow\n`);
-  fs.writeFileSync(path.join(DIST, "robots.txt"), `# non-production build (${CONTEXT}): not for search engines\nUser-agent: *\nDisallow: /\n`);
-  console.log(`context ${CONTEXT}: noindex header and disallow-all robots.txt`);
-}
-// redirects: old /zh/ URLs to the root, then the repo's own rules
-const ownRedirects = fs.existsSync(path.join(ROOT, "_redirects")) ? rd("_redirects") : "";
-out("_redirects", `# Chinese-first (scripts/site/build.mjs): the old /zh/ URLs moved to the root.\n/zh    /    301\n/zh/*    /:splat    301\n/en    /en/    301\n# Pages without a Chinese version yet\n${redirects.join("\n")}\n\n${ownRedirects}`);
-
 // sitemap with both languages and alternates
 {
   const old = {};
@@ -872,3 +859,7 @@ console.log(`dist: ${report.zh} Chinese pages at /, ${report.en} English pages a
 console.log(`ad-law: ${Object.values(report.rewrites).reduce((a, b) => a + b, 0)} safe rewrites on ${Object.keys(report.rewrites).length} Chinese pages; ${adlawFail.length} banned term(s) left`);
 if (adlawFail.length) { console.error("China Advertising Law check failed. Fix these sentences in the source, or add a safe rewrite to scripts/site/adlaw.mjs:\n" + adlawFail.join("\n")); process.exit(1); }
 if (warn.length) console.log(warn.join("\n"));
+
+// Hostinger: .htaccess (redirects, headers), form handler, MCP server, Markdown copies. Pages without a Chinese
+// version yet send / visitors to the English page (302).
+hostingerize(DIST, { fallback: report.fallback.map((u) => [u, "/en" + u, "302"]) });

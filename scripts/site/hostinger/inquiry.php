@@ -3,19 +3,21 @@
 // Copied to public_html/api/inquiry.php by scripts/site/hostinger.mjs; .htaccess sends form POSTs here.
 //
 // No passwords in this file. Mail settings are read from a file OUTSIDE public_html:
-//   /home/<user>/domains/hurfi.com/hurfi-private/mail-config.php
+//   /home/<user>/hurfi-private/mail-config.php   (the hosting account's home folder)
 // which returns an array, for example:
 //   <?php return ['smtp_host' => 'smtp.zoho.com', 'smtp_port' => 465, 'smtp_user' => 'yasir@hurfi.com',
 //                 'smtp_pass' => 'ZOHO-APP-PASSWORD', 'from' => 'yasir@hurfi.com', 'to' => 'yasir@hurfi.com'];
 // Every inquiry is also saved there as one JSON line per inquiry (inquiries-YYYY-MM.jsonl), so none is lost
-// if mail fails.
+// if mail fails. When hurfi-private/db-config.php exists (returns ['name' => ..., 'user' => ..., 'pass' => ...,
+// 'host' => 'localhost']), inquiries also go into the MySQL table from scripts/site/hostinger/inquiries.sql.
 
 declare(strict_types=1);
 
 const HURFI_TO_DEFAULT = 'yasir@hurfi.com';
 const HURFI_FIELDS = ['name', 'email', 'company', 'service', 'budget', 'language', 'contact_method', 'whatsapp', 'wechat', 'details', 'page', 'form-name'];
 
-$privateDir = dirname(__DIR__, 2) . '/hurfi-private';
+// public_html/api → public_html → hurfi.com → domains → home folder
+$privateDir = dirname(__DIR__, 4) . '/hurfi-private';
 $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 $isFetch = ($path === '/');
 $thanks = (strpos($path, '/en/') === 0) ? '/en/thank-you/' : '/thank-you/';
@@ -119,4 +121,23 @@ if (!$sent) {
         "Reply-To: " . $data['email'] . "\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8");
 }
 
-hurfi_done($saved || $sent, $isFetch, $thanks, 500);
+// ---------- database (optional) ----------
+$stored = false;
+$dbFile = $privateDir . '/db-config.php';
+$db = is_file($dbFile) ? (include $dbFile) : null;
+if (is_array($db) && !empty($db['name']) && !empty($db['user'])) {
+    try {
+        $pdo = new PDO('mysql:host=' . ($db['host'] ?? 'localhost') . ';dbname=' . $db['name'] . ';charset=utf8mb4',
+            (string)$db['user'], (string)($db['pass'] ?? ''), [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_TIMEOUT => 5]);
+        $st = $pdo->prepare('INSERT INTO inquiries (created_at, name, email, company, service, budget, language, contact_method, whatsapp, wechat, details, page, form_name, ip_hash, user_agent, mailed)
+            VALUES (UTC_TIMESTAMP(), ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)');
+        $st->execute([$data['name'], $data['email'], $data['company'], $data['service'], $data['budget'], $data['language'],
+            $data['contact_method'], $data['whatsapp'], $data['wechat'], $data['details'], $data['page'], $data['form-name'],
+            $record['ip_hash'], $record['ua'], $sent ? 1 : 0]);
+        $stored = true;
+    } catch (Throwable $e) {
+        error_log('hurfi inquiry: database insert failed: ' . $e->getMessage());
+    }
+}
+
+hurfi_done($saved || $sent || $stored, $isFetch, $thanks, 500);

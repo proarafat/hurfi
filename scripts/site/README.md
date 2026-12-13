@@ -1,6 +1,6 @@
 # Chinese-first build (`scripts/site/`)
 
-hurfi.com is published from `dist/`, built on every Netlify deploy:
+hurfi.com is published from `dist/` on Hostinger. GitHub Actions builds it on every push to `main` and commits it to the `hostinger` branch, which Hostinger deploys into `public_html`:
 
 ```
 node scripts/hurfi-pages/zh_mirror.mjs   # Chinese twins in zh/ from the English pages + dictionary
@@ -31,8 +31,8 @@ x-default → zh-CN), Open Graph, JSON-LD, `sitemap.xml` and `llms.txt`.
 - **Client feedback:** put screenshots in `assets/testimonials/` and captions in
   `assets/testimonials/captions.json` as `{ "file.webp": { "en": "…", "zh": "…" } }`. The section
   stays hidden while the folder has no images.
-- **Forms:** Netlify Forms (`project-inquiry`), honeypot `bot-field` plus a time check in `site.js`.
-  Email notifications go to the addresses set in Netlify (Forms → notifications).
+- **Forms:** `project-inquiry` posts to `api/inquiry.php` (from `scripts/site/hostinger/inquiry.php`): honeypot `bot-field` plus a time check in `site.js`.
+  Each inquiry is saved in `~/hurfi-private/` on the server and emailed using `~/hurfi-private/mail-config.php` (outside `public_html`, not in Git).
 - **Languages:** `locales.mjs` is the registry. Adding a language = one entry there, its strings in
   `config.mjs` / `trust-lines.mjs`, and a source of translated pages.
 - **China Advertising Law:** the build fails if Chinese copy in the config contains 最 / 第一 / 唯一 /

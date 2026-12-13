@@ -1,0 +1,67 @@
+# Build hurfi.com and hand it to Hostinger.
+# On every push to main: build dist/ (npm run build) and commit it to the branch `hostinger`.
+# Hostinger's Git auto-deployment (hPanel → Websites → hurfi.com → Git) watches that branch and deploys it
+# into public_html. The branch holds only built files; never edit it by hand.
+name: Deploy to Hostinger
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - ".github/workflows/baidu-push.yml"
+      - ".github/workflows/validate-seo.yml"
+      - "scripts/baidu/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-hostinger
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build dist/
+        run: npm run build
+
+      - name: Check the build
+        run: |
+          test -f dist/index.html
+          test -f dist/en/index.html
+          test -f dist/.htaccess
+          test -f dist/api/inquiry.php
+          test -f dist/.well-known/mcp/server-card.json
+          if grep -q "noindex" dist/.htaccess; then echo "::error::.htaccess must not send noindex"; exit 1; fi
+
+      - name: Commit dist/ to the hostinger branch
+        env:
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          url="https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if git ls-remote --exit-code --heads "$url" hostinger >/dev/null; then
+            git clone -q --depth 1 --branch hostinger "$url" out
+          else
+            mkdir out && git -C out init -q -b hostinger && git -C out remote add origin "$url"
+          fi
+          rsync -a --delete --exclude .git dist/ out/
+          cd out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Built site unchanged: nothing to deploy."; exit 0; fi
+          git commit -qm "Site build from ${GITHUB_SHA::8}"
+          git push -q origin HEAD:hostinger
+          echo "Pushed the build to the hostinger branch."

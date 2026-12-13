@@ -1,5 +1,5 @@
 // Daily Baidu link submission (百度普通收录 → API提交), run by .github/workflows/baidu-push.yml.
-// Works against the LIVE site only: nothing is built or deployed, so it costs no Netlify build credits.
+// Works against the LIVE site only: nothing is built or deployed.
 //
 //   node scripts/baidu/push.mjs <state.json>
 //
