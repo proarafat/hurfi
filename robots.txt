@@ -1,5 +1,7 @@
+# Content signals (contentsignals.org): search, AI answers and AI training may all use this site.
 # Hurfi Global — pages are static HTML. Googlebot, Bingbot, and other unnamed crawlers use the * group.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /thank-you/
 

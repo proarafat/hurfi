@@ -1703,20 +1703,51 @@
   }
 
   function initMediaPlaceholders() {
+    // Placeholders shimmer only while near the screen; off-screen lazy images would otherwise repaint every frame.
+    var near = "IntersectionObserver" in window ? new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        entry.target.classList.toggle("is-near", entry.isIntersecting);
+      });
+    }, { rootMargin: "200px 0px" }) : null;
     function arm(el, readyEvent) {
       function ready() {
-        el.classList.remove("is-pending");
+        el.classList.remove("is-pending", "is-near");
+        if (near) near.unobserve(el);
       }
       if (el.dataset.ph || el.classList.contains("rk-hero-figure")) return;
       if (el.tagName === "IMG" && el.complete && el.naturalWidth) return;
       if (el.tagName === "VIDEO" && el.readyState >= 2) return;
       el.classList.add("is-pending");
+      if (near) near.observe(el); else el.classList.add("is-near");
       el.addEventListener(readyEvent, ready);
       el.addEventListener("error", ready);
       if (el.tagName === "VIDEO") el.addEventListener("playing", ready);
     }
     document.querySelectorAll("img").forEach(function (img) { arm(img, "load"); });
     document.querySelectorAll("video").forEach(function (video) { arm(video, "loadeddata"); });
+  }
+
+  // Run a section's setup only when it comes near the screen (its layout measurements are costly at load).
+  function whenNear(selector, init) {
+    var el = document.querySelector(selector);
+    if (!el || !("IntersectionObserver" in window)) { init(); return; }
+    var io = new IntersectionObserver(function (entries) {
+      if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
+      io.disconnect();
+      init();
+    }, { rootMargin: "800px 0px" });
+    io.observe(el);
+  }
+
+  // Looping animations (logo belts, marquees, glows) pause while their section is off screen.
+  function initPauseOffscreen() {
+    if (!("IntersectionObserver" in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        entry.target.classList.toggle("anim-off", !entry.isIntersecting);
+      });
+    }, { rootMargin: "100px 0px" });
+    document.querySelectorAll("main > section, .site-footer").forEach(function (el) { io.observe(el); });
   }
 
   // GA4 lead tracking. Never sends names, emails, phone numbers, WeChat IDs or message text.
@@ -1811,7 +1842,7 @@
     initRkReel();
     initRkGrowth();
     initRkServiceStack();
-    initRkEco();
+    whenNear(".rk-eco", initRkEco);
     initRkCompare();
     initRkVoices();
     initRkFaq();
@@ -1822,6 +1853,7 @@
     initProof();
     initRkConsult();
     initMediaPlaceholders();
+    initPauseOffscreen();
     trackLeadOnThanks();
     bindContactClicks();
     if (window.HURFI_I18N) window.HURFI_I18N.apply(document.body);

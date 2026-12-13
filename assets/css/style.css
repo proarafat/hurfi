@@ -11223,7 +11223,18 @@ video.is-pending {
   background-image: linear-gradient(100deg, #d7e0ec 0%, #f8fbff 40%, #d7e0ec 80%);
   background-size: 240% 100%;
   background-repeat: no-repeat;
+}
+
+/* The shimmer runs only while the image is near the screen (site.js adds .is-near): it repaints every frame. */
+img.is-pending.is-near,
+video.is-pending.is-near {
   animation: hurfi-shimmer 1.15s linear infinite;
+}
+
+/* Looping animations stop while their section is off screen (site.js adds .anim-off). */
+.anim-off,
+.anim-off * {
+  animation-play-state: paused !important;
 }
 
 video.is-pending {

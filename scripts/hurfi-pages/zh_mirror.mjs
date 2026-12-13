@@ -180,7 +180,7 @@ const getAttr = (str, n) => (attrs(str).find((a) => a.name.toLowerCase() === n) 
 
 /* ------------------------------------------------------------ pages */
 
-const SKIP_DIRS = new Set(["node_modules", "assets", "scripts", "data", "zh", "dist", "hurfi.com-Coverage-2026-11-15", ".git", ".github", "netlify"]);
+const SKIP_DIRS = new Set(["node_modules", "assets", "scripts", "data", "zh", "dist", "dist-hostinger", "hurfi.com-Coverage-2026-11-15", ".git", ".github", "netlify"]);
 // Not worth a Chinese twin: noindex utility pages.
 const SKIP_PAGES = new Set(["/thank-you/"]);
 

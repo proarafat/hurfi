@@ -28,7 +28,7 @@ const ROOT = path.resolve(HERE, "..", "..");
 const DIST = path.join(ROOT, "dist");
 const SITE = C.SITE;
 const ZH = LOCALES.find((l) => l.key === "zh"), EN = LOCALES.find((l) => l.key === "en");
-const SKIP = new Set([".git", ".github", "node_modules", "dist", "scripts", "assets", "data", "netlify", "zh"]);
+const SKIP = new Set([".git", ".github", "node_modules", "dist", "dist-hostinger", "scripts", "assets", "data", "netlify", "zh"]);
 const rd = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8").replace(/\r\n/g, "\n");
 const E = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const T = (o, L) => (o && typeof o === "object" ? o[L.key] ?? o.en : o);
@@ -316,7 +316,7 @@ ${benefits}          </ul>
         <div class="rk-consult-form-wrap" id="book-form">
           <h3>${t("formH")}</h3>
           <p class="rk-consult-form-lead">${t("formLead")}</p>
-          <form class="rk-consult-form" name="project-inquiry" method="POST" action="${hrefOf("/thank-you/", L)}" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <form class="rk-consult-form" name="project-inquiry" toolname="request_consultation" tooldescription="Send a project inquiry to Hurfi Global: websites, SEO, Google Ads, social media or Green Export Marketing for Chinese manufacturers. Needs name, email, service and project details; Hurfi Global replies by email." method="POST" action="${hrefOf("/thank-you/", L)}" data-netlify="true" netlify-honeypot="bot-field" novalidate>
             <input type="hidden" name="form-name" value="project-inquiry">
             <input type="hidden" name="page" value="${E((L.prefix || "") + url)}">
             <input type="hidden" name="language" value="${L.code}">
@@ -615,7 +615,7 @@ function transform(html, url, L, enHtml, zhHtml) {
     if (page !== "404" && page !== "thanks") m = m.includes("data-consult-slot") ? m.replace(/(<[^>]*data-consult-slot[^>]*>)/, (x) => x + "\n" + consultBlock(L, url)) : m + consultBlock(L, url);
     // other inquiry forms (China directory): Netlify Forms instead of formsubmit.co
     m = m.replace(/<form class="rk-consult-form" name="([^"]+)" method="POST" action="https:\/\/formsubmit\.co\/[^"]*"([^>]*)>/g,
-      (x, name, rest) => `<form class="rk-consult-form" name="${name}" method="POST" action="${hrefOf("/thank-you/", L)}" data-netlify="true" netlify-honeypot="bot-field"${rest}>\n            <input type="hidden" name="page" value="${E((L.prefix || "") + url)}">`);
+      (x, name, rest) => `<form class="rk-consult-form" name="${name}" toolname="request_consultation" tooldescription="Send a project inquiry to Hurfi Global: websites, SEO, Google Ads, social media or Green Export Marketing for Chinese manufacturers. Needs name, email, service and project details; Hurfi Global replies by email." method="POST" action="${hrefOf("/thank-you/", L)}" data-netlify="true" netlify-honeypot="bot-field"${rest}>\n            <input type="hidden" name="page" value="${E((L.prefix || "") + url)}">`);
     m = m.replace(/[ \t]*<input type="hidden" name="_(subject|template|captcha|cc|next)" value="[^"]*">\n/g, "");
     return m;
   });
@@ -807,7 +807,8 @@ out("_redirects", `# Chinese-first (scripts/site/build.mjs): the old /zh/ URLs m
     const above = CSS.htmlTokens(s.slice(0, end), new Set(["html", "body"]));
     // classes JS adds to the header and hero straight away stay in (scrolled header, nav state)
     for (const t of ["is-scrolled", "is-ready", "nav-ready", "is-open", "is-visible", "is-in"]) above.add(t);
-    let crit = fontsCss + "\n";
+    // speed: sections from the third one down and the footer are laid out and painted only when they come near the screen
+    let crit = fontsCss + "\n" + "main>section:nth-of-type(n+3),.site-footer{content-visibility:auto;contain-intrinsic-size:auto 900px}\n";
     s = s.replace(/<link rel="stylesheet" href="\/assets\/css\/fonts\.css\?v=[^"]*">\n?\s*/, "");
     s = s.replace(/<link rel="stylesheet" href="\/assets\/css\/([\w.-]+\.css)\?v=[^"]*">/g, (m, name) => {
       const sh = sheets[name]; if (!sh) return m;

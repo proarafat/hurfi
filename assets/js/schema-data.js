@@ -7,6 +7,7 @@ window.HURFI_SCHEMA = {
   "legalName": "Hurfi Global", "alternateName": "Hurfi",
   "url": "https://hurfi.com",
   "email": "yasir@hurfi.com",
+  "telephone": "+8617792239260",
   "description": "Hurfi Global helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
   "slogan": "Global Growth Partner for Chinese Manufacturers",
   "logo": "https://hurfi.com/assets/img/hurfi-icon.svg",
@@ -135,6 +136,8 @@ window.HURFI_SCHEMA = {
   "@type": "ProfessionalService",
   "name": "Hurfi Global",
   "url": "https://hurfi.com",
+  "email": "yasir@hurfi.com",
+  "telephone": "+8617792239260",
   "description": "Hurfi Global helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.",
   "areaServed": {
     "@type": "Country",
