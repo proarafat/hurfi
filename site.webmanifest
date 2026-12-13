@@ -1,0 +1,22 @@
+{
+  "name": "Hurfi Global",
+  "short_name": "Hurfi Global",
+  "description": "B2B Growth & Digital Presence Partner for Chinese manufacturers and suppliers",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0076F7",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/assets/img/hurfi-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/img/hurfi-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

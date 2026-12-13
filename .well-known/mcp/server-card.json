@@ -1,0 +1,56 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.hurfi/site",
+  "version": "1.0.0",
+  "title": "Hurfi Global",
+  "description": "Read-only access to hurfi.com: Hurfi Global's services, prices, industries and articles.",
+  "websiteUrl": "https://hurfi.com/",
+  "icons": [
+    {
+      "src": "https://hurfi.com/assets/img/hurfi-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hurfi.com/mcp",
+      "supportedProtocolVersions": [
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ]
+    }
+  ],
+  "serverInfo": {
+    "name": "hurfi-global",
+    "title": "Hurfi Global",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://hurfi.com/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "authentication": {
+    "required": false
+  },
+  "tools": [
+    {
+      "name": "get_company_overview",
+      "description": "What Hurfi Global is, its services, prices and contact details."
+    },
+    {
+      "name": "search_site",
+      "description": "Search every page on hurfi.com."
+    },
+    {
+      "name": "get_page",
+      "description": "Read one hurfi.com page as Markdown."
+    }
+  ]
+}

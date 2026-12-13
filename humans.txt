@@ -1,0 +1,10 @@
+/* TEAM */
+Organization: Hurfi Global
+Contact: yasir@hurfi.com
+Focus: Chinese manufacturers, Chinese suppliers, Chinese exporters, and Chinese B2B companies
+
+/* SITE */
+Standards: HTML5, CSS3
+Hosting: Hostinger
+Source: GitHub
+Last update: 2026-08-15

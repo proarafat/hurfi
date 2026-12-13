@@ -1,0 +1,63 @@
+# Content signals (contentsignals.org): search, AI answers and AI training may all use this site.
+# Hurfi Global — pages are static HTML. Googlebot, Bingbot, and other unnamed crawlers use the * group.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /thank-you/
+
+# Baidu (China). The Chinese pages are at the root; the sitemap lists both languages.
+User-agent: Baiduspider
+Allow: /
+Disallow: /thank-you/
+
+# ChatGPT search and training
+User-agent: GPTBot
+Allow: /
+Disallow: /thank-you/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /thank-you/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /thank-you/
+
+# Claude search and training
+User-agent: ClaudeBot
+Allow: /
+Disallow: /thank-you/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /thank-you/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /thank-you/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /thank-you/
+
+# Perplexity search
+User-agent: PerplexityBot
+Allow: /
+Disallow: /thank-you/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /thank-you/
+
+# Gemini training. Google Search itself uses Googlebot, covered by *.
+User-agent: Google-Extended
+Allow: /
+Disallow: /thank-you/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /thank-you/
+
+Sitemap: https://hurfi.com/sitemap.xml
+Sitemap: https://hurfi.com/sitemap-zh.xml
+# Answer engines: https://hurfi.com/llms.txt
