@@ -4306,8 +4306,16 @@ video.is-pending{background-color: #1c2636;
   font-size: 0.86rem;
   line-height: 1.45;}
 .footer-partner-text strong{display: block; color: #fff; font-weight: 700; letter-spacing: 0.02em;}
-.footer-verified-badge{display: block; flex: none; margin-left: auto; padding: 4px 10px; border-radius: 8px; background: #fff; line-height: 0;}
+.footer-badges{display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-left: auto;}
+.footer-verified-badge{display: block; flex: none; padding: 4px 10px; border-radius: 8px; background: #fff; line-height: 0;}
 .footer-verified-badge img{display: block; width: 123px; height: 40px;}
+.footer-google-badge{display: flex; flex: none; align-items: center; gap: 9px; height: 48px; padding: 0 14px 0 12px; border-radius: 8px; background: #fff; color: #202124; text-decoration: none; transition: box-shadow 0.2s ease, transform 0.2s ease;}
+.footer-google-badge svg{display: block; flex: none;}
+.footer-google-badge span{display: flex; flex-direction: column; line-height: 1.1;}
+.footer-google-badge small{color: #5f6368; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.01em;}
+.footer-google-badge strong{color: #202124; font-size: 0.98rem; font-weight: 700; letter-spacing: 0.01em;}
+.footer-google-badge:hover, .footer-verified-badge:hover{box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28); transform: translateY(-1px);}
+.footer-verified-badge{transition: box-shadow 0.2s ease, transform 0.2s ease;}
 @media (max-width: 800px){.rk-hero-partner{gap: 0.55rem; padding-right: 0.85rem; font-size: 0.8rem; max-width: 100%;}
 .rk-hero-partner-sub{display: block;}
 .rk-hero-partner-sub > span[aria-hidden]{display: none;}
@@ -4316,7 +4324,7 @@ video.is-pending{background-color: #1c2636;
 .hx-partner-badge{padding: 0;}
 .hx-partner-badge img{width: 128px; height: 48px;}
 .footer-partner{margin-top: 1.8rem; flex-wrap: wrap;}
-.footer-verified-badge{margin-left: 0;}
+.footer-badges{margin-left: 0;}
 .footer-partner-badge img{width: 112px; height: 42px;}}
 .rk-green-band{padding: 0 clamp(1.1rem, 3vw, 2rem) clamp(3rem, 6vw, 4.5rem); background: #f4f7fb; color: #101426;}
 .rk-green-inner{display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem 2rem; width: min(1100px, 100%); margin: 0 auto; padding: clamp(1.4rem, 3vw, 2rem) clamp(1.3rem, 3vw, 2.2rem); border: 1px solid #cfe9d8; border-radius: 24px; background: linear-gradient(135deg, #ffffff 0%, #effaf3 100%);}
