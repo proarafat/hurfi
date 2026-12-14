@@ -1,0 +1,108 @@
+{
+  "name": "Hurfi Global",
+  "alternateName": "Hurfi",
+  "version": "2026-12-14",
+  "source": "https://hurfi.com/en/brand-guidelines/",
+  "identity": "https://www.behance.net/gallery/231159431/Brand-Guideline-Hurfi",
+  "tagline": { "en": "Global Growth Partner for Chinese Manufacturers", "zh": "中国制造出海增长伙伴" },
+  "positioning": "Hurfi Global helps Chinese manufacturers, suppliers and B2B exporters win overseas buyers with English B2B websites, Google SEO, Google Ads, LinkedIn and social media, and Green Export Marketing.",
+  "personality": "Forward-driven, fast, precise. Bold design with functional clarity. Momentum that is measurable and scalable.",
+  "name_rules": [
+    "Write the name as \"Hurfi Global\", with a capital H and a capital G. \"Hurfi\" alone is fine after the first mention.",
+    "Never write HURFI, hurfi global, Hurfi global or Hurfi-Global in copy."
+  ],
+  "colors": {
+    "primary": [
+      { "name": "Hurfi Global Blue", "hex": "#0076F7", "rgb": [0, 118, 247], "use": "Main brand color: buttons, links, headlines accents, the website header and blue poster backgrounds." },
+      { "name": "Growth Green", "hex": "#00B872", "rgb": [0, 184, 114], "use": "Second brand color, beside blue: growth numbers, highlights, Green Export Marketing." }
+    ],
+    "secondary": [
+      { "name": "Sky", "hex": "#B1D7FE", "rgb": [177, 215, 254], "use": "Light blue for soft backgrounds, cards, chart fills." },
+      { "name": "Mint", "hex": "#CFF7C3", "rgb": [207, 247, 195], "use": "Light green for soft backgrounds and sustainability content." },
+      { "name": "Palette Blue", "hex": "#017BFF", "rgb": [1, 123, 255], "use": "The first blue in the identity palette. Interchangeable with Hurfi Global Blue." },
+      { "name": "Icon Blue", "hex": "#007AFF", "rgb": [0, 122, 255], "use": "The flat blue in the app icon PNG (the icon SVG uses #007AFE). Do not mix it with #0076F7 in one layout." }
+    ],
+    "neutrals": [
+      { "name": "Black", "hex": "#000000", "use": "Wordmark on light backgrounds." },
+      { "name": "White", "hex": "#FFFFFF", "use": "Wordmark on dark and colorful backgrounds; page background." },
+      { "name": "Ink", "hex": "#111827", "use": "Body text on white." },
+      { "name": "Night", "hex": "#07090D", "use": "Dark backgrounds (dark posters, dark website sections)." },
+      { "name": "Muted", "hex": "#4B5563", "use": "Secondary text on white." },
+      { "name": "Soft Blue Background", "hex": "#F3F7FF", "use": "Very light section background." }
+    ],
+    "pairings": [
+      { "background": "#0076F7", "text": "#FFFFFF", "accent": "#CFF7C3", "logo": "white-lockup" },
+      { "background": "#07090D", "text": "#FFFFFF", "accent": "#00B872", "logo": "dark" },
+      { "background": "#FFFFFF", "text": "#111827", "accent": "#0076F7", "logo": "light" },
+      { "background": "#F3F7FF", "text": "#111827", "accent": "#00B872", "logo": "light" },
+      { "background": "#00B872", "text": "#07090D", "accent": "#FFFFFF", "logo": "light" }
+    ],
+    "rules": [
+      "Blue leads; green supports. Use at most one strong accent per layout besides blue.",
+      "White text on #0076F7 or #07090D. Dark text (#07090D or #111827) on #00B872, #B1D7FE and #CFF7C3: white text on green is too light.",
+      "Do not add gradients that change the logo colors. Flat brand colors in backgrounds are preferred."
+    ]
+  },
+  "typography": {
+    "brand_typeface": { "family": "PolySans Neutral", "note": "The identity typeface. Licensed, not on Google Fonts, no file shipped. Use Plus Jakarta Sans in its place in posters and web." },
+    "headline": { "family": "Instrument Serif", "style": "italic", "weight": 400, "use": "Large expressive headline words, often one or two highlighted words in a Plus Jakarta Sans headline.", "css": "https://hurfi.com/assets/css/fonts.css", "google_fonts": "https://fonts.google.com/specimen/Instrument+Serif" },
+    "text": { "family": "Plus Jakarta Sans", "weights": [400, 500, 600, 700, 800], "use": "Headlines (700-800), body (400-500), labels and buttons (600).", "css": "https://hurfi.com/assets/css/fonts.css", "google_fonts": "https://fonts.google.com/specimen/Plus+Jakarta+Sans" },
+    "chinese": { "family": "PingFang SC, \"Microsoft YaHei\", \"Noto Sans SC\", sans-serif", "use": "Simplified Chinese text. Do not set Chinese in Instrument Serif." },
+    "font_face_css": "https://hurfi.com/assets/css/fonts.css",
+    "note": "The font files on hurfi.com are self-hosted (load in mainland China) and allow cross-origin use."
+  },
+  "logos": [
+    { "id": "light", "name": "Logo on light backgrounds", "description": "Blue app-icon tile and black \"Hurfi\" wordmark, transparent background.", "use_on": "White and light backgrounds (#FFFFFF, #F3F7FF, #B1D7FE, #CFF7C3, #00B872).", "url": "https://hurfi.com/assets/brand/hurfi-logo-light.png", "format": "png", "width": 2215, "height": 690, "aspect": 3.21 },
+    { "id": "dark", "name": "Logo on dark backgrounds", "description": "Blue app-icon tile and white \"Hurfi\" wordmark, transparent background.", "use_on": "Black and very dark backgrounds (#07090D) and dark photos. Not on Hurfi Global Blue: the blue tile disappears.", "url": "https://hurfi.com/assets/brand/hurfi-logo-dark.png", "format": "png", "width": 2215, "height": 690, "aspect": 3.21 },
+    { "id": "white-lockup", "name": "White lockup", "description": "White tile with a see-through mark and white \"Hurfi\" wordmark.", "use_on": "Hurfi Global Blue (#0076F7) and other colorful or dark backgrounds, print.", "url": "https://hurfi.com/assets/brand/hurfi-logo-white.png", "url_small": "https://hurfi.com/assets/brand/hurfi-logo-white-1200.png", "format": "png", "width": 8217, "height": 2534, "aspect": 3.24 },
+    { "id": "icon", "name": "App icon", "description": "Blue rounded tile (#007AFE) with the white mark. Vector.", "use_on": "Avatars, favicons, app icons, small corners of a layout; any background that is not blue.", "url": "https://hurfi.com/assets/brand/hurfi-icon.svg", "url_png": "https://hurfi.com/assets/brand/hurfi-icon.png", "format": "svg", "width": 447, "height": 447, "aspect": 1 }
+  ],
+  "logo_zip": "https://hurfi.com/assets/brand/hurfi-logos.zip",
+  "logo_rules": [
+    "Use the files as they are. Do not stretch, squash, rotate, recolor, outline, crop, add shadows or effects, or redraw the logo or wordmark.",
+    "Do not type \"Hurfi\" in a font to imitate the wordmark: place the logo image.",
+    "Match the ground: black wordmark (light) on light backgrounds; white wordmark (dark or white-lockup) on dark or colorful ones. Never the black wordmark on a dark photo or the white one on white.",
+    "Clear space (recommended): at least the height of the letter H of the wordmark (about 0.3 x the logo height) on every side. Keep the logo away from the edge of the poster and from other text.",
+    "Minimum size: wordmark logos at least 120 px wide on screen (30 mm in print); the icon at least 24 px.",
+    "One logo per design. On a poster, place it top-left or bottom-left, or centred at the bottom."
+  ],
+  "layout": {
+    "style": "Clean, generous white space, big confident headline, rounded corners (cards 16-24 px, buttons fully rounded), thin 1 px lines in #E5E7EB, no clip art.",
+    "photography": "Real factories, real products, real people at work. No stock handshakes, no fake 3D renders of the logo.",
+    "icons": "Simple line icons, 2 px stroke, in blue or the text color."
+  },
+  "voice": {
+    "en": "Plain, specific, buyer-focused English. Short sentences. Concrete outcomes (inquiries, RFQs, Google visibility). No hype words like \"revolutionary\", \"world-class\", \"guaranteed rankings\".",
+    "zh": "专业、简洁、务实的简体中文，面向中国制造企业老板与外贸负责人。",
+    "claims": "Never promise guaranteed rankings, a number of leads, or results. Prices are \"from\" prices in RMB."
+  },
+  "china_ad_law": {
+    "note": "Chinese copy published in mainland China must follow the PRC Advertising Law (广告法). Do not use absolute terms.",
+    "banned_terms": ["最", "第一", "唯一", "顶级", "首选", "国家级", "100%"],
+    "safe_rewrites": { "最佳实践": "推荐做法", "最重要": "尤为重要", "第一次": "首次", "第一步": "首先", "最终用户": "终端用户", "国家级": "国家" }
+  },
+  "contact_block": {
+    "website": "hurfi.com",
+    "email": "yasir@hurfi.com",
+    "phone_cn": "+86 17792239260",
+    "wechat": "Yasir Arafat / Shahruk Karim Simanto",
+    "linkedin": "linkedin.com/company/hurfiglobal",
+    "book": "https://hurfi.com/en/book-consultation/",
+    "cta": { "en": "Book a free consultation", "zh": "预约免费咨询" }
+  },
+  "prices_rmb_from": {
+    "website": "¥7,999 one-time",
+    "seo": "¥3,800 / month",
+    "google_ads": "¥3,000 / month (ad spend extra)",
+    "social_media": "¥2,800 / month",
+    "green_export_marketing": "¥7,999 one-time"
+  },
+  "poster_formats": {
+    "square": { "width": 1080, "height": 1080, "for": "Instagram, Facebook, WeChat Moments, LinkedIn" },
+    "portrait": { "width": 1080, "height": 1350, "for": "Instagram and LinkedIn feed (4:5)" },
+    "xiaohongshu": { "width": 1242, "height": 1660, "for": "RedNote / Xiaohongshu cover (3:4)" },
+    "story": { "width": 1080, "height": 1920, "for": "Stories, Reels, Douyin, WeChat Channels covers (9:16)" },
+    "landscape": { "width": 1200, "height": 627, "for": "LinkedIn link images, X, blog covers" },
+    "a4": { "width": 1240, "height": 1754, "for": "A4 print at 150 dpi, trade-show flyers" }
+  }
+}

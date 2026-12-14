@@ -57,7 +57,7 @@ const ZH_PAGE_TEXT = {
 };
 
 /* ------------------------------------------------------------ URL mapping */
-const isPagePath = (p) => p.startsWith("/") && !p.startsWith("//") && !/^\/(assets|en)(\/|$)/.test(p) && !/\.[a-z0-9]+$/i.test(p.split(/[?#]/)[0]);
+const isPagePath = (p) => p.startsWith("/") && !p.startsWith("//") && !/^\/(assets|en|mcp)(\/|$)/.test(p) && !/\.[a-z0-9]+$/i.test(p.split(/[?#]/)[0]);
 const norm = (p) => { const b = p.split(/[?#]/)[0]; return b.endsWith("/") ? b : b + "/"; };
 /** Map a site-relative path for a page in language L. */
 function mapPath(p, L) {

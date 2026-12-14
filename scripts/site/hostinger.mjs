@@ -151,6 +151,11 @@ function toMarkdown(html) {
   if (!main) return null;
   main = main
     .replace(/<!--[\s\S]*?-->/g, "")
+    // brand color swatches are <button>s: keep their name, hex and note as list items
+    .replace(/<button\b[^>]*class="brand-swatch"[^>]*>([\s\S]*?)<\/button>/gi, (m, x) => {
+      const g = (c) => ((x.match(new RegExp(`class="brand-swatch-${c}"[^>]*>([\\s\\S]*?)<\/span>`)) || [])[1] || "").replace(/<[^>]+>/g, "").trim();
+      return `<li>${g("name")}: ${g("hex")}. ${g("note")}</li>`;
+    })
     .replace(/<(script|style|svg|noscript|template|form|select|button|iframe|video|picture|nav)\b[\s\S]*?<\/\1>/gi, "")
     .replace(/<[^>]+\baria-hidden="true"[^>]*>[\s\S]*?<\/(span|div|i)>/gi, "");
   const out = [];
@@ -187,20 +192,28 @@ function serverCard() {
   return {
     $schema: "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     name: "com.hurfi/site",
-    version: "1.0.0",
+    version: "2.0.0",
     title: "Hurfi Global",
-    description: "Read-only access to hurfi.com: Hurfi Global's services, prices, industries and articles.",
+    description: "Read-only access to hurfi.com and the Hurfi Global brand kit: services, prices, industries, articles, brand colors, fonts, official logos and branded poster templates.",
     websiteUrl: `https://${HOST}/`,
     icons: [{ src: `https://${HOST}/assets/img/hurfi-icon.png`, mimeType: "image/png" }],
     remotes: [{ type: "streamable-http", url, supportedProtocolVersions: ["2025-11-25", "2025-06-18", "2025-03-26"] }],
-    serverInfo: { name: "hurfi-global", title: "Hurfi Global", version: "1.0.0" },
+    serverInfo: { name: "hurfi-global", title: "Hurfi Global", version: "2.0.0" },
     transport: { type: "streamable-http", endpoint: url },
-    capabilities: { tools: { listChanged: false } },
+    capabilities: { tools: { listChanged: false }, prompts: { listChanged: false }, resources: { listChanged: false } },
     authentication: { required: false },
     tools: [
       { name: "get_company_overview", description: "What Hurfi Global is, its services, prices and contact details." },
       { name: "search_site", description: "Search every page on hurfi.com." },
       { name: "get_page", description: "Read one hurfi.com page as Markdown." },
+      { name: "get_brand_kit", description: "Hurfi Global brand colors (hex), fonts, logo files, logo rules, voice and poster sizes." },
+      { name: "get_logo", description: "An official Hurfi Global logo as an image, SVG, data URI or URL." },
+      { name: "get_poster_template", description: "A ready-to-render HTML poster in the Hurfi Global brand, filled with your text." },
+    ],
+    prompts: [
+      { name: "brand_poster", description: "Make an on-brand Hurfi Global poster." },
+      { name: "social_post", description: "A caption and matching branded image for a social platform." },
+      { name: "brand_check", description: "Check a design or text against the Hurfi Global brand." },
     ],
   };
 }
