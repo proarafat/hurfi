@@ -18,6 +18,8 @@
 declare(strict_types=1);
 
 const HURFI_TO_DEFAULT = 'yasir@hurfi.com';
+// Reference shown on the thank-you page and in both mails, e.g. HG-7K2Q9M (no 0/O/1/I).
+$HURFI_REF = 'HG-' . implode('', array_map(fn($i) => '23456789ABCDEFGHJKLMNPQRSTUVWXYZ'[random_int(0, 31)], range(1, 6)));
 const HURFI_FIELDS = ['name', 'email', 'company', 'service', 'budget', 'language', 'contact_method', 'whatsapp', 'wechat', 'details', 'page', 'form-name'];
 
 // public_html/api → public_html → hurfi.com → domains → home folder
@@ -26,17 +28,45 @@ $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 $isFetch = ($path === '/');
 $thanks = (strpos($path, '/en/') === 0) ? '/en/thank-you/' : '/thank-you/';
 
-function hurfi_done(bool $ok, bool $isFetch, string $thanks, int $code = 200): void
+function hurfi_answer(bool $ok, bool $isFetch, string $thanks, int $code = 200): void
 {
     header('Cache-Control: no-store');
     if ($isFetch || !$ok) {
+        $out = json_encode($ok ? ['ok' => true, 'ref' => $GLOBALS['HURFI_REF']] : ['ok' => false]);
         http_response_code($ok ? 200 : $code);
         header('Content-Type: application/json; charset=utf-8');
-        echo json_encode(['ok' => $ok]);
     } else {
+        $out = '';
         header('Location: ' . $thanks, true, 303);
     }
+    header('Content-Length: ' . strlen($out));
+    echo $out;
+}
+
+function hurfi_done(bool $ok, bool $isFetch, string $thanks, int $code = 200): void
+{
+    hurfi_answer($ok, $isFetch, $thanks, $code);
     exit;
+}
+
+/**
+ * Send the answer now and keep running: the visitor gets "ok" (or the redirect) at once, and the slow work
+ * after this call (SMTP for two mails, the database) happens with nobody waiting for it.
+ */
+function hurfi_answer_early(bool $isFetch, string $thanks): void
+{
+    ignore_user_abort(true);
+    @set_time_limit(120);
+    header('Connection: close');
+    hurfi_answer(true, $isFetch, $thanks);
+    if (function_exists('litespeed_finish_request')) {
+        litespeed_finish_request();
+    } elseif (function_exists('fastcgi_finish_request')) {
+        fastcgi_finish_request();
+    } else {
+        while (ob_get_level() > 0) @ob_end_flush();
+        flush();
+    }
 }
 
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
@@ -72,8 +102,13 @@ if (count($hits) >= 6) hurfi_done(false, $isFetch, $thanks, 429);
 $hits[] = $now;
 @file_put_contents($rateFile, implode("\n", $hits), LOCK_EX);
 
-$record = ['time' => gmdate('c'), 'ip_hash' => substr(hash('sha256', $ip), 0, 16), 'ua' => mb_substr((string)($_SERVER['HTTP_USER_AGENT'] ?? ''), 0, 200)] + $data;
+$record = ['ref' => $HURFI_REF, 'time' => gmdate('c'), 'ip_hash' => substr(hash('sha256', $ip), 0, 16), 'ua' => mb_substr((string)($_SERVER['HTTP_USER_AGENT'] ?? ''), 0, 200)] + $data;
 $saved = @file_put_contents($privateDir . '/inquiries-' . gmdate('Y-m') . '.jsonl', json_encode($record, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n", FILE_APPEND | LOCK_EX) !== false;
+
+// The inquiry is safe on disk: confirm it to the visitor now and send the mails afterwards. If it could not be
+// saved, the visitor waits for mail or the database as before, so a confirmed inquiry is never lost.
+$early = $saved;
+if ($early) hurfi_answer_early($isFetch, $thanks);
 
 // ---------- mail ----------
 $cfgFile = $privateDir . '/mail-config.php';
@@ -82,10 +117,10 @@ if (!is_array($cfg)) $cfg = [];
 $to = $cfg['to'] ?? HURFI_TO_DEFAULT;
 
 $clean = fn(string $s) => preg_replace('/[\r\n]+/', ' ', $s);
-$subject = 'Website inquiry: ' . $clean($data['service'] ?: 'General') . ' — ' . $clean($data['name']);
+$subject = 'Website inquiry ' . $HURFI_REF . ': ' . $clean($data['service'] ?: 'General') . ' — ' . $clean($data['name']);
 $lines = [];
 foreach ($data as $k => $v) if ($v !== '' && $k !== 'form-name') $lines[] = str_pad(ucfirst(str_replace('_', ' ', $k)) . ':', 16) . $v;
-$body = implode("\n", $lines) . "\n\nSent from the form on https://hurfi.com" . $data['page'] . "\n";
+$body = str_pad('Reference:', 16) . $HURFI_REF . "\n" . implode("\n", $lines) . "\n\nSent from the form on https://hurfi.com" . $data['page'] . "\n";
 
 // Sends each message over one authenticated SMTP connection. Returns one true/false per message.
 // A message: ['to' => ..., 'reply_to' => ..., 'from_name' => ..., 'subject' => ..., 'body' => ..., 'headers' => [...]]
@@ -134,10 +169,10 @@ function hurfi_smtp(array $c, array $messages): array
 // they typed except a short first name, so the form cannot be used to send someone else arbitrary text.
 $isEn = strpos($data['page'], '/en/') === 0;
 $firstName = preg_replace('/[^\p{L}\p{M}\s\'.-]/u', '', mb_substr(trim(explode(' ', $clean($data['name']))[0]), 0, 40));
-$ackSubject = $isEn ? 'We have your inquiry — Hurfi Global' : '我们已收到您的需求 — Hurfi Global';
+$ackSubject = $isEn ? 'We have your inquiry (' . $HURFI_REF . ') — Hurfi Global' : '我们已收到您的需求（' . $HURFI_REF . '）— Hurfi Global';
 $ackBody = $isEn
     ? ($firstName !== '' ? "Hi {$firstName},\n\n" : "Hello,\n\n")
-      . "Thank you for contacting Hurfi Global. Your inquiry has reached us.\n\n"
+      . "Thank you for contacting Hurfi Global. Your inquiry has reached us.\nReference: {$HURFI_REF}\n\n"
       . "We read the note first. The reply comes from Yasir, or from Shahruk when the work is on the China side, "
       . "by WeChat, email or WhatsApp, using the method you chose.\n\n"
       . "Nothing starts until the brief is clear. Scope, timing, and the way we talk are agreed before the work begins.\n\n"
@@ -146,7 +181,7 @@ $ackBody = $isEn
       . "You received this email because this address was entered in the contact form on hurfi.com. "
       . "If that was not you, you can ignore it.\n"
     : ($firstName !== '' ? "{$firstName}，您好：\n\n" : "您好：\n\n")
-      . "感谢您联系 Hurfi Global，我们已收到您的需求。\n\n"
+      . "感谢您联系 Hurfi Global，我们已收到您的需求。\n编号：{$HURFI_REF}\n\n"
       . "我们会先认真读完您的需求。回复来自 Yasir；涉及中国区的工作，由 Shahruk 跟进。"
       . "我们会按您选择的方式，通过微信、邮件或 WhatsApp 联系您。\n\n"
       . "需求明确之前，不会开始任何工作。工作范围、时间安排和沟通方式，都会在开工前确认。\n\n"
@@ -186,4 +221,5 @@ if (is_array($db) && !empty($db['name']) && !empty($db['user'])) {
     }
 }
 
-hurfi_done($saved || $sent || $stored, $isFetch, $thanks, 500);
+if (!$sent) error_log('hurfi inquiry: mail not sent for an inquiry saved in ' . 'inquiries-' . gmdate('Y-m') . '.jsonl');
+if (!$early) hurfi_done($sent || $stored, $isFetch, $thanks, 500);

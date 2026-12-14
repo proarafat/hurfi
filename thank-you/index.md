@@ -4,14 +4,34 @@ description: "我们已收到您的需求，会按您选择的方式尽快联系
 url: https://hurfi.com/thank-you/
 ---
 
-已提交
+需求已收到
 
-# 我们已收到您的需求。
+# 感谢您。我们已收到您的需求。
 
-您的需求已经发出。我们会按您选择的方式，通过微信、邮件或 WhatsApp 联系您。
+确认邮件正在发送到您的邮箱。我们会通过您选择的方式回复您。
 
-- **我们会先认真读完您的需求。**回复来自 Yasir；涉及中国区的工作，由 Shahruk 跟进。
-- **需求明确之前，不会开始任何工作。**工作范围、时间安排和沟通方式，都会在开工前确认。
+确认邮件正在发送到 。我们会通过您选择的方式回复您。
+
+如需补充信息，可直接回复确认邮件，或发送邮件至 [yasir@hurfi.com](mailto:yasir@hurfi.com).
+
+Hurfi Global
+
+需求回执
+
+编号
+
+**提交时间**
+
+**服务**
+
+**回复方式**
+
+**负责人**
+- Yasir Arafat；涉及中国区的工作由 Shahruk Karim Simanto 跟进
+- **已发送**来自 hurfi.com 表单
+- **已收到**已安全保存
+- **阅读**我们会先读完您的需求
+- **回复**通过您选择的方式
 
 ---
 Hurfi Global · https://hurfi.com/ · Site guide for AI tools: https://hurfi.com/llms.txt

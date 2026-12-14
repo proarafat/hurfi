@@ -1556,6 +1556,14 @@
 
     var form = root.querySelector("form");
     if (form) form.setAttribute("data-armed-at", String(Date.now()));
+    // Fetch the thank-you page in the background as soon as someone starts the form, so it opens at once.
+    if (form) form.addEventListener("focusin", function prefetchThanks() {
+      form.removeEventListener("focusin", prefetchThanks);
+      var link = document.createElement("link");
+      link.rel = "prefetch";
+      link.href = window.location.pathname.indexOf("/en/") === 0 ? "/en/thank-you/" : "/thank-you/";
+      document.head.appendChild(link);
+    });
     if (form) form.addEventListener("submit", function (event) {
       event.preventDefault();
       submitInquiry(form);
@@ -1621,7 +1629,10 @@
       body: body.toString()
     }).then(function (res) {
       if (!res.ok) throw new Error("unconfirmed");
+      return res.json().catch(function () { return {}; });
+    }).then(function (data) {
       markLeadPending(form);
+      saveReceipt(form, data && data.ref);
       window.location.assign(thanks);
     }).catch(function () {
       if (fail) fail.hidden = false;
@@ -1784,6 +1795,80 @@
       gaEvent("generate_lead", p);
     } catch (e) {}
   }
+  // The thank-you page shows a receipt of the inquiry just sent: reference, time, service and reply channel.
+  // Kept only in this tab (sessionStorage), with the first name and a masked email, and read once.
+  var RECEIPT_KEY = "hurfi_receipt";
+  function saveReceipt(form, ref) {
+    try {
+      var pick = function (key) {
+        var el = form.querySelector('[name="' + key + '"]:checked') || form.querySelector('select[name="' + key + '"]');
+        if (!el || !el.value) return "";
+        if (el.tagName === "SELECT") return (el.options[el.selectedIndex].textContent || el.value).trim();
+        var span = el.parentNode && el.parentNode.querySelector("span");
+        return ((span && span.textContent) || el.value).trim();
+      };
+      var name = (form.querySelector('[name="name"]') || {}).value || "";
+      var email = ((form.querySelector('[name="email"]') || {}).value || "").trim();
+      var at = email.indexOf("@");
+      var masked = at > 0 ? email.charAt(0) + "•••" + email.slice(at) : "";
+      window.sessionStorage.setItem(RECEIPT_KEY, JSON.stringify({
+        ref: typeof ref === "string" && /^HG-[A-Z0-9]{6}$/.test(ref) ? ref : "",
+        ts: Date.now(),
+        first: name.trim().split(/\s+/)[0].slice(0, 40),
+        email: masked.slice(0, 120),
+        service: pick("service").slice(0, 80),
+        method: pick("contact_method").slice(0, 40)
+      }));
+    } catch (e) {}
+  }
+  function renderReceipt() {
+    var root = document.querySelector(".ty");
+    if (!root) return;
+    var data = null;
+    try {
+      data = JSON.parse(window.sessionStorage.getItem(RECEIPT_KEY) || "null");
+      window.sessionStorage.removeItem(RECEIPT_KEY);
+    } catch (e) {}
+    if (!data || !(Date.now() - data.ts < LEAD_MAX_AGE_MS)) return;
+    var zh = (document.documentElement.getAttribute("lang") || "").indexOf("zh") === 0;
+    var set = function (sel, text, rowSel) {
+      var el = root.querySelector(sel);
+      if (!el || !text) return;
+      el.textContent = text;
+      var row = rowSel ? root.querySelector(rowSel) : el;
+      if (row) row.hidden = false;
+    };
+    if (data.first) set(".ty-hello", zh ? data.first + "，感谢您。" : "Thank you, " + data.first + ".");
+    if (data.email) {
+      set(".ty-mail", data.email, ".ty-lead--mail");
+      var plain = root.querySelector(".ty-lead:not(.ty-lead--mail)");
+      if (plain) plain.hidden = true;
+    }
+    if (data.ref) set(".ty-ref-code", data.ref, ".ty-ref");
+    try {
+      var when = new Date(data.ts).toLocaleString(zh ? "zh-CN" : "en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+      set(".ty-time", when, ".ty-row--time");
+    } catch (e) {}
+    set(".ty-service", data.service, ".ty-row--service");
+    set(".ty-method", data.method, ".ty-row--method");
+    if (data.method) set(".ty-reply-step", zh ? data.method + "回复" : "Reply on " + data.method);
+    if (data.ref) {
+      // a waybill-style barcode drawn from the reference characters (decoration only)
+      var code = root.querySelector(".ty-code");
+      var bars = "", x = 0, chars = data.ref.replace("-", "");
+      for (var i = 0; i < chars.length; i++) {
+        var c = chars.charCodeAt(i);
+        for (var b = 0; b < 5; b++) {
+          var w = ((c >> b) & 1) ? 3 : 1.4;
+          bars += '<rect x="' + x.toFixed(1) + '" y="0" width="' + w + '" height="38"/>';
+          x += w + (((c >> (b + 1)) & 1) ? 2.2 : 1.6);
+        }
+        x += 2;
+      }
+      code.innerHTML = '<svg viewBox="0 0 ' + x.toFixed(1) + ' 38" fill="#111827" preserveAspectRatio="none">' + bars + "</svg><span>" + data.ref + "</span>";
+      code.hidden = false;
+    }
+  }
   function trackLeadOnThanks() {
     if (document.body.getAttribute("data-page") !== "thanks") return;
     var raw = null;
@@ -1854,6 +1939,7 @@
     initRkConsult();
     initMediaPlaceholders();
     initPauseOffscreen();
+    renderReceipt();
     trackLeadOnThanks();
     bindContactClicks();
     if (window.HURFI_I18N) window.HURFI_I18N.apply(document.body);

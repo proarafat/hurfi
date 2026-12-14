@@ -4,14 +4,34 @@ description: "Hurfi Global has your inquiry and will follow up."
 url: https://hurfi.com/en/thank-you/
 ---
 
-Inquiry sent
+Inquiry received
 
-# Hurfi Global has your inquiry.
+# Thank you. Your inquiry is with us.
 
-Your note is on its way. We follow up by WeChat, email, or WhatsApp, using the method you chose.
+A confirmation is on its way to your inbox. We reply on the channel you chose.
 
-- **We read the note first.**The reply comes from Yasir, or from Shahruk when the work is on the China side.
-- **Nothing starts until the brief is clear.**Scope, timing, and the way we talk are agreed before the work begins.
+A confirmation is on its way to . We reply on the channel you chose.
+
+Want to add something? Reply to the confirmation email, or write to [yasir@hurfi.com](mailto:yasir@hurfi.com).
+
+Hurfi Global
+
+Inquiry receipt
+
+Reference
+
+**Received**
+
+**Service**
+
+**Reply by**
+
+**Read by**
+- Yasir Arafat, or Shahruk Karim Simanto for China-side work
+- **Sent**From the form on hurfi.com
+- **Received**Safely saved on our side
+- **Read**Our team reads the whole note first
+- **Reply**On the channel you chose
 
 ---
 Hurfi Global · https://hurfi.com/ · Site guide for AI tools: https://hurfi.com/llms.txt
