@@ -4510,3 +4510,4 @@ video.is-pending{background-color: #1c2636;
 html[lang^="zh"] .ty h1{font-family: var(--font-sans); font-weight: 800; letter-spacing: 0; line-height: 1.15; font-size: clamp(2.2rem, 5vw, 3.8rem);}
 .ty.anim-off,
 .ty.anim-off *{animation-play-state: running !important;}
+.ty [hidden]{display: none !important;}
