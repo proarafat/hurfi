@@ -72,19 +72,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </header>
   <main id="main" class="rk">
-    <section class="about-hero thanks-hero">
-      <div class="container">
-        <p class="about-kicker">Inquiry sent</p>
-        <h1>Hurfi Global has your inquiry.</h1>
-        <p class="about-hero-lead">Your note is on its way. We follow up by WeChat, email, or WhatsApp, using the method you chose.</p>
-        <ol class="thanks-steps">
-          <li><strong>We read the note first.</strong><span>The reply comes from Yasir, or from Shahruk when the work is on the China side.</span></li>
-          <li><strong>Nothing starts until the brief is clear.</strong><span>Scope, timing, and the way we talk are agreed before the work begins.</span></li>
-        </ol>
-        <div class="thanks-links">
-          <a class="rk-btn" href="/">Back home</a>
-          <a class="rk-btn rk-btn--ghost" href="/services/">Explore services</a>
+    <section class="ty" aria-labelledby="ty-title">
+      <div class="container ty-grid">
+        <div class="ty-message">
+          <p class="ty-status" role="status">
+            <svg class="ty-check" viewBox="0 0 52 52" width="44" height="44" aria-hidden="true"><circle class="ty-check-ring" cx="26" cy="26" r="24"/><path class="ty-check-mark" d="M15 27.5l7.2 7.2L38 18.8"/></svg>
+            <span>Inquiry received</span>
+          </p>
+          <h1 id="ty-title"><span class="ty-hello">Thank you.</span> Your inquiry is with us.</h1>
+          <p class="ty-lead">A confirmation is on its way to your inbox. We reply on the channel you chose.</p>
+          <p class="ty-lead ty-lead--mail" hidden>A confirmation is on its way to <strong class="ty-mail"></strong>. We reply on the channel you chose.</p>
+          <div class="ty-actions">
+            <a class="rk-btn" href="/">Back to home</a>
+            <a class="rk-btn rk-btn--ghost" href="/insights/">Read export insights</a>
+          </div>
+          <p class="ty-note">Want to add something? Reply to the confirmation email, or write to <a href="mailto:yasir@hurfi.com">yasir@hurfi.com</a>.</p>
         </div>
+
+        <article class="ty-receipt" aria-label="Inquiry receipt">
+          <header class="ty-receipt-head">
+            <img src="/assets/brand/hurfi-icon.svg" alt="" width="40" height="40">
+            <div>
+              <p class="ty-receipt-brand">Hurfi Global</p>
+              <p class="ty-receipt-kind">Inquiry receipt</p>
+            </div>
+            <p class="ty-ref" hidden><span>Reference</span><strong class="ty-ref-code"></strong></p>
+          </header>
+          <dl class="ty-rows">
+            <div class="ty-row ty-row--time" hidden><dt>Received</dt><dd class="ty-time"></dd></div>
+            <div class="ty-row ty-row--service" hidden><dt>Service</dt><dd class="ty-service"></dd></div>
+            <div class="ty-row ty-row--method" hidden><dt>Reply by</dt><dd class="ty-method"></dd></div>
+            <div class="ty-row"><dt>Read by</dt><dd>Yasir Arafat, or Shahruk Karim Simanto for China-side work</dd></div>
+          </dl>
+          <div class="ty-tear" aria-hidden="true"></div>
+          <ol class="ty-track" aria-label="Where your inquiry is now">
+            <li class="is-done"><span class="ty-dot" aria-hidden="true"></span><strong>Sent</strong><span>From the form on hurfi.com</span></li>
+            <li class="is-done is-now"><span class="ty-dot" aria-hidden="true"></span><strong>Received</strong><span>Safely saved on our side</span></li>
+            <li><span class="ty-dot" aria-hidden="true"></span><strong>Read</strong><span>Our team reads the whole note first</span></li>
+            <li><span class="ty-dot" aria-hidden="true"></span><strong class="ty-reply-step">Reply</strong><span>On the channel you chose</span></li>
+          </ol>
+          <div class="ty-code" aria-hidden="true" hidden></div>
+        </article>
       </div>
     </section>
   </main>
@@ -115,7 +143,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </footer>
   <script src="/assets/js/site-data.js?v=20261023ap"></script>
   <script src="/assets/js/schema-data.js?v=20261017a"></script>
-  <script src="/assets/js/i18n-run.js?v=b7f28f7dfe"></script>
+  <script src="/assets/js/i18n-run.js?v=40c1e0d649"></script>
   <script>
 (function () {
   function arm(el) {

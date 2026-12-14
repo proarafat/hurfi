@@ -53,7 +53,20 @@ const ZH_PAGE_TEXT = {
     ["Hurfi Global has your inquiry.", "我们已收到您的需求。"], ["Your note is on its way. We follow up by WeChat, email, or WhatsApp, using the method you chose.", "您的需求已经发出。我们会按您选择的方式，通过微信、邮件或 WhatsApp 联系您。"],
     ["We read the note first.", "我们会先认真读完您的需求。"], ["The reply comes from Yasir, or from Shahruk when the work is on the China side.", "回复来自 Yasir；涉及中国区的工作，由 Shahruk 跟进。"],
     ["Nothing starts until the brief is clear.", "需求明确之前，不会开始任何工作。"], ["Scope, timing, and the way we talk are agreed before the work begins.", "工作范围、时间安排和沟通方式，都会在开工前确认。"],
-    ["Back home", "返回首页"], ["Explore services", "了解服务"]],
+    ["Back home", "返回首页"], ["Explore services", "了解服务"],
+    // inquiry receipt (thank-you page); longer strings first
+    ["A confirmation is on its way to your inbox. We reply on the channel you chose.", "确认邮件正在发送到您的邮箱。我们会通过您选择的方式回复您。"],
+    ["A confirmation is on its way to ", "确认邮件正在发送到 "], [". We reply on the channel you chose.", "。我们会通过您选择的方式回复您。"],
+    ["Want to add something? Reply to the confirmation email, or write to ", "如需补充信息，可直接回复确认邮件，或发送邮件至 "],
+    ["Read by</dt><dd>Yasir Arafat, or Shahruk Karim Simanto for China-side work", "负责人</dt><dd>Yasir Arafat；涉及中国区的工作由 Shahruk Karim Simanto 跟进"],
+    ["Where your inquiry is now", "需求当前进度"], ["Inquiry received", "需求已收到"], ["Inquiry receipt", "需求回执"],
+    ['<span class="ty-hello">Thank you.</span> Your inquiry is with us.', '<span class="ty-hello">感谢您。</span>我们已收到您的需求。'],
+    ["Back to home", "返回首页"], ["Read export insights", "阅读出海洞察"],
+    ["<span>Reference</span>", "<span>编号</span>"], ["<dt>Received</dt>", "<dt>提交时间</dt>"], ["<dt>Service</dt>", "<dt>服务</dt>"], ["<dt>Reply by</dt>", "<dt>回复方式</dt>"],
+    ["<strong>Sent</strong><span>From the form on hurfi.com</span>", "<strong>已发送</strong><span>来自 hurfi.com 表单</span>"],
+    ["<strong>Received</strong><span>Safely saved on our side</span>", "<strong>已收到</strong><span>已安全保存</span>"],
+    ["<strong>Read</strong><span>Our team reads the whole note first</span>", "<strong>阅读</strong><span>我们会先读完您的需求</span>"],
+    ['Reply</strong><span>On the channel you chose</span>', '回复</strong><span>通过您选择的方式</span>']],
 };
 
 /* ------------------------------------------------------------ URL mapping */
