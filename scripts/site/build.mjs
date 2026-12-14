@@ -410,7 +410,9 @@ function footerBlock(L) {
     `<nav aria-label="${E(T(FT.contact, L))}"><p class="footer-kicker">${E(T(FT.contact, L))}</p><ul class="footer-list">${contact}${social}</ul></nav>` +
     `<nav aria-label="${E(T(FT.legal, L))}"><p class="footer-kicker">${E(T(FT.legal, L))}</p><ul class="footer-list">${list(FT.links.legal)}</ul></nav></div>` +
     `<div class="footer-partner"><a class="footer-partner-badge" href="https://www.hostinger.com?REFERRALCODE=DSZYASIRA579" target="_blank" rel="sponsored noopener"><img src="/assets/img/partners/hostinger-partner-brand-dark.svg" alt="${E(T(FT.partner, L))}" width="120" height="45" loading="lazy" decoding="async"></a>` +
-    `<p class="footer-partner-text"><strong>${E(T(FT.partner, L))}</strong> <span>${E(T(FT.partnerSub, L))}</span></p></div>` +
+    `<p class="footer-partner-text"><strong>${E(T(FT.partner, L))}</strong> <span>${E(T(FT.partnerSub, L))}</span></p>` +
+    // TechBehemoths company verification: their checker looks for this followed link on the home page.
+    `<a class="footer-verified-badge" href="https://techbehemoths.com/company/hurfi" target="_blank" rel="noopener" data-techbehemoths-verification><img src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg" alt="TechBehemoths Verification" width="123" height="40" loading="lazy" decoding="async"></a></div>` +
     `<div class="footer-meta"><p>© <span id="year">${new Date().getFullYear()}</span> Hurfi Global. <span>${E(T(FT.rights, L))}</span></p>` +
     `<div class="footer-clocks"><p><span>${E(T(FT.xian, L))}</span> <span aria-hidden="true">→</span> <time data-tz="Asia/Shanghai">--:--:--</time></p><p><span>${E(T(FT.bogura, L))}</span> <span aria-hidden="true">→</span> <time data-tz="Asia/Dhaka">--:--:--</time></p></div>` +
     `<button type="button" class="footer-top-btn">${E(T(FT.top, L))}</button></div><p class="footer-mark" aria-hidden="true">Hurfi Global</p></div></footer>`;

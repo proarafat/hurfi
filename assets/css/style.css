@@ -11859,6 +11859,8 @@ video.is-pending {
   line-height: 1.45;
 }
 .footer-partner-text strong { display: block; color: #fff; font-weight: 700; letter-spacing: 0.02em; }
+.footer-verified-badge { display: block; flex: none; margin-left: auto; padding: 4px 10px; border-radius: 8px; background: #fff; line-height: 0; }
+.footer-verified-badge img { display: block; width: 123px; height: 40px; }
 
 @media (max-width: 800px) {
   .rk-hero-partner { gap: 0.55rem; padding-right: 0.85rem; font-size: 0.8rem; max-width: 100%; }
@@ -11868,7 +11870,8 @@ video.is-pending {
   .hx-partner-card { grid-template-columns: 1fr; padding: 1.4rem 1.25rem; gap: 1rem; }
   .hx-partner-badge { padding: 0; }
   .hx-partner-badge img { width: 128px; height: 48px; }
-  .footer-partner { margin-top: 1.8rem; }
+  .footer-partner { margin-top: 1.8rem; flex-wrap: wrap; }
+  .footer-verified-badge { margin-left: 0; }
   .footer-partner-badge img { width: 112px; height: 42px; }
 }
 
