@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "name": "com.hurfi/site",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "Hurfi Global",
-  "description": "Read-only access to hurfi.com: Hurfi Global's services, prices, industries and articles.",
+  "description": "Read-only access to hurfi.com and the Hurfi Global brand kit: services, prices, industries, articles, brand colors, fonts, official logos and branded poster templates.",
   "websiteUrl": "https://hurfi.com/",
   "icons": [
     {
@@ -25,7 +25,7 @@
   "serverInfo": {
     "name": "hurfi-global",
     "title": "Hurfi Global",
-    "version": "1.0.0"
+    "version": "2.0.0"
   },
   "transport": {
     "type": "streamable-http",
@@ -33,6 +33,12 @@
   },
   "capabilities": {
     "tools": {
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    },
+    "resources": {
       "listChanged": false
     }
   },
@@ -51,6 +57,32 @@
     {
       "name": "get_page",
       "description": "Read one hurfi.com page as Markdown."
+    },
+    {
+      "name": "get_brand_kit",
+      "description": "Hurfi Global brand colors (hex), fonts, logo files, logo rules, voice and poster sizes."
+    },
+    {
+      "name": "get_logo",
+      "description": "An official Hurfi Global logo as an image, SVG, data URI or URL."
+    },
+    {
+      "name": "get_poster_template",
+      "description": "A ready-to-render HTML poster in the Hurfi Global brand, filled with your text."
+    }
+  ],
+  "prompts": [
+    {
+      "name": "brand_poster",
+      "description": "Make an on-brand Hurfi Global poster."
+    },
+    {
+      "name": "social_post",
+      "description": "A caption and matching branded image for a social platform."
+    },
+    {
+      "name": "brand_check",
+      "description": "Check a design or text against the Hurfi Global brand."
     }
   ]
 }

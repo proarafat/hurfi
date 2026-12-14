@@ -52,6 +52,15 @@ url: https://hurfi.com/brand-guidelines/
 
 点击色块即可复制色值。
 
+- Hurfi Global 蓝: #0076F7. hurfi.com 上链接、按钮和页眉使用的蓝色。
+- 图标蓝: #007AFF. 应用图标 PNG 里的纯色蓝。SVG 文件使用 #007AFE。
+- 色板蓝: #017BFF. 视觉识别色板里的首块蓝色。
+- 成长绿: #00B872. 视觉识别色板里，蓝色旁边的绿色。
+- 天空蓝: #B1D7FE. 品牌色板中的浅蓝色。
+- 薄荷色: #CFF7C3. 品牌色板中的浅绿色。
+- 黑色: #000000. 浅色背景上的字标颜色。
+- 白色: #FFFFFF. 深色背景上的字标颜色。
+
 ## 字体
 
 PolySans Neutral 是品牌字体。网站使用两款 Google Fonts。

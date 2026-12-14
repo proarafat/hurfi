@@ -52,6 +52,15 @@ Leave clear space around the logo so it does not touch other text or the edge of
 
 Click a swatch to copy the hex.
 
+- Hurfi Global Blue: #0076F7. The blue used on hurfi.com for links, buttons, and the header.
+- Icon Blue: #007AFF. The flat blue in the app icon PNG. The SVG file uses #007AFE.
+- Palette Blue: #017BFF. The first blue in the identity palette.
+- Growth Green: #00B872. The green beside blue in the identity palette.
+- Sky: #B1D7FE. Light blue from the brand palette.
+- Mint: #CFF7C3. Light green from the brand palette.
+- Black: #000000. The wordmark on light backgrounds.
+- White: #FFFFFF. The wordmark on dark backgrounds.
+
 ## Typefaces
 
 PolySans Neutral is the brand typeface. The website uses two Google Fonts.

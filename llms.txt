@@ -112,6 +112,8 @@ Languages: every page is published in English and in Simplified Chinese. The Chi
 - [Contact Hurfi Global | Export Marketing for Chinese Manufacturers](https://hurfi.com/en/contact/): Contact Hurfi Global — B2B growth partner for Chinese manufacturers, suppliers, and exporters.
 - [Book a Free Export Marketing Consultation | Hurfi Global](https://hurfi.com/en/book-consultation/): Book a free consultation with Hurfi Global — strategy call for Chinese manufacturers, suppliers, and B2B companies.
 - [Brand Guidelines | Hurfi Global](https://hurfi.com/en/brand-guidelines/): Official Hurfi Global logo files (SVG and PNG), brand colors with hex codes, and typefaces. Each logo downloads on its own, and all logos download together as one zip.
+- [Brand kit (JSON)](https://hurfi.com/assets/brand/brand-kit.json): Hurfi Global brand colors with hex and RGB, typefaces, logo files and which background each is for, logo rules, voice and poster sizes, as data for AI tools.
+- [MCP server](https://hurfi.com/mcp): read-only MCP endpoint (Streamable HTTP) with get_company_overview, search_site, get_page, get_brand_kit, get_logo and get_poster_template, plus brand_poster, social_post and brand_check prompts. Server card: https://hurfi.com/.well-known/mcp/server-card.json
 
 ## Guides, city pages and Chinese pages
 - [Guangdong Manufacturers: Export Websites & SEO | Hurfi Global](https://hurfi.com/en/locations/china/guangdong/): Guangdong’s manufacturing cities in official 2025 figures, from Shenzhen to Jiangmen, and how their exporters win overseas buyers online.
