@@ -12182,3 +12182,8 @@ html[lang^="zh"] .ty h1 { font-family: var(--font-sans); font-weight: 800; lette
 .ty.anim-off * {
   animation-play-state: running !important;
 }
+
+/* rows and the reference stay hidden until the receipt has data (their display rules would show them) */
+.ty [hidden] {
+  display: none !important;
+}
