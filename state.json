@@ -203,53 +203,53 @@
    "source": "github-actions"
   },
   "https://hurfi.com/industries/textiles-technical-fabrics/": {
-   "hash": "c27cc989845de3843825b66484347b1c1a20d93d",
-   "at": "2026-11-28",
+   "hash": "2f72370cf9b4e711b3cf95a50cac39824a4e3ae6",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/water-wastewater-technology/": {
-   "hash": "d632b505660071fea532be94476f3faa44d403d5",
-   "at": "2026-11-28",
+   "hash": "8ea96ec000093dd314cefe9ad071a74bf03fa123",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/": {
-   "hash": "5e6f72c371c38fa7f8ab0ed701840a5e33f89b43",
-   "at": "2026-11-28",
+   "hash": "5086e7beab5339944ff9423d915f94b665ab855f",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/ai-search-for-manufacturers/": {
-   "hash": "99e83ab3559d673288f511f07dca5f3a009861c0",
-   "at": "2026-11-28",
+   "hash": "b218aa19276636ebc775d9af59cefe5607143721",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/canton-fair-guide-for-exporters/": {
-   "hash": "06843ad5e73f96d9bd1c6fb0c58dd4a860d38df6",
-   "at": "2026-11-28",
+   "hash": "9ba389200b09f38ced021f65051e4331d713ff80",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/": {
-   "hash": "634898dd98f9b46913359917e315d05075a00bac",
-   "at": "2026-11-28",
+   "hash": "69e75a79a71686601821723caa238ab03e56be8c",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/certifications-page-for-export-websites/": {
-   "hash": "dc035bdaff175939290470025cfd1029eab7172f",
-   "at": "2026-11-28",
+   "hash": "5c818a5f297a90eb7a900fb8c3c40d23136d7cf6",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/china-export-markets-2025/": {
-   "hash": "42a27ff81e0722c39170974d302bab90b5992e84",
-   "at": "2026-11-28",
+   "hash": "751e97b804754f62d4da5c6a537449eab368d07d",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/choosing-an-export-marketing-agency/": {
-   "hash": "d056f9819a5d7a8b64390167a336aaa050a8a4de",
-   "at": "2026-11-29",
+   "hash": "30252b08da9c5a627666f0121a7db994943581b4",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/cnc-machining-quote-comparison/": {
-   "hash": "3750274a10190b72c2a2206334352f6fa69de0f8",
-   "at": "2026-11-29",
+   "hash": "03aeb4e8def67bc6ce07f200225da4c0b0fedf41",
+   "at": "2026-12-16",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/commercial-energy-storage-procurement/": {
@@ -679,56 +679,6 @@
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/industries/textiles-technical-fabrics/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/industries/water-wastewater-technology/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/ai-search-for-manufacturers/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/canton-fair-guide-for-exporters/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/certifications-page-for-export-websites/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/china-export-markets-2025/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/choosing-an-export-marketing-agency/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/cnc-machining-quote-comparison/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
   {
    "url": "https://hurfi.com/insights/commercial-energy-storage-procurement/",
    "reason": "changed",
@@ -1232,7 +1182,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-14",
+ "quotaUsedUpOn": "2026-12-16",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1423,17 +1373,27 @@
    "remain": 0,
    "stillQueued": 110,
    "calls": 1
+  },
+  {
+   "date": "2026-12-16",
+   "queued": 110,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 100,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-14T15:54:48.143Z",
-  "date": "2026-12-14",
-  "queued": 120,
+  "at": "2026-12-15T20:29:20.262Z",
+  "date": "2026-12-16",
+  "queued": 110,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 110,
+  "stillQueued": 100,
   "calls": 1
  }
 }
