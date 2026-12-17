@@ -253,53 +253,53 @@
    "source": "github-actions"
   },
   "https://hurfi.com/insights/commercial-energy-storage-procurement/": {
-   "hash": "9abb778941afed6b2b70216c648f797f6c1f6b24",
-   "at": "2026-11-29",
+   "hash": "7ba8fdc6b7f36018ca1044da9bce380d6cd20564",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/export-website-speed-for-overseas-buyers/": {
-   "hash": "0b038fc9608307fd18b2e31af7be887d2fedb2f2",
-   "at": "2026-11-29",
+   "hash": "a9bc29d572ada538d33028ef951513433365d985",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/factory-website-trust-signals/": {
-   "hash": "ee41d9720868aa6d601e31b8662a109a9648311f",
-   "at": "2026-11-29",
+   "hash": "3f1f11b3b80b02253d16f9a36647645aa240364c",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/google-ads-for-exporters/": {
-   "hash": "6f8a2cbe2c7e51751a067cd0ff74ec04c7bbe338",
-   "at": "2026-11-29",
+   "hash": "fc7eaefac55f7a519ea766465578b205a9ed2737",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/incoterms-2020-explained/": {
-   "hash": "20297627f044864ea34a4a5f39d4abf6da2f38eb",
-   "at": "2026-11-29",
+   "hash": "316a9992fef56c02b5df0006e307b9bccf4c4731",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/industrial-product-page-seo/": {
-   "hash": "9156a383918da5d907a7880c8c05f4b54ffaf296",
-   "at": "2026-11-29",
+   "hash": "d2e506139aa444bb761d3e334e3098fec37caf12",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/international-seo-checklist-for-exporters/": {
-   "hash": "8897afd6b8b5f33782c1d3c327aa350b0f6d590b",
-   "at": "2026-11-29",
+   "hash": "c8756e8f83b1924af2cb8c5d418d4089ee97547a",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/linkedin-for-factory-export-sales/": {
-   "hash": "09dd8557ec508cb2c5fcf3971e26ea915f9fab25",
-   "at": "2026-11-29",
+   "hash": "44bbf5318076ab2813c856640a575943d93d6ad5",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/manufacturer-website-rfq-checklist/": {
-   "hash": "e601705b9f080f8b4167513f98d66e2d3d28c2fe",
-   "at": "2026-12-02",
+   "hash": "e4f798829f1c8c795bfe894a3a54b610d9123a1f",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/": {
-   "hash": "000981d4272a383a841ac67cde0b965d248ce4a6",
-   "at": "2026-12-02",
+   "hash": "5935239af627af77249c1bdb51ec6a064de5f061",
+   "at": "2026-12-17",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/overseas-buyer-inquiries/": {
@@ -679,56 +679,6 @@
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/insights/commercial-energy-storage-procurement/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/export-website-speed-for-overseas-buyers/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/factory-website-trust-signals/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/google-ads-for-exporters/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/incoterms-2020-explained/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/industrial-product-page-seo/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/international-seo-checklist-for-exporters/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/linkedin-for-factory-export-sales/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/manufacturer-website-rfq-checklist/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
   {
    "url": "https://hurfi.com/insights/overseas-buyer-inquiries/",
    "reason": "changed",
@@ -1182,7 +1132,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-16",
+ "quotaUsedUpOn": "2026-12-17",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1383,17 +1333,27 @@
    "remain": 0,
    "stillQueued": 100,
    "calls": 1
+  },
+  {
+   "date": "2026-12-17",
+   "queued": 100,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 90,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-15T20:29:20.262Z",
-  "date": "2026-12-16",
-  "queued": 110,
+  "at": "2026-12-17T07:26:33.926Z",
+  "date": "2026-12-17",
+  "queued": 100,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 100,
+  "stillQueued": 90,
   "calls": 1
  }
 }
