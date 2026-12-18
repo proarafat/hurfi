@@ -303,53 +303,53 @@
    "source": "github-actions"
   },
   "https://hurfi.com/insights/overseas-buyer-inquiries/": {
-   "hash": "3b41aacad83ba0590e5cb73e4d831b212bc86a97",
-   "at": "2026-12-02",
+   "hash": "9d17d84bb5f1549b3b74261d2cbbefb0f677e7fa",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/pdf-catalogue-to-product-pages/": {
-   "hash": "77a712d15b59b493c73f2d9e6befd699a19db8ed",
-   "at": "2026-12-02",
+   "hash": "9a46c4bb545ec46abe41b7121dbedcd337da991c",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/shipping-logistics-page-for-exporters/": {
-   "hash": "368c9de08081fd866870bfb3ae352b12fc20203d",
-   "at": "2026-12-02",
+   "hash": "6fea33f1b13cac104e968c5ed2a384b15a6f73c0",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/standing-out-in-an-industrial-cluster/": {
-   "hash": "5c443eca3c27d201a3dd13eb9ee4ea7c673a8094",
-   "at": "2026-12-02",
+   "hash": "d46f179cc65471e465290b3bdefd768c5c1abc2b",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/": {
-   "hash": "1cc037fb52007d5404738adae4f5606a72aaffdb",
-   "at": "2026-12-02",
+   "hash": "a1e94bc7c9d91f059528fd393955eacd43c3f198",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/what-is-an-oem-manufacturer/": {
-   "hash": "6cff1ab63ebaf5aba6361e5110e620e88ba4f4d8",
-   "at": "2026-12-02",
+   "hash": "f389ceec97598d99085668de6a5bf30214d27386",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/what-is-international-seo/": {
-   "hash": "8bc2364516f3382b662ddf0bbfb7dfefed313ee7",
-   "at": "2026-12-02",
+   "hash": "fe3888652a6e768a1a5de313e56c8c15dfccd038",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/": {
-   "hash": "f1da489274bdd005a7acb62f0c00f64dbed37771",
-   "at": "2026-12-02",
+   "hash": "fa31db27b4fc9a326a56618d2cc4677a8c22dcc0",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/": {
-   "hash": "8abaacfc5fc07ce1d67940ec84c2d7aab537e5dd",
-   "at": "2026-12-03",
+   "hash": "5e4c95b352cac13f7c0c1e3e6b67328ecba28797",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/anhui/": {
-   "hash": "302fcff89a158adc5a39d833926ece72e41d4afc",
-   "at": "2026-12-03",
+   "hash": "b9b0ff301134951845e627d348c80ed9d174cd64",
+   "at": "2026-12-18",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/beijing/": {
@@ -679,56 +679,6 @@
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/insights/overseas-buyer-inquiries/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/pdf-catalogue-to-product-pages/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/shipping-logistics-page-for-exporters/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/standing-out-in-an-industrial-cluster/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/what-is-an-oem-manufacturer/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/insights/what-is-international-seo/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/locations/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/anhui/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
   {
    "url": "https://hurfi.com/locations/china/beijing/",
    "reason": "changed",
@@ -1132,7 +1082,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-17",
+ "quotaUsedUpOn": "2026-12-18",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1343,17 +1293,27 @@
    "remain": 0,
    "stillQueued": 90,
    "calls": 1
+  },
+  {
+   "date": "2026-12-18",
+   "queued": 90,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 80,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-17T07:26:33.926Z",
-  "date": "2026-12-17",
-  "queued": 100,
+  "at": "2026-12-18T06:50:35.276Z",
+  "date": "2026-12-18",
+  "queued": 90,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 90,
+  "stillQueued": 80,
   "calls": 1
  }
 }
