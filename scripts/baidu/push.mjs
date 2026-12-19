@@ -74,7 +74,8 @@ if (!keys) log("fingerprints: zh-pages.json not on the live site yet (comes with
 
 // ---------------------------------------------------------------- queue
 const pendingSet = new Set(state.pending.map((p) => p.url));
-let added = 0, changed = 0, dropped = 0;
+let added = 0, changed = 0, dropped = 0, resent = 0;
+const CRAWLABLE_SINCE = "2026-12-20"; // first day Baiduspider got 200 (served from the Cloudflare edge cache)
 // pages removed from the sitemap: no longer queued or tracked
 state.pending = state.pending.filter((p) => inSitemap.has(p.url) || (dropped++, false));
 for (const u of Object.keys(state.submitted)) if (!inSitemap.has(u)) delete state.submitted[u];
@@ -89,6 +90,9 @@ for (const u of urls) {
     continue;
   }
   if (!rec) { state.pending.push({ url: u, reason: "new", since: today }); added++; continue; }
+  // accepted while the Hostinger firewall answered Baiduspider with 403 (until 2026-12-20): Baidu could not
+  // fetch these pages then, so they are sent once more, ranked like never-sent pages
+  if (rec.at && rec.at < CRAWLABLE_SINCE) { state.pending.push({ url: u, reason: "resend", since: today }); resent++; continue; }
   if (!k) continue;
   if (!rec.hash) { rec.hash = k; continue; } // first fingerprint for a page accepted earlier: record, don't re-send
   if (rec.hash !== k) { state.pending.push({ url: u, reason: "changed", since: today }); changed++; }
@@ -103,7 +107,7 @@ const tier = (s) => CORE.has(s) ? 0 : /^\/(services|projects)\/./.test(s) ? 1 : 
 const rank = (p) => tier(short(p.url)) * 2 + (p.reason === "changed" ? 1 : 0);
 state.pending.sort((a, b) => rank(a) - rank(b)); // Array.sort is stable: equal ranks keep their order
 const queue = state.pending.map((p) => p.url);
-log(`sitemap: ${urls.length} Chinese URLs; accepted earlier and unchanged: ${urls.length - queue.length - Object.keys(state.rejected).length}; queued: ${queue.length} (new today ${added}, changed today ${changed}${dropped ? `, removed from sitemap ${dropped}` : ""})`);
+log(`sitemap: ${urls.length} Chinese URLs; accepted earlier and unchanged: ${urls.length - queue.length - Object.keys(state.rejected).length}; queued: ${queue.length} (new today ${added}, changed today ${changed}${resent ? `, re-sent after the crawl block ${resent}` : ""}${dropped ? `, removed from sitemap ${dropped}` : ""})`);
 
 // ---------------------------------------------------------------- send
 let posted = 0, accepted = 0, calls = 0, remain = null, failure = "", usedUp = false;
