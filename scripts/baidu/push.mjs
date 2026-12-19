@@ -93,6 +93,15 @@ for (const u of urls) {
   if (!rec.hash) { rec.hash = k; continue; } // first fingerprint for a page accepted earlier: record, don't re-send
   if (rec.hash !== k) { state.pending.push({ url: u, reason: "changed", since: today }); changed++; }
 }
+// Baidu takes only about 10 URLs a day, so the most useful pages go first: core pages, then services and
+// case studies, then hubs, industry and city pages, then guides and locations, legal pages last.
+// Within a tier, never-sent pages come before re-sends of changed ones; otherwise queue order is kept.
+const CORE = new Set(["/", "/services/", "/projects/", "/contact/", "/about/", "/industries/", "/insights/", "/book-consultation/"]);
+const LEGAL = /^\/(privacy-policy|terms|refund-policy|brand-guidelines)\/$/;
+const tier = (s) => CORE.has(s) ? 0 : /^\/(services|projects)\/./.test(s) ? 1 : LEGAL.test(s) ? 4
+  : /^\/(industries\/.|[^/]+\/$)/.test(s) ? 2 : 3;
+const rank = (p) => tier(short(p.url)) * 2 + (p.reason === "changed" ? 1 : 0);
+state.pending.sort((a, b) => rank(a) - rank(b)); // Array.sort is stable: equal ranks keep their order
 const queue = state.pending.map((p) => p.url);
 log(`sitemap: ${urls.length} Chinese URLs; accepted earlier and unchanged: ${urls.length - queue.length - Object.keys(state.rejected).length}; queued: ${queue.length} (new today ${added}, changed today ${changed}${dropped ? `, removed from sitemap ${dropped}` : ""})`);
 
