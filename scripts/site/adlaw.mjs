@@ -4,7 +4,7 @@
 // 2. BANNED: anything still matching after the rewrites fails the build with the page URL and sentence.
 //    Fix it in the source (zh-meta.json / zh-native.json / i18n.js), or add a safe rewrite here.
 
-export const BANNED = /最|第一|唯一|顶级|首选|国家级|100%/;
+export const BANNED = /最|第一|唯一|顶级|首选|国家级|极致|100%/;
 
 export const SAFE = [
   // MOQ and specs
@@ -34,7 +34,7 @@ export function findBanned(html) {
   const text = html.replace(/<script\b[\s\S]*?<\/script>/g, " ").replace(/<style\b[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ");
   const out = [];
   for (const chunk of [text, ...meta, ...ld]) {
-    for (const m of chunk.matchAll(/[^。！？\n.!?]*(最|第一|唯一|顶级|首选|国家级|100%)[^。！？\n.!?]*/g)) {
+    for (const m of chunk.matchAll(/[^。！？\n.!?]*(最|第一|唯一|顶级|首选|国家级|极致|100%)[^。！？\n.!?]*/g)) {
       const s = m[0].replace(/\s+/g, " ").trim();
       if (s && !out.includes(s)) out.push(s.slice(0, 160));
     }

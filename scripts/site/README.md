@@ -36,4 +36,7 @@ x-default → zh-CN), Open Graph, JSON-LD, `sitemap.xml` and `llms.txt`.
 - **Languages:** `locales.mjs` is the registry. Adding a language = one entry there, its strings in
   `config.mjs` / `trust-lines.mjs`, and a source of translated pages.
 - **China Advertising Law:** the build fails if Chinese copy in the config contains 最 / 第一 / 唯一 /
-  顶级 / 首选 / 国家级 / 100%, and reports any left in page text (`build-report.json`).
+  顶级 / 首选 / 国家级 / 极致 / 100%, and reports any left in page text (`build-report.json`).
+- **Baidu titles:** `zh-titles.mjs` gives every Chinese title one separator ("-") with Hurfi Global last,
+  holds the few titles written for Baidu (home, contact, long ones), and the build warns above 30 display
+  characters. Articles also get Baidu's time-factor JSON-LD (cambrian pubDate / upDate, Beijing time).

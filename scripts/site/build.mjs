@@ -21,6 +21,7 @@ import { INDUSTRY, INSIGHT, CITY_SERVICE } from "./trust-lines.mjs";
 import { LOCALES } from "./locales.mjs";
 import { applySafe, findBanned } from "./adlaw.mjs";
 import { ZH_KEYWORDS } from "./zh-keywords.mjs";
+import { baiduTitle, titleWidth, MAX_WIDTH } from "./zh-titles.mjs";
 import { pageKey } from "./page-key.mjs";
 import * as CSS from "./css.mjs";
 import { hostingerize } from "./hostinger.mjs";
@@ -536,8 +537,34 @@ function images(body) {
   });
 }
 
+/* ------------------------------------------------------------ Baidu time factor */
+const unent = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+// "2026-12-11T09:00:00+06:00" -> "2026-12-11T11:00:00" (Beijing time, the format Baidu's 时间因子规范 asks for)
+function beijing(s) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s + "T00:00:00";
+  const d = new Date(s);
+  return isNaN(d) ? null : new Date(d.getTime() + 8 * 3600e3).toISOString().slice(0, 19);
+}
+// Articles (JSON-LD with datePublished) get Baidu's cambrian block: pubDate / upDate in Beijing time.
+function baiduTime(head, selfUrl, title) {
+  const pub = (head.match(/"datePublished":"([^"]+)"/) || [])[1];
+  if (!pub) return "";
+  const mods = [...head.matchAll(/"dateModified":"([^"]+)"/g)].map((m) => beijing(m[1])).filter(Boolean).sort();
+  const pubDate = beijing(pub);
+  if (!pubDate) return "";
+  const upDate = mods.length && mods[mods.length - 1] > pubDate ? mods[mods.length - 1] : pubDate;
+  const desc = (head.match(/<meta name="description" content="([^"]*)"/) || [])[1];
+  const img = (head.match(/<meta property="og:image" content="([^"]*)"/) || [])[1];
+  const o = { "@context": "https://ziyuan.baidu.com/contexts/cambrian.jsonld", "@id": selfUrl, title: unent(title) };
+  if (img) o.images = [unent(img)];
+  if (desc) o.description = unent(desc);
+  o.pubDate = pubDate;
+  o.upDate = upDate;
+  return `  <script type="application/ld+json">${JSON.stringify(o).replace(/<\//g, "<\\/")}</script>\n`;
+}
+
 /* ------------------------------------------------------------ page transform */
-const BANNED = /最|第一|唯一|顶级|首选|国家级|100%/;
+const BANNED = /最|第一|唯一|顶级|首选|国家级|极致|100%/;
 function transform(html, url, L, enHtml, zhHtml) {
   const other = L.key === "zh" ? EN : ZH;
   const hasZh = HAS_ZH.has(url) || !!ZH_PAGE_TEXT[url];
@@ -574,6 +601,15 @@ function transform(html, url, L, enHtml, zhHtml) {
     const kw = ZH_KEYWORDS[url];
     if (kw && kw.length) h = h.replace(/(<meta name="description"[^>]*>\n?)/, (x) => x + `  <meta name="keywords" content="${E(kw.join(","))}">\n`);
     else if (!noindex && url !== "/404/") console.warn(`keywords: no Chinese keywords for ${url} (add them to scripts/site/zh-keywords.mjs)`);
+    // Baidu title format (scripts/site/zh-titles.mjs): one separator, Hurfi Global last
+    let zTitle = null;
+    h = h.replace(/<title>([^<]*)<\/title>/, (m, t) => { zTitle = baiduTitle(url, t.trim()); return `<title>${zTitle}</title>`; });
+    for (const [attr, name] of [["property", "og:title"], ["name", "twitter:title"]]) {
+      h = h.replace(new RegExp(`(<meta ${attr}="${name}" content=")([^"]*)(")`), (m, a, t, z) => a + baiduTitle(url, t.trim()) + z);
+    }
+    if (zTitle && !noindex && titleWidth(unent(zTitle)) > MAX_WIDTH) console.warn(`title: ${titleWidth(unent(zTitle))} wide (max ${MAX_WIDTH}) on ${url}: ${zTitle} (shorten it, or add one to ZH_TITLE in scripts/site/zh-titles.mjs)`);
+    // Baidu time factor (百度时间因子): publish and update time of articles, in Beijing time
+    if (zTitle && !noindex) h = h.replace("</head>", baiduTime(h, selfUrl, zTitle) + "</head>");
   }
 
   let b = bodyPart;
