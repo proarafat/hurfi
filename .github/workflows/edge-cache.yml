@@ -1,0 +1,49 @@
+# Keep Cloudflare's edge cache of the site's HTML warm (see scripts/site/warm-cache.mjs for why).
+# - Every 2 hours: request every sitemap page, so the 3-hour edge cache never expires and crawlers that the
+#   Hostinger firewall blocks (some Baiduspider IPs) are answered by Cloudflare.
+# - After each deploy: wait for Hostinger to pick up the build, purge the cached pages (only when the
+#   optional secrets CF_API_TOKEN, with Zone → Cache Purge permission, and CF_ZONE_ID exist), then warm.
+# Nothing is built or deployed here.
+name: Edge cache
+
+on:
+  schedule:
+    - cron: "15 */2 * * *"
+  workflow_run:
+    workflows: ["Deploy to Hostinger"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: edge-cache
+  cancel-in-progress: true
+
+jobs:
+  warm:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: scripts/site/warm-cache.mjs
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+
+      - name: Wait for Hostinger to deploy the new build
+        if: github.event_name == 'workflow_run'
+        run: sleep 150
+
+      - name: Purge (after a deploy) and warm the edge cache
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
+          PURGE: ${{ github.event_name == 'workflow_run' && 'true' || 'false' }}
+        run: node scripts/site/warm-cache.mjs

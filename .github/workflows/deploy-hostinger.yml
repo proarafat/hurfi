@@ -11,6 +11,8 @@ on:
       - ".github/workflows/baidu-push.yml"
       - ".github/workflows/validate-seo.yml"
       - "scripts/baidu/**"
+      - ".github/workflows/edge-cache.yml"
+      - "scripts/site/warm-cache.mjs"
   workflow_dispatch:
 
 permissions:
