@@ -2,7 +2,7 @@
 # - Every 2 hours: request every sitemap page, so the 4-hour edge cache never expires (2 h of slack for delayed scheduled runs) and crawlers that the
 #   Hostinger firewall blocks (some Baiduspider IPs) are answered by Cloudflare.
 # - After each deploy: wait for Hostinger to pick up the build, purge the cached pages (only when the
-#   optional secrets CF_API_TOKEN, with Zone → Cache Purge permission, and CF_ZONE_ID exist), then warm.
+#   optional secret CF_API_TOKEN, with Zone → Cache Purge permission for hurfi.com, exists), then warm.
 # Nothing is built or deployed here.
 name: Edge cache
 
@@ -44,6 +44,5 @@ jobs:
       - name: Purge (after a deploy) and warm the edge cache
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
           PURGE: ${{ github.event_name == 'workflow_run' && 'true' || 'false' }}
         run: node scripts/site/warm-cache.mjs

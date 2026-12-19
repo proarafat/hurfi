@@ -8,7 +8,7 @@
 //
 //   node scripts/site/warm-cache.mjs
 //
-// 1. If CF_API_TOKEN and CF_ZONE_ID are set (and PURGE=true, used after a deploy), purges the cached HTML of
+// 1. If CF_API_TOKEN is set (and PURGE=true, used after a deploy), purges the cached HTML of
 //    every sitemap page first, so the new build is what gets cached. Without them nothing is purged and a
 //    changed page shows its new version at the latest 4 hours after the deploy.
 // 2. Requests every URL of https://hurfi.com/sitemap.xml (Chinese and English pages) and reports the cache
@@ -16,7 +16,7 @@
 const SITE = "https://hurfi.com";
 const UA = "hurfi-edge-cache-warmer (GitHub Actions; +https://hurfi.com/)";
 const TOKEN = (process.env.CF_API_TOKEN || "").trim();
-const ZONE = (process.env.CF_ZONE_ID || "").trim();
+const ZONE = (process.env.CF_ZONE_ID || "66ef0350aee3291f5e157eed2a336c1b").trim(); // hurfi.com zone (not secret)
 const PURGE = /^(1|true|yes)$/i.test(process.env.PURGE || "");
 const CONCURRENCY = 6;
 
@@ -26,7 +26,7 @@ const urls = [...new Set([...(await res.text()).matchAll(/<loc>([^<]+)<\/loc>/g)
 console.log(`sitemap: ${urls.length} pages`);
 
 if (PURGE) {
-  if (!TOKEN || !ZONE) console.log("purge: CF_API_TOKEN / CF_ZONE_ID not set, nothing purged (pages refresh within 4 hours)");
+  if (!TOKEN) console.log("purge: CF_API_TOKEN not set, nothing purged (pages refresh within 4 hours)");
   else {
     let purged = 0;
     for (let i = 0; i < urls.length; i += 30) { // Cloudflare accepts up to 30 URLs per purge request on this plan
