@@ -1,5 +1,5 @@
 ---
-title: "中国 OEM 与 ODM 制造商营销服务 | Hurfi Global"
+title: "中国 OEM 与 ODM 制造商营销服务-Hurfi Global"
 description: "中国 OEM 和 ODM 工厂如何赢得品牌方询盘：能力页面、不泄密的实证、谷歌 SEO 和领英。无需公开客户名称。"
 url: https://hurfi.com/industries/oem-odm/
 ---

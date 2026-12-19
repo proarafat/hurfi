@@ -1,5 +1,5 @@
 ---
-title: "中国电子与半导体出口营销 | Hurfi Global"
+title: "中国电子与半导体出口营销-Hurfi Global"
 description: "为中国元器件、PCB/PCBA、模组和半导体企业提供英文 B2B 网站、谷歌 SEO 和领英运营，面向海外工程师和买家。"
 url: https://hurfi.com/industries/electronics-semiconductor/
 ---

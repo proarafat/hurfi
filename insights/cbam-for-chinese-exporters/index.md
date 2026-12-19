@@ -1,5 +1,5 @@
 ---
-title: "CBAM出口欧盟：2027年欧盟买家会向中国出口企业要什么 | Hurfi Global"
+title: "CBAM出口欧盟：2027年买家会向出口企业要什么-Hurfi Global"
 description: "碳边境调节机制与中国出口企业：2026和2027年的关键日期、50吨豁免、拟议的下游产品扩展，以及欧盟进口商会向供应商要的数据。"
 url: https://hurfi.com/insights/cbam-for-chinese-exporters/
 ---

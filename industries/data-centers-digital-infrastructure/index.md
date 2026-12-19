@@ -1,5 +1,5 @@
 ---
-title: "中国数据中心设备制造商出口营销 | Hurfi Global"
+title: "中国数据中心设备制造商出口营销-Hurfi Global"
 description: "为中国数据中心机柜、PDU、制冷和电源设备企业提供网站、谷歌 SEO 和领英运营，面向海外集成商。"
 url: https://hurfi.com/industries/data-centers-digital-infrastructure/
 ---

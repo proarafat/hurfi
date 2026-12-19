@@ -1,5 +1,5 @@
 ---
-title: "光伏与可再生能源：出口网站与 SEO | Hurfi Global"
+title: "光伏与可再生能源：出口网站与 SEO-Hurfi Global"
 description: "面向中国光伏组件、逆变器、支架和风电部件企业的网站与 SEO：2025 年数据、IEC 与欧盟法规、买家常见问题和询价行动方案。"
 url: https://hurfi.com/industries/solar-renewable-power/
 ---

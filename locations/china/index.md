@@ -1,5 +1,5 @@
 ---
-title: "中国制造业重镇的数字化增长 | Hurfi Global"
+title: "中国制造业重镇的数字化增长-Hurfi Global"
 description: "了解中国主要的工业区域和制造业城市，看看 Hurfi Global 如何帮助 B2B 企业加强数字化形象。"
 url: https://hurfi.com/locations/china/
 ---

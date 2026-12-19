@@ -1,5 +1,5 @@
 ---
-title: "昆山制造企业外贸建站与谷歌SEO | Hurfi Global"
+title: "昆山制造企业外贸建站与谷歌SEO-Hurfi Global"
 description: "为昆山电子、IT 硬件、精密零部件和工业装备企业提供英文 B2B 网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/kunshan/
 ---

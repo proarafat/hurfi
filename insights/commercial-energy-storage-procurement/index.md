@@ -1,5 +1,5 @@
 ---
-title: "商业储能采购：买家核对清单 | Hurfi Global"
+title: "商业储能采购：买家核对清单-Hurfi Global"
 description: "工商业储能采购清单：负荷曲线、系统配置、安全标准、质保、调试，以及签约前要问的问题。"
 url: https://hurfi.com/insights/commercial-energy-storage-procurement/
 ---

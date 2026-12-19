@@ -1,5 +1,5 @@
 ---
-title: "外贸独立站与谷歌SEO｜中国制造出海营销 | Hurfi Global"
+title: "Hurfi Global官网-外贸独立站建设与谷歌SEO"
 description: "Hurfi Global 帮中国制造企业做外贸独立站、谷歌SEO、谷歌广告和LinkedIn运营，让海外买家找到您、信任您、主动给您发询盘。"
 url: https://hurfi.com/
 ---

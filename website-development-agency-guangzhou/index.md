@@ -1,5 +1,5 @@
 ---
-title: "广州外贸网站建设｜英文B2B独立站开发 | Hurfi Global"
+title: "广州外贸网站建设-英文B2B独立站开发-Hurfi Global"
 description: "广州网站建设公司，服务制造商与出口企业。与 Hurfi Global 一起打造面向海外买家的 B2B 网站。立即预约免费策略咨询。"
 url: https://hurfi.com/website-development-agency-guangzhou/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "江苏制造商：外贸网站与 SEO | Hurfi Global"
+title: "江苏制造商：外贸网站与 SEO-Hurfi Global"
 description: "官方 2025 年数据中的江苏制造业城市，从苏州到徐州，以及装备和科技出口企业如何在网上赢得买家。"
 url: https://hurfi.com/locations/china/jiangsu/
 ---

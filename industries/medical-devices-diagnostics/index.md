@@ -1,5 +1,5 @@
 ---
-title: "中国医疗器械制造商出口营销 | Hurfi Global"
+title: "中国医疗器械制造商出口营销-Hurfi Global"
 description: "为中国医疗器械、IVD 和诊断产品企业提供网站、谷歌 SEO 和领英运营，面向海外经销商和 OEM 伙伴，措辞合规。"
 url: https://hurfi.com/industries/medical-devices-diagnostics/
 ---

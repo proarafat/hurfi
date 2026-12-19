@@ -1,5 +1,5 @@
 ---
-title: "重庆制造商外贸网站建设与SEO | Hurfi Global"
+title: "重庆制造商外贸网站建设与SEO-Hurfi Global"
 description: "为重庆汽车、摩托车、笔记本电脑、装备和材料企业提供英文网站、谷歌 SEO 和询价页面，产品经铁路、长江和海运出口。"
 url: https://hurfi.com/locations/china/chongqing/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "谷歌广告与B2B推广｜获取海外询盘 | Hurfi Global"
+title: "谷歌广告与B2B推广-获取海外询盘-Hurfi Global"
 description: "面向中国制造企业的B2B数字营销：搜索广告、内容和付费推广，以有效海外询盘为目标，数据直接来自您自己的账户。"
 url: https://hurfi.com/services/digital-marketing/
 ---

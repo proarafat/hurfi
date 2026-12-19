@@ -1,5 +1,5 @@
 ---
-title: "我们服务的中国制造业地区 | Hurfi Global"
+title: "我们服务的中国制造业地区-Hurfi Global"
 description: "Hurfi Global 从西安和博格拉的办公室，远程服务中国各主要制造业区域的企业。浏览中国城市目录。"
 url: https://hurfi.com/locations/
 ---

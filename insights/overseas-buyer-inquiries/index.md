@@ -1,5 +1,5 @@
 ---
-title: "中国制造商如何赢得海外询盘 | Hurfi Global"
+title: "中国制造商如何赢得海外询盘-Hurfi Global"
 description: "写给中国工厂的指南：为什么只靠 B2B 平台不够，海外买家会查什么，以及网站、搜索和领英如何带来询盘。"
 url: https://hurfi.com/insights/overseas-buyer-inquiries/
 ---

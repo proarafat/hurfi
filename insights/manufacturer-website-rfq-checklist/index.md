@@ -1,5 +1,5 @@
 ---
-title: "制造企业网站询价清单：能带来报价的页面 | Hurfi Global"
+title: "制造企业网站询价清单：能带来报价的页面-Hurfi Global"
 description: "一份实用清单：中国制造商网站需要哪些页面、规格信息和询盘细节，海外买家才能发出完整的询价。"
 url: https://hurfi.com/insights/manufacturer-website-rfq-checklist/
 ---

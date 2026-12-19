@@ -1,5 +1,5 @@
 ---
-title: "中国电池与储能出口营销 | Hurfi Global"
+title: "中国电池与储能出口营销-Hurfi Global"
 description: "为中国电池包、电芯、BMS 和储能系统企业提供网站、谷歌 SEO 和领英运营，面向海外集成商和经销商。"
 url: https://hurfi.com/industries/battery-energy-storage/
 ---

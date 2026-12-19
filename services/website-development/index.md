@@ -1,5 +1,5 @@
 ---
-title: "外贸B2B网站建设｜中国制造企业英文独立站 | Hurfi Global"
+title: "外贸B2B网站建设-中国制造企业英文独立站-Hurfi Global"
 description: "Hurfi Global为中国制造企业和出口企业建设外贸B2B网站：产品目录、规格参数页、询盘表单和适配手机的英文独立站，¥7,999起。"
 url: https://hurfi.com/services/website-development/
 ---

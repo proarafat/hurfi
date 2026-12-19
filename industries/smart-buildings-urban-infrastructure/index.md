@@ -1,5 +1,5 @@
 ---
-title: "智慧建筑与城市基础设施：网站与 SEO | Hurfi Global"
+title: "智慧建筑与城市基础设施：网站与 SEO-Hurfi Global"
 description: "面向中国楼宇自控、智能照明和门禁供应商的网站与 SEO：2025 年数据、欧盟建筑能效指令和询价行动方案。"
 url: https://hurfi.com/industries/smart-buildings-urban-infrastructure/
 ---

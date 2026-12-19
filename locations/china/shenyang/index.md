@@ -1,5 +1,5 @@
 ---
-title: "沈阳制造企业外贸建站与谷歌SEO | Hurfi Global"
+title: "沈阳制造企业外贸建站与谷歌SEO-Hurfi Global"
 description: "为沈阳装备、汽车、电气机械、航空航天及交通运输设备和机器人企业提供英文网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/shenyang/
 ---

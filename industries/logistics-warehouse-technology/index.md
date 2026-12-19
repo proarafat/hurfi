@@ -1,5 +1,5 @@
 ---
-title: "物流与仓储技术：外贸网站与 SEO | Hurfi Global"
+title: "物流与仓储技术：外贸网站与 SEO-Hurfi Global"
 description: "面向中国 AGV、AMR、货架和输送设备企业的网站与 SEO：2025 年物流数据、ISO 3691-4、欧盟机械法规和询价行动方案。"
 url: https://hurfi.com/industries/logistics-warehouse-technology/
 ---

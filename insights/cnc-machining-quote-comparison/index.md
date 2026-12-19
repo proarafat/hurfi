@@ -1,5 +1,5 @@
 ---
-title: "CNC 加工报价：如何比较供应商 | Hurfi Global"
+title: "CNC 加工报价：如何比较供应商-Hurfi Global"
 description: "从图纸版本、公差、材质证明、检验、数量阶梯价、交期和到岸总成本等方面比较 CNC 加工报价。"
 url: https://hurfi.com/insights/cnc-machining-quote-comparison/
 ---

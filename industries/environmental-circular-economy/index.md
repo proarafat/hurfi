@@ -1,5 +1,5 @@
 ---
-title: "环保与循环经济：外贸网站与 SEO | Hurfi Global"
+title: "环保与循环经济：外贸网站与 SEO-Hurfi Global"
 description: "面向中国回收、废物处理和排放控制设备企业的网站与 SEO：2025 年数据、欧盟 WEEE 和废水法规及询价行动方案。"
 url: https://hurfi.com/industries/environmental-circular-economy/
 ---

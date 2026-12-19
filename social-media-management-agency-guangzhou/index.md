@@ -1,5 +1,5 @@
 ---
-title: "广州海外社媒代运营｜LinkedIn推广 | Hurfi Global"
+title: "广州海外社媒代运营-LinkedIn推广-Hurfi Global"
 description: "广州社交媒体代运营，服务制造商与出口企业：内容规划与设计，以及 Facebook、Instagram 和领英运营。立即预约免费策略咨询。"
 url: https://hurfi.com/social-media-management-agency-guangzhou/
 ---

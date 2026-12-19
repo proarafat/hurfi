@@ -1,5 +1,5 @@
 ---
-title: "我们服务的行业 | 制造与 B2B 增长 — Hurfi Global"
+title: "我们服务的行业-制造与 B2B 增长-Hurfi Global"
 description: "为制造商和 B2B 供应商做数字增长：网站、搜索、定位和获客，并在需要时做中国侧对接。"
 url: https://hurfi.com/industries/
 ---

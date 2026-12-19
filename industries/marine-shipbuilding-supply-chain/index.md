@@ -1,5 +1,5 @@
 ---
-title: "船舶与海工供应链：网站与 SEO | Hurfi Global"
+title: "船舶与海工供应链：网站与 SEO-Hurfi Global"
 description: "面向中国船舶设备和船厂配套供应商的网站与 SEO：2025 年造船数据、MED 与 SOLAS、买家常见问题和询价行动方案。"
 url: https://hurfi.com/industries/marine-shipbuilding-supply-chain/
 ---

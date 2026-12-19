@@ -1,5 +1,5 @@
 ---
-title: "退款与退还政策 | Hurfi Global"
+title: "退款与退还政策-Hurfi Global"
 description: "Hurfi Global 在什么情况下退还预付款，以及完成 60% 工作范围后哪些款项不予退还。"
 url: https://hurfi.com/refund-policy/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "佛山制造商外贸网站建设与SEO | Hurfi Global"
+title: "佛山制造商外贸网站建设与SEO-Hurfi Global"
 description: "为佛山家电、家具、机械、建材和金属制品企业提供英文网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/foshan/
 ---

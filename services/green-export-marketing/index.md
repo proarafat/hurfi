@@ -1,5 +1,5 @@
 ---
-title: "绿色出海营销｜外贸网站ESG与可持续发展页面 | Hurfi Global"
+title: "绿色出海营销-外贸网站ESG与可持续发展页面-Hurfi Global"
 description: "面向出口欧盟的中国制造企业：把您已有的ISO 14001证书、产品碳足迹和经核查的碳数据清晰展示在外贸网站上，并配合绿色SEO，回应CBAM下买家的数据需求。"
 url: https://hurfi.com/services/green-export-marketing/
 ---

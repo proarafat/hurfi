@@ -1,5 +1,5 @@
 ---
-title: "面向东盟、中东与非洲买家的市场页面 | Hurfi Global"
+title: "面向东盟、中东与非洲买家的市场页面-Hurfi Global"
 description: "中国制造商如何为东盟、中东和非洲买家建设有用的市场页面：内容、语言、hreflang 以及要避免的做法。"
 url: https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "什么是国际 SEO？出口企业指南 | Hurfi Global"
+title: "什么是国际 SEO？出口企业指南-Hurfi Global"
 description: "国际 SEO 对制造企业意味着什么：多语言与多地区、hreflang、URL 结构、翻译质量和分市场衡量。"
 url: https://hurfi.com/insights/what-is-international-seo/
 ---

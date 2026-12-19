@@ -1,5 +1,5 @@
 ---
-title: "外贸绿色宣称：出口企业网站能说什么、不能说什么 | Hurfi Global"
+title: "外贸绿色宣称：出口企业网站能说什么、不能说什么-Hurfi Global"
 description: "中国出口企业的绿色宣称：欧盟消费者规则和中国《广告法》限制什么、哪些用词要避免，以及如何写出有证明支持的具体表述。"
 url: https://hurfi.com/insights/green-claims-for-exporters/
 ---

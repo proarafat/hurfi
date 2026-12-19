@@ -1,5 +1,5 @@
 ---
-title: "纺织与产业用纺织品：外贸建站与SEO | Hurfi Global"
+title: "纺织与产业用纺织品：外贸建站与SEO-Hurfi Global"
 description: "面向中国面料、非织造布和产业用纺织品企业的网站与 SEO：2025 年数据、OEKO-TEX、欧盟标签要求、买家常见问题和行动方案。"
 url: https://hurfi.com/industries/textiles-technical-fabrics/
 ---

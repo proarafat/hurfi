@@ -1,5 +1,5 @@
 ---
-title: "LinkedIn与海外社媒运营｜制造企业 | Hurfi Global"
+title: "LinkedIn与海外社媒运营-制造企业-Hurfi Global"
 description: "为中国制造企业运营LinkedIn和海外社媒：有计划地发布真实的生产、工程和团队内容，每条发布前由您的团队确认。"
 url: https://hurfi.com/services/social-media-management/
 ---

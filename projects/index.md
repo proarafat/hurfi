@@ -1,5 +1,5 @@
 ---
-title: "项目案例｜外贸网站与SEO实战 | Hurfi Global"
+title: "项目案例-外贸网站与SEO实战-Hurfi Global"
 description: "Hurfi Global 为中国制造商、供应商和B2B企业做过的网站、SEO、推广和社媒项目，附真实截图。"
 url: https://hurfi.com/projects/
 ---

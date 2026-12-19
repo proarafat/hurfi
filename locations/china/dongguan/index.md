@@ -1,5 +1,5 @@
 ---
-title: "东莞制造企业外贸网站与 Google SEO | Hurfi Global"
+title: "东莞制造企业外贸网站与 Google SEO-Hurfi Global"
 description: "为东莞电子、装备和家居用品企业提供英文 B2B 网站、谷歌 SEO 和领英运营，让海外买家找到并信任您。"
 url: https://hurfi.com/locations/china/dongguan/
 ---

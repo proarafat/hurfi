@@ -1,5 +1,5 @@
 ---
-title: "湖南制造企业：外贸网站与 SEO | Hurfi Global"
+title: "湖南制造企业：外贸网站与 SEO-Hurfi Global"
 description: "官方 2025 年数据中的湖南制造业城市——长沙和株洲，以及当地机械、装备和车辆出口企业如何在网上赢得买家。"
 url: https://hurfi.com/locations/china/hunan/
 ---

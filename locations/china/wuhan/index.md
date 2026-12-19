@@ -1,5 +1,5 @@
 ---
-title: "武汉制造商外贸网站建设与SEO | Hurfi Global"
+title: "武汉制造商外贸网站建设与SEO-Hurfi Global"
 description: "为武汉光纤、光电子、电子、汽车和电气设备企业提供英文网站和谷歌 SEO，开拓海外市场。"
 url: https://hurfi.com/locations/china/wuhan/
 ---

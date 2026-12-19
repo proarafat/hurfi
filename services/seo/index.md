@@ -1,5 +1,5 @@
 ---
-title: "B2B外贸谷歌SEO公司｜制造企业免费咨询 | Hurfi Global"
+title: "B2B外贸谷歌SEO公司-制造企业免费咨询-Hurfi Global"
 description: "需要B2B SEO公司？Hurfi Global帮助中国制造企业提升谷歌曝光、触达海外买家并获取询盘。预约免费SEO咨询。"
 url: https://hurfi.com/services/seo/
 ---

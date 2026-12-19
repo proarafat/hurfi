@@ -1,5 +1,5 @@
 ---
-title: "中国出口企业的国际 SEO 清单 | Hurfi Global"
+title: "中国出口企业的国际 SEO 清单-Hurfi Global"
 description: "面向中国制造商的国际 SEO 实用清单：URL 结构、语言、hreflang、内容、技术检查和效果衡量。"
 url: https://hurfi.com/insights/international-seo-checklist-for-exporters/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "包装与印刷制造：网站与 SEO | Hurfi Global"
+title: "包装与印刷制造：网站与 SEO-Hurfi Global"
 description: "面向中国包装、标签和印刷企业的网站与 SEO：2025 年数据、欧盟包装法规、食品接触与 FSC，以及询价行动方案。"
 url: https://hurfi.com/industries/packaging-printing-manufacturing/
 ---

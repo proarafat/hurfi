@@ -1,5 +1,5 @@
 ---
-title: "把 PDF 目录变成产品页面 | Hurfi Global"
+title: "把 PDF 目录变成产品页面-Hurfi Global"
 description: "为什么中国制造商应把 PDF 目录转成 HTML 产品页、如何组织这些页面，以及如何让 PDF 继续作为下载资料发挥作用。"
 url: https://hurfi.com/insights/pdf-catalogue-to-product-pages/
 ---

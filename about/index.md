@@ -1,5 +1,5 @@
 ---
-title: "关于我们｜中国制造出海增长伙伴 | Hurfi Global"
+title: "关于我们-中国制造出海增长伙伴-Hurfi Global"
 description: "Hurfi Global 是扎根中国的出海营销团队，帮制造商、供应商和出口企业做网站、SEO、广告和社媒，建立让海外买家信任的线上形象。"
 url: https://hurfi.com/about/
 ---

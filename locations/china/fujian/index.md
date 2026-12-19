@@ -1,5 +1,5 @@
 ---
-title: "福建制造商：外贸网站与 SEO | Hurfi Global"
+title: "福建制造商：外贸网站与 SEO-Hurfi Global"
 description: "官方 2025 年数据中的福建制造业城市——厦门、泉州、福州和宁德，以及当地出口企业如何在网上赢得海外买家。"
 url: https://hurfi.com/locations/china/fujian/
 ---

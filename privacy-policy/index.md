@@ -1,5 +1,5 @@
 ---
-title: "隐私政策 | Hurfi Global 如何处理您的信息"
+title: "隐私政策-如何处理您的信息-Hurfi Global"
 description: "Hurfi Global 如何收集、使用、保存和删除您通过本网站发送的信息，我们使用哪些服务，以及您可以做出的选择。"
 url: https://hurfi.com/privacy-policy/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "海外买家在工厂网站上寻找的信任信号 | Hurfi Global"
+title: "海外买家在工厂网站上寻找的信任信号-Hurfi Global"
 description: "海外买家在中国工厂网站上寻找的信任信号、让真实工厂显得不可靠的错误，以及如何修正。"
 url: https://hurfi.com/insights/factory-website-trust-signals/
 ---

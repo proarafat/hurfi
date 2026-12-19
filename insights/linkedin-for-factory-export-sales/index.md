@@ -1,5 +1,5 @@
 ---
-title: "工厂出口销售如何用领英：实操指南 | Hurfi Global"
+title: "工厂出口销售如何用领英：实操指南-Hurfi Global"
 description: "中国制造商如何用领英公司主页和销售档案支持出口销售：设置、内容、主动联系和效果衡量。"
 url: https://hurfi.com/insights/linkedin-for-factory-export-sales/
 ---

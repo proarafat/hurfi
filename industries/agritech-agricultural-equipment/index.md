@@ -1,5 +1,5 @@
 ---
-title: "农业科技与农机设备：外贸网站与 SEO | Hurfi Global"
+title: "农业科技与农机设备：外贸网站与 SEO-Hurfi Global"
 description: "面向中国拖拉机、农机具、灌溉设备和农业无人机企业的网站与 SEO：2025 年农业数据、欧盟拖拉机法规、买家常见问题和经销商行动方案。"
 url: https://hurfi.com/industries/agritech-agricultural-equipment/
 ---

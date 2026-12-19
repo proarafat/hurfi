@@ -1,5 +1,5 @@
 ---
-title: "家具与室内制造：网站建设与SEO | Hurfi Global"
+title: "家具与室内制造：网站建设与SEO-Hurfi Global"
 description: "面向中国工程、办公和家用家具企业的网站与 SEO：2025 年出口数据、EUDR 与 FSC、买家常见问题和询价行动方案。"
 url: https://hurfi.com/industries/furniture-interior-manufacturing/
 ---

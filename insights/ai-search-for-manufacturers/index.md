@@ -1,5 +1,5 @@
 ---
-title: "制造企业如何应对 AI 搜索：真正重要的几点 | Hurfi Global"
+title: "制造企业如何应对 AI 搜索：真正重要的几点-Hurfi Global"
 description: "依据谷歌自己的文档，说明 AI Overviews 和 AI Mode 对制造企业网站意味着什么——以及哪些只是炒作。"
 url: https://hurfi.com/insights/ai-search-for-manufacturers/
 ---

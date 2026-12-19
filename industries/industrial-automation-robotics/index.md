@@ -1,5 +1,5 @@
 ---
-title: "中国自动化与机器人制造商出口营销 | Hurfi Global"
+title: "中国自动化与机器人制造商出口营销-Hurfi Global"
 description: "为中国机器人、运动控制和工厂自动化企业提供网站、谷歌 SEO 和领英运营，面向海外集成商和 OEM 客户。"
 url: https://hurfi.com/industries/industrial-automation-robotics/
 ---

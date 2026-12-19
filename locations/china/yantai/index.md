@@ -1,5 +1,5 @@
 ---
-title: "烟台制造商外贸网站建设与SEO | Hurfi Global"
+title: "烟台制造商外贸网站建设与SEO-Hurfi Global"
 description: "为烟台化工、有色金属、汽车、电子、通用设备和食品企业提供英文网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/yantai/
 ---

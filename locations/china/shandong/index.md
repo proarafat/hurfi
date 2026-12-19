@@ -1,5 +1,5 @@
 ---
-title: "山东制造企业：外贸网站与 SEO | Hurfi Global"
+title: "山东制造企业：外贸网站与 SEO-Hurfi Global"
 description: "官方 2025 年数据中的山东制造业城市（青岛、济南、烟台、潍坊），以及当地出口企业如何在网上赢得海外买家。"
 url: https://hurfi.com/locations/china/shandong/
 ---

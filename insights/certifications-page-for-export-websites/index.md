@@ -1,5 +1,5 @@
 ---
-title: "出口买家想看到的认证页面 | Hurfi Global"
+title: "出口买家想看到的认证页面-Hurfi Global"
 description: "中国制造商如何在网站上按市场展示认证——范围、型号、有效期和文件——同时避免夸大。"
 url: https://hurfi.com/insights/certifications-page-for-export-websites/
 ---

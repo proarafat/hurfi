@@ -1,5 +1,5 @@
 ---
-title: "工业产品页 SEO：买家和谷歌各自需要什么 | Hurfi Global"
+title: "工业产品页 SEO：买家和谷歌各自需要什么-Hurfi Global"
 description: "如何组织工业产品页，让海外工程师和谷歌都能看懂：标题、规格、文档、合规和结构化数据。"
 url: https://hurfi.com/insights/industrial-product-page-seo/
 ---

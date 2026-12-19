@@ -1,5 +1,5 @@
 ---
-title: "中国机械及 CNC 制造商出口营销 | Hurfi Global"
+title: "中国机械及 CNC 制造商出口营销-Hurfi Global"
 description: "为中国数控机床和工业机械企业提供网站、谷歌 SEO 和领英运营，面向海外经销商和工厂客户。"
 url: https://hurfi.com/industries/industrial-machinery-cnc/
 ---

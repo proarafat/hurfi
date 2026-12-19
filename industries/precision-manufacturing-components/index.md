@@ -1,5 +1,5 @@
 ---
-title: "精密制造与零部件：建站与SEO | Hurfi Global"
+title: "精密制造与零部件：建站与SEO-Hurfi Global"
 description: "面向中国 CNC 加工、冲压和铸造供应商的网站与 SEO：2025 年数据、ISO 公差、买家常见问题和从图纸到询价的行动方案。"
 url: https://hurfi.com/industries/precision-manufacturing-components/
 ---

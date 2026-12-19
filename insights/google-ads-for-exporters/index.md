@@ -1,5 +1,5 @@
 ---
-title: "出口企业的谷歌广告：工厂投放设置指南 | Hurfi Global"
+title: "出口企业的谷歌广告：工厂投放设置指南-Hurfi Global"
 description: "中国制造商如何为海外 B2B 询盘设置 Google Ads：地域定位、关键词、落地页、转化跟踪和预算。"
 url: https://hurfi.com/insights/google-ads-for-exporters/
 ---

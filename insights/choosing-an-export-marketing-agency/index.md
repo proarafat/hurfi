@@ -1,5 +1,5 @@
 ---
-title: "如何选择出口营销代理公司 | Hurfi Global"
+title: "如何选择出口营销代理公司-Hurfi Global"
 description: "中国制造商在选择外贸营销或 SEO 机构前该问的问题：承诺、所有权、汇报、内容以及危险信号。"
 url: https://hurfi.com/insights/choosing-an-export-marketing-agency/
 ---

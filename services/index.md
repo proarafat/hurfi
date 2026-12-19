@@ -1,5 +1,5 @@
 ---
-title: "外贸网站、谷歌SEO与海外推广服务 | Hurfi Global"
+title: "外贸网站、谷歌SEO与海外推广服务-Hurfi Global"
 description: "为中国制造商、供应商和B2B企业提供外贸网站建设、谷歌SEO、数字营销和海外社媒运营，人民币报价，可随时取消。"
 url: https://hurfi.com/services/
 ---

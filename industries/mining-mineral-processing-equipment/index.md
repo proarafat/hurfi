@@ -1,5 +1,5 @@
 ---
-title: "矿山与选矿设备：网站与 SEO | Hurfi Global"
+title: "矿山与选矿设备：网站与 SEO-Hurfi Global"
 description: "面向中国破碎、粉磨和矿山机械企业的网站与 SEO：2025 年数据、ATEX 与欧盟机械法规、买家常见问题和询价行动方案。"
 url: https://hurfi.com/industries/mining-mineral-processing-equipment/
 ---

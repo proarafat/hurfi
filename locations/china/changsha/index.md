@@ -1,5 +1,5 @@
 ---
-title: "长沙制造商外贸网站建设与SEO | Hurfi Global"
+title: "长沙制造商外贸网站建设与SEO-Hurfi Global"
 description: "为长沙装备、电子、化工和有色金属企业提供英文网站、谷歌 SEO 和询价页面，也包括对非出口企业。"
 url: https://hurfi.com/locations/china/changsha/
 ---

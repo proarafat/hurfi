@@ -1,5 +1,5 @@
 ---
-title: "联系Hurfi Global｜微信、电话与邮箱 | Hurfi Global"
+title: "联系我们-微信、电话与邮箱-Hurfi Global"
 description: "联系 Hurfi Global：微信、电话 +86 17792239260 或邮箱 yasir@hurfi.com，团队直接回复，帮您规划工厂的出海营销。"
 url: https://hurfi.com/contact/
 ---

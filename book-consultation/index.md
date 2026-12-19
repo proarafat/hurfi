@@ -1,5 +1,5 @@
 ---
-title: "预约免费出海营销咨询｜30分钟 | Hurfi Global"
+title: "预约免费出海营销咨询-30分钟-Hurfi Global"
 description: "预约 Hurfi Global 免费30分钟咨询：评估您的网站和搜索表现，给出可执行的下一步和人民币报价，没有任何义务。"
 url: https://hurfi.com/book-consultation/
 ---

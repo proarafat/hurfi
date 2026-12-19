@@ -1,5 +1,5 @@
 ---
-title: "面向中国制造商的 CE 标志指南 | Hurfi Global"
+title: "面向中国制造商的 CE 标志指南-Hurfi Global"
 description: "CE 标志的要求：适用产品、技术文件、欧盟符合性声明、公告机构，以及哪些证书没有法律效力。"
 url: https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/
 ---

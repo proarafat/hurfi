@@ -1,5 +1,5 @@
 ---
-title: "什么是 OEM 制造商？与 ODM 的区别 | Hurfi Global"
+title: "什么是 OEM 制造商？与 ODM 的区别-Hurfi Global"
 description: "OEM 与 ODM 详解：什么是 OEM 制造商，设计和模具归谁所有，法律责任由谁承担，买家应该核查什么。"
 url: https://hurfi.com/insights/what-is-an-oem-manufacturer/
 ---

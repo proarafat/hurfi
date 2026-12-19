@@ -1,5 +1,5 @@
 ---
-title: "品牌规范 | Hurfi Global 标志、颜色与字体"
+title: "品牌规范-标志、颜色与字体-Hurfi Global"
 description: "下载 SVG 和 PNG 格式的 Hurfi Global 标志，复制品牌色值，并查看所用字体。每个标志可单独下载，也可以打包一次下载全部。"
 url: https://hurfi.com/brand-guidelines/
 ---

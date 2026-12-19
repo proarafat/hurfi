@@ -1,5 +1,5 @@
 ---
-title: "如果中国从未成为“世界工厂”，世界会是什么样？ | Hurfi Global"
+title: "如果中国从未成为“世界工厂”，世界会是什么样？-Hurfi Global"
 description: "中国制造约占全球制造业增加值的28%。便宜的光伏、手机和电动汽车，对发展中国家意味着什么？用数据说话。"
 url: https://hurfi.com/insights/what-if-china-never-became-worlds-factory/
 ---

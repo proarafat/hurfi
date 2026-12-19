@@ -1,5 +1,5 @@
 ---
-title: "2026 广交会：时间、分期与买家指南 | Hurfi Global"
+title: "2026 广交会：时间、分期与买家指南-Hurfi Global"
 description: "2026 年广交会日期与分期、采购商注册和邀请函，以及出口企业应如何准备页面和展后跟进来赢得询价。"
 url: https://hurfi.com/insights/canton-fair-guide-for-exporters/
 ---

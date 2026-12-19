@@ -1,5 +1,5 @@
 ---
-title: "出口商的运输与物流页面 | Hurfi Global"
+title: "出口商的运输与物流页面-Hurfi Global"
 description: "中国制造商的物流页面应该包含什么——Incoterms、港口、包装、交货周期和样品——让海外买家能规划并询价。"
 url: https://hurfi.com/insights/shipping-logistics-page-for-exporters/
 ---

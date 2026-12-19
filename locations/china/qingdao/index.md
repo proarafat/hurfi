@@ -1,5 +1,5 @@
 ---
-title: "青岛制造商外贸网站建设与SEO | Hurfi Global"
+title: "青岛制造商外贸网站建设与SEO-Hurfi Global"
 description: "为青岛汽车、化工、专用设备、轨道交通与船舶装备、家电和电子企业提供英文网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/qingdao/
 ---

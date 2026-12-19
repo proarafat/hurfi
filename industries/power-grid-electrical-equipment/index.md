@@ -1,5 +1,5 @@
 ---
-title: "中国电气设备制造商出口营销 | Hurfi Global"
+title: "中国电气设备制造商出口营销-Hurfi Global"
 description: "为中国开关柜、变压器、电缆和电力设备企业提供网站、谷歌 SEO 和领英运营，面向海外 EPC、电力公司和经销商。"
 url: https://hurfi.com/industries/power-grid-electrical-equipment/
 ---

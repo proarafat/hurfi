@@ -1,5 +1,5 @@
 ---
-title: "中国光学与光子学出口营销 | Hurfi Global"
+title: "中国光学与光子学出口营销-Hurfi Global"
 description: "为中国光学元件、激光和光子企业提供网站、谷歌 SEO 和领英运营，面向海外工程师和 OEM 客户。"
 url: https://hurfi.com/industries/optics-photonics/
 ---

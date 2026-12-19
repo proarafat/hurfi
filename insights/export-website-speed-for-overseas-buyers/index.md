@@ -1,5 +1,5 @@
 ---
-title: "出口网站速度：为什么海外买家在意 | Hurfi Global"
+title: "出口网站速度：为什么海外买家在意-Hurfi Global"
 description: "为什么页面速度对中国出口企业的网站很重要、Core Web Vitals 衡量什么，以及托管、图片和脚本方面的实用改进。"
 url: https://hurfi.com/insights/export-website-speed-for-overseas-buyers/
 ---

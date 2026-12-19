@@ -1,5 +1,5 @@
 ---
-title: "服装与鞋类制造商：出口网站与 SEO | Hurfi Global"
+title: "服装与鞋类制造商：出口网站与 SEO-Hurfi Global"
 description: "面向中国服装和鞋类工厂的网站与 SEO：2025 年出口数据、欧盟标签要求、REACH、产品护照、买家常见问题和询价行动方案。"
 url: https://hurfi.com/industries/apparel-footwear-production/
 ---

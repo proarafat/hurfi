@@ -1,5 +1,5 @@
 ---
-title: "条款与条件 | Hurfi Global 网站与项目合作条款"
+title: "条款与条件-网站与项目合作条款-Hurfi Global"
 description: "使用 Hurfi Global 网站和启动项目的条款：书面工作范围、范围变更、付款、Hurfi Global 不承诺的事项、您需要配合的部分，以及提前终止。"
 url: https://hurfi.com/terms/
 ---

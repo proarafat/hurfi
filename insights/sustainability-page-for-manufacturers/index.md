@@ -1,5 +1,5 @@
 ---
-title: "外贸网站ESG：制造企业可持续发展页面怎么做 | Hurfi Global"
+title: "外贸网站ESG：制造企业可持续发展页面怎么做-Hurfi Global"
 description: "制造企业的可持续发展页面：展示哪些证书和碳数据，如何写明年份、范围和核查方，以及哪些内容不该放。"
 url: https://hurfi.com/insights/sustainability-page-for-manufacturers/
 ---

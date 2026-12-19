@@ -1,5 +1,5 @@
 ---
-title: "合肥制造企业外贸网站与 Google SEO | Hurfi Global"
+title: "合肥制造企业外贸网站与 Google SEO-Hurfi Global"
 description: "为合肥新能源汽车、电子、显示和半导体供应链企业提供英文 B2B 网站、谷歌 SEO 和领英运营，让海外买家找到您。"
 url: https://hurfi.com/locations/china/hefei/
 ---

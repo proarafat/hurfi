@@ -1,5 +1,5 @@
 ---
-title: "河南制造商：外贸网站与 SEO | Hurfi Global"
+title: "河南制造商：外贸网站与 SEO-Hurfi Global"
 description: "官方 2025 年数据中的河南制造业城市——郑州、洛阳和许昌，以及当地出口企业如何在网上赢得海外买家。"
 url: https://hurfi.com/locations/china/henan/
 ---

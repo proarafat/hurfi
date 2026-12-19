@@ -1,5 +1,5 @@
 ---
-title: "Incoterms 2020 贸易术语详解 | Hurfi Global"
+title: "Incoterms 2020 贸易术语详解-Hurfi Global"
 description: "为中国出口企业讲解 Incoterms 2020：EXW、FCA、FOB、CIF、DAP、DPU 和 DDP，各项费用由谁承担，风险在哪里转移。"
 url: https://hurfi.com/insights/incoterms-2020-explained/
 ---

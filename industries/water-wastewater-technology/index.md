@@ -1,5 +1,5 @@
 ---
-title: "水务与污水处理技术：外贸网站与 SEO | Hurfi Global"
+title: "水务与污水处理技术：外贸网站与 SEO-Hurfi Global"
 description: "面向中国泵、阀门、膜和水处理企业的网站与 SEO：欧盟水务法规、NSF/ANSI 61、买家常见问题和询价行动方案。"
 url: https://hurfi.com/industries/water-wastewater-technology/
 ---

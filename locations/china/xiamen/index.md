@@ -1,5 +1,5 @@
 ---
-title: "厦门制造商出口网站与 Google SEO | Hurfi Global"
+title: "厦门制造商出口网站与 Google SEO-Hurfi Global"
 description: "为厦门电子、机械、电气、金属制品和医药企业提供英文网站、谷歌 SEO 和询盘页面。"
 url: https://hurfi.com/locations/china/xiamen/
 ---

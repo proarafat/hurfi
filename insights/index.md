@@ -1,5 +1,5 @@
 ---
-title: "面向海外销售的中国制造商洞察 | Hurfi Global"
+title: "面向海外销售的中国制造商洞察-Hurfi Global"
 description: "写给出海中国制造企业的实用指南：买家询盘、可询价网站、国际 SEO、AI 搜索、谷歌广告、领英和展会。"
 url: https://hurfi.com/insights/
 ---

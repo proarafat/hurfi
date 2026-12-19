@@ -1,5 +1,5 @@
 ---
-title: "潍坊制造商外贸网站建设与SEO | Hurfi Global"
+title: "潍坊制造商外贸网站建设与SEO-Hurfi Global"
 description: "为潍坊发动机、动力装备、机械、化工、食品和农业科技企业提供英文网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/weifang/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "四川制造商：外贸网站与 SEO | Hurfi Global"
+title: "四川制造商：外贸网站与 SEO-Hurfi Global"
 description: "官方 2025 年数据中的四川制造业城市——成都和德阳，以及当地电子和装备出口企业如何在网上赢得买家。"
 url: https://hurfi.com/locations/china/sichuan/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "商用清洁与卫生设备：网站与 SEO | Hurfi Global"
+title: "商用清洁与卫生设备：网站与 SEO-Hurfi Global"
 description: "面向中国洗地机和清洁机器人企业的网站与 SEO：2025 年数据、IEC 60335-2-72、欧盟法规、买家常见问题和经销商行动方案。"
 url: https://hurfi.com/industries/commercial-cleaning-hygiene-equipment/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "面向上海供应商的工业网站与谷歌 SEO | Hurfi Global"
+title: "面向上海供应商的工业网站与谷歌 SEO-Hurfi Global"
 description: "为上海半导体、航空航天、船舶、汽车、新能源和高端装备企业提供英文网站和谷歌 SEO，开拓海外市场。"
 url: https://hurfi.com/locations/china/shanghai/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "化学品与特种材料：出口网站与 SEO | Hurfi Global"
+title: "化学品与特种材料：出口网站与 SEO-Hurfi Global"
 description: "面向中国特种化学品、聚合物和涂料企业的网站与 SEO：2025 年数据、REACH、买家常见问题和技术数据行动方案。"
 url: https://hurfi.com/industries/chemicals-specialty-materials/
 ---

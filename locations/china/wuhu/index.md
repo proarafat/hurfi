@@ -1,5 +1,5 @@
 ---
-title: "芜湖制造商外贸网站建设与SEO | Hurfi Global"
+title: "芜湖制造商外贸网站建设与SEO-Hurfi Global"
 description: "为芜湖汽车与新能源汽车、机器人、压缩机、轨道车辆、船舶、空调和模具企业提供英文网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/wuhu/
 ---

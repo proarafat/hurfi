@@ -1,5 +1,5 @@
 ---
-title: "中国制药与生物工艺出口营销 | Hurfi Global"
+title: "中国制药与生物工艺出口营销-Hurfi Global"
 description: "为中国制药机械、生物工艺和一次性使用设备企业提供网站、谷歌 SEO 和领英运营，面向海外药企和集成商。"
 url: https://hurfi.com/industries/pharma-bioprocess-manufacturing/
 ---

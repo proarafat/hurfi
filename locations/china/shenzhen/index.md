@@ -1,5 +1,5 @@
 ---
-title: "深圳制造企业外贸网站与 Google SEO | Hurfi Global"
+title: "深圳制造企业外贸网站与 Google SEO-Hurfi Global"
 description: "Hurfi Global 远程服务深圳电子、机器人和装备企业，用英文 B2B 网站、谷歌 SEO 和领英帮助他们触达海外买家。"
 url: https://hurfi.com/locations/china/shenzhen/
 ---

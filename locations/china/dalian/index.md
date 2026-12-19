@@ -1,5 +1,5 @@
 ---
-title: "大连制造商外贸网站建设与SEO | Hurfi Global"
+title: "大连制造商外贸网站建设与SEO-Hurfi Global"
 description: "为大连船舶、装备、石化、汽车和半导体制造企业提供英文网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/dalian/
 ---

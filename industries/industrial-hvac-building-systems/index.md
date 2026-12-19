@@ -1,5 +1,5 @@
 ---
-title: "工业暖通空调与建筑系统：网站与 SEO | Hurfi Global"
+title: "工业暖通空调与建筑系统：网站与 SEO-Hurfi Global"
 description: "面向中国暖通空调、热泵和制冷设备企业的网站与 SEO：2025 年产量、欧盟 F-gas 与建筑法规、买家常见问题和询价行动方案。"
 url: https://hurfi.com/industries/industrial-hvac-building-systems/
 ---

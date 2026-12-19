@@ -1,5 +1,5 @@
 ---
-title: "建材与系统：出口网站与 SEO | Hurfi Global"
+title: "建材与系统：出口网站与 SEO-Hurfi Global"
 description: "面向中国建材和幕墙企业的网站与 SEO：2025 年数据、欧盟建筑产品法规、买家常见问题和行动方案。"
 url: https://hurfi.com/industries/construction-materials-systems/
 ---

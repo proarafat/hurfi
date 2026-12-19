@@ -1,5 +1,5 @@
 ---
-title: "苏州制造企业外贸网站与谷歌 SEO | Hurfi Global"
+title: "苏州制造企业外贸网站与谷歌 SEO-Hurfi Global"
 description: "为希望获得海外询盘的苏州电子、装备、新材料和医疗器械企业提供英文 B2B 网站和谷歌 SEO。"
 url: https://hurfi.com/locations/china/suzhou/
 ---

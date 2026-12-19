@@ -1,5 +1,5 @@
 ---
-title: "中国工业软件出口营销 | Hurfi Global"
+title: "中国工业软件出口营销-Hurfi Global"
 description: "为中国工业软件、工业物联网和制造数据企业提供网站、谷歌 SEO 和领英运营，面向海外工厂和集成商。"
 url: https://hurfi.com/industries/industrial-software-data/
 ---

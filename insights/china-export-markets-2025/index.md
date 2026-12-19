@@ -1,5 +1,5 @@
 ---
-title: "2025 年中国出口哪里增长、哪里下滑 | Hurfi Global"
+title: "2025 年中国出口哪里增长、哪里下滑-Hurfi Global"
 description: "2025 年各省市统计公报显示的各市场出口增长与下滑，以及出口企业如何据此规划市场页面。"
 url: https://hurfi.com/insights/china-export-markets-2025/
 ---

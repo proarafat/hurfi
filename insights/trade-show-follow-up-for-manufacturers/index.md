@@ -1,5 +1,5 @@
 ---
-title: "制造企业的展会跟进：从名片到询价 | Hurfi Global"
+title: "制造企业的展会跟进：从名片到询价-Hurfi Global"
 description: "制造商如何把广交会和展会上的联系人变成询盘：展前准备、买家展后会看的网站、跟进时机和跟踪。"
 url: https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/
 ---

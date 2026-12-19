@@ -1,5 +1,5 @@
 ---
-title: "泉州制造商外贸网站建设与SEO | Hurfi Global"
+title: "泉州制造商外贸网站建设与SEO-Hurfi Global"
 description: "为泉州纺织、鞋服、体育用品、机械、包装和纸品企业提供英文网站、谷歌 SEO 和领英运营。"
 url: https://hurfi.com/locations/china/quanzhou/
 ---

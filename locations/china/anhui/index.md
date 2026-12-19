@@ -1,5 +1,5 @@
 ---
-title: "安徽制造商：外贸网站与 SEO | Hurfi Global"
+title: "安徽制造商：外贸网站与 SEO-Hurfi Global"
 description: "官方 2025 年数据中的安徽制造业城市——合肥、芜湖和滁州，以及当地汽车、电池和电子出口企业如何在网上赢得买家。"
 url: https://hurfi.com/locations/china/anhui/
 ---

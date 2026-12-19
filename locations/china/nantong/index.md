@@ -1,5 +1,5 @@
 ---
-title: "南通制造商外贸网站建设与SEO | Hurfi Global"
+title: "南通制造商外贸网站建设与SEO-Hurfi Global"
 description: "为南通船舶与海工装备、纺织、化纤、电气设备和芯片企业提供英文网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/nantong/
 ---

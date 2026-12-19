@@ -1,5 +1,5 @@
 ---
-title: "食品加工设备：出口网站与 SEO | Hurfi Global"
+title: "食品加工设备：出口网站与 SEO-Hurfi Global"
 description: "面向中国食品加工和厨房设备企业的网站与 SEO：2025 年数据、欧盟食品接触、机械和 ATEX 法规及询价行动方案。"
 url: https://hurfi.com/industries/food-processing-equipment/
 ---

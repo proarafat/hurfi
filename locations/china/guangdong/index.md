@@ -1,5 +1,5 @@
 ---
-title: "广东制造商：外贸网站与 SEO | Hurfi Global"
+title: "广东制造商：外贸网站与 SEO-Hurfi Global"
 description: "官方 2025 年数据中的广东制造业城市，从深圳到江门，以及当地出口企业如何在网上赢得海外买家。"
 url: https://hurfi.com/locations/china/guangdong/
 ---

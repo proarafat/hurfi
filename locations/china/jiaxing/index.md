@@ -1,5 +1,5 @@
 ---
-title: "嘉兴制造商外贸网站与 SEO | Hurfi Global"
+title: "嘉兴制造商外贸网站与 SEO-Hurfi Global"
 description: "为嘉兴电子、化工、新材料、电气和通用设备以及时尚产业企业提供英文网站、谷歌 SEO 和询价页面。"
 url: https://hurfi.com/locations/china/jiaxing/
 ---

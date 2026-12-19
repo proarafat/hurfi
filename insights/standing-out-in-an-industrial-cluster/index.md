@@ -1,5 +1,5 @@
 ---
-title: "在中国产业集群中如何在线脱颖而出 | Hurfi Global"
+title: "在中国产业集群中如何在线脱颖而出-Hurfi Global"
 description: "中国产业集群中的制造商——水泵、面料、假发、眼镜——如何让自己的网站从数百家相似供应商中脱颖而出。"
 url: https://hurfi.com/insights/standing-out-in-an-industrial-cluster/
 ---

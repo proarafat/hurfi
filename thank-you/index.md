@@ -1,5 +1,5 @@
 ---
-title: "提交成功 | Hurfi Global"
+title: "提交成功-Hurfi Global"
 description: "我们已收到您的需求，会按您选择的方式尽快联系您。"
 url: https://hurfi.com/thank-you/
 ---
