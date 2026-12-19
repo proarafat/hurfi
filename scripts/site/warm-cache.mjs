@@ -8,8 +8,8 @@
 //
 //   node scripts/site/warm-cache.mjs
 //
-// 1. If CF_API_TOKEN is set (and PURGE=true, used after a deploy), purges the cached HTML of
-//    every sitemap page first, so the new build is what gets cached. Without them nothing is purged and a
+// 1. If CF_API_TOKEN is set (and PURGE=true, used after a deploy), purges the zone's
+//    cache first, so the new build is what gets cached. Without them nothing is purged and a
 //    changed page shows its new version at the latest 4 hours after the deploy.
 // 2. Requests every URL of https://hurfi.com/sitemap.xml (Chinese and English pages) and reports the cache
 //    status Cloudflare gives back. Fails only when pages answer with an error.
@@ -28,18 +28,15 @@ console.log(`sitemap: ${urls.length} pages`);
 if (PURGE) {
   if (!TOKEN) console.log("purge: CF_API_TOKEN not set, nothing purged (pages refresh within 4 hours)");
   else {
-    let purged = 0;
-    for (let i = 0; i < urls.length; i += 30) { // Cloudflare accepts up to 30 URLs per purge request on this plan
-      const files = urls.slice(i, i + 30);
-      const r = await fetch(`https://api.cloudflare.com/client/v4/zones/${ZONE}/purge_cache`, {
-        method: "POST", headers: { Authorization: `Bearer ${TOKEN}`, "Content-Type": "application/json" },
-        body: JSON.stringify({ files }), signal: AbortSignal.timeout(30000),
-      });
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok || !j.success) { console.log(`::warning::purge failed (HTTP ${r.status}: ${JSON.stringify(j.errors || []).slice(0, 200)}); warming anyway`); break; }
-      purged += files.length;
-    }
-    if (purged) console.log(`purge: ${purged} pages purged`);
+    // Purge the whole zone. Purging by URL ("files") answers success but leaves these HTML pages cached
+    // (checked 2026-12-20); a zone purge is reliable. Assets are versioned (?v=), so refetching them is harmless.
+    const r = await fetch(`https://api.cloudflare.com/client/v4/zones/${ZONE}/purge_cache`, {
+      method: "POST", headers: { Authorization: `Bearer ${TOKEN}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ purge_everything: true }), signal: AbortSignal.timeout(30000),
+    });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.success) console.log(`::warning::purge failed (HTTP ${r.status}: ${JSON.stringify(j.errors || []).slice(0, 200)}); warming anyway`);
+    else { console.log("purge: whole zone cache purged"); await new Promise((ok) => setTimeout(ok, 5000)); }
   }
 }
 
