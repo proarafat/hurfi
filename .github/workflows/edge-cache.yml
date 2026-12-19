@@ -13,6 +13,11 @@ on:
     workflows: ["Deploy to Hostinger"]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      purge:
+        description: "Purge the cached pages first (needs the CF_API_TOKEN secret)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -44,5 +49,5 @@ jobs:
       - name: Purge (after a deploy) and warm the edge cache
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          PURGE: ${{ github.event_name == 'workflow_run' && 'true' || 'false' }}
+          PURGE: ${{ (github.event_name == 'workflow_run' || inputs.purge) && 'true' || 'false' }}
         run: node scripts/site/warm-cache.mjs
