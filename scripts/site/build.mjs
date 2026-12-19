@@ -24,6 +24,7 @@ import { ZH_KEYWORDS } from "./zh-keywords.mjs";
 import { baiduTitle, titleWidth, MAX_WIDTH } from "./zh-titles.mjs";
 import { pageKey } from "./page-key.mjs";
 import * as CSS from "./css.mjs";
+import { CASES, GROUPS as CASE_GROUPS } from "../hurfi-pages/content/case-studies.mjs";
 import { hostingerize } from "./hostinger.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -177,10 +178,34 @@ function caseBlock(L, card) {
           <p class="hx-case-kicker">${E(T(K.kicker, L))}</p>
           <h2 id="case-title">${E(T(K.title, L))}</h2>
           <p>${E(T(K.text, L))}</p>
-          <p><a class="hx-case-link" href="${K.url}" target="_blank" rel="noopener">${E(T(K.link, L))} <span aria-hidden="true">↗</span></a></p>
+          <p><a class="hx-case-link" href="${hrefOf(K.page, L)}">${E(T(K.link, L))} <span aria-hidden="true">→</span></a></p>
         </div>
       </div>
     </section>
+`;
+}
+
+// Case studies on /projects/: two groups of cards from scripts/hurfi-pages/content/case-studies.mjs
+// (each card links to its page, written by scripts/hurfi-pages/case_studies.mjs)
+const CASE_HUB = {
+  kicker: { en: "Case studies", zh: "项目案例" },
+  title: { en: "Case studies: the work in detail", zh: "项目案例详解" },
+  lead: { en: "Each case explains the client's problem, what we did, what was delivered and what a Chinese manufacturer can take from it. Results are shown only where the client's own numbers back them.",
+    zh: "每个案例都说明客户遇到的问题、我们做了什么、交付了什么，以及中国制造企业可以借鉴的经验。只有客户自己的数据能支撑时，才展示结果数字。" },
+};
+function caseHub(L) {
+  const k = L.key;
+  const card = (c) => `<li class="cs-card"><a href="${hrefOf(`/projects/${c.slug}/`, L)}"><img src="/assets/img/cases/${c.slug}/cover-640.webp" width="640" height="360" alt="${E(c[k].h1)}" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">${E(c[k].tags.join(" · "))}</span><strong>${E(c.name)}</strong><span>${E(c[k].card)}</span></span></a></li>`;
+  return `    <section class="brief cs-hub" aria-labelledby="cs-hub-title">
+      <p class="hx-case-kicker">${E(T(CASE_HUB.kicker, L))}</p>
+      <h2 id="cs-hub-title">${E(T(CASE_HUB.title, L))}</h2>
+      <p>${E(T(CASE_HUB.lead, L))}</p>
+${CASE_GROUPS.map((g) => `      <div class="cs-group">
+        <h3>${E(g[k])}</h3>
+        <p>${E(g.lead[k])}</p>
+        <ul class="cs-cards">${CASES.filter((c) => c.group === g.id).map(card).join("")}</ul>
+      </div>
+`).join("")}    </section>
 `;
 }
 
@@ -651,7 +676,7 @@ function transform(html, url, L, enHtml, zhHtml) {
     m = replaceBlock(m, /<section class="rk-consult"[^>]*>/, "section", "");
     // Squoobee case study and feedback (projects), cards on home and website development
     if (url === "/projects/") {
-      m = m.replace(/(<section class="proof-band")/, (x) => caseBlock(L, false) + x);
+      m = m.replace(/(<section class="proof-band")/, (x) => caseHub(L) + x);
       if (FEED.length && !m.includes('class="brief hx-feedback"')) m = m.replace(/(<section class="proof-band")/, (x) => feedbackBlock(L) + x);
     }
     if (url === "/") m = m.replace(/(<section class="rk-services")/, (x) => caseBlock(L, true) + x);
@@ -779,7 +804,7 @@ for (const f of fs.readdirSync(ROOT)) {
 {
   const enTxt = rd("llms.txt").replace(/https:\/\/hurfi\.com(\/[^)\s]*)/g, (m, p) => SITE + mapPath(p, EN))
     .replace(/https:\/\/hurfi\.com\/en\/zh\//g, SITE + "/");
-  const zhLines = ["/", "/about/", "/services/", "/services/website-development/", "/services/seo/", "/services/digital-marketing/", "/services/social-media-management/", "/services/green-export-marketing/", "/projects/", "/industries/", "/locations/china/", "/insights/", "/contact/", "/book-consultation/"]
+  const zhLines = ["/", "/about/", "/services/", "/services/website-development/", "/services/seo/", "/services/digital-marketing/", "/services/social-media-management/", "/services/green-export-marketing/", "/projects/", ...CASES.map((c) => `/projects/${c.slug}/`), "/industries/", "/locations/china/", "/insights/", "/contact/", "/book-consultation/"]
     .filter((u) => HAS_ZH.has(u)).map((u) => { const t = (rd(fileOf(u, ZH)).match(/<title>([^<]*)<\/title>/) || [])[1] || u; return `- [${t.replace(/&amp;/g, "&")}](${SITE}${u})`; }).join("\n");
   const price = C.PRICING.items.map((i) => `- ${i.zh.name}：${i.zh.unit}`).join("\n");
   out("llms.txt", `# Hurfi Global（中文）\n\n> Hurfi Global 是扎根中国（西安）的出海营销团队，拥有服务150多家欧美客户的实战经验，为中国制造企业提供外贸独立站、谷歌SEO、谷歌广告、海外社媒运营与绿色出海营销。网站默认中文。\n\n英文版：${SITE}/en/\n\n## 主要页面\n${zhLines}\n\n## 人民币报价（起步价）\n${price}\n\n## 联系方式\n- 微信：Yasir Arafat、Shahruk Karim Simanto（二维码见网站）\n- 电话：${C.CONTACT.phoneCN}\n- 邮箱：${C.CONTACT.email}\n- 小红书：${C.CONTACT.rednote}\n- 知乎：${C.CONTACT.zhihu}\n- 中国办公室：${C.ADDRESS.cn.zh}\n- 孟加拉国办公室：${C.ADDRESS.bd.en}\n\n---\n\n${enTxt}`);

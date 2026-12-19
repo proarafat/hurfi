@@ -325,6 +325,14 @@ const HANDMADE = {
   "/services/seo/": "/zh/services/seo/", // scripts/hurfi-pages/service_seo.mjs
   "/services/green-export-marketing/": "/zh/services/green-export-marketing/", // scripts/hurfi-pages/service_green.mjs
   "/insights/what-if-china-never-became-worlds-factory/": "/zh/insights/what-if-china-never-became-worlds-factory/", // scripts/hurfi-pages/insight_china_factory.mjs
+  "/projects/squoobee/": "/zh/projects/squoobee/", // scripts/hurfi-pages/case_studies.mjs
+  "/projects/ieye-magnet/": "/zh/projects/ieye-magnet/", // scripts/hurfi-pages/case_studies.mjs
+  "/projects/real-sign/": "/zh/projects/real-sign/", // scripts/hurfi-pages/case_studies.mjs
+  "/projects/zaiax/": "/zh/projects/zaiax/", // scripts/hurfi-pages/case_studies.mjs
+  "/projects/cendria-health/": "/zh/projects/cendria-health/", // scripts/hurfi-pages/case_studies.mjs
+  "/projects/get-a-drip-manila/": "/zh/projects/get-a-drip-manila/", // scripts/hurfi-pages/case_studies.mjs
+  "/projects/bwba/": "/zh/projects/bwba/", // scripts/hurfi-pages/case_studies.mjs
+  "/projects/rabby-slo/": "/zh/projects/rabby-slo/", // scripts/hurfi-pages/case_studies.mjs
 };
 
 const stats = pages.map((url) => {

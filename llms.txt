@@ -76,6 +76,16 @@ Languages: every page is published in English and in Simplified Chinese. The Chi
 - [Brand kit (JSON)](https://hurfi.com/assets/brand/brand-kit.json): Hurfi Global brand colors with hex and RGB, typefaces, logo files and which background each is for, logo rules, voice and poster sizes, as data for AI tools.
 - [MCP server](https://hurfi.com/mcp): read-only MCP endpoint (Streamable HTTP) with get_company_overview, search_site, get_page, get_brand_kit, get_logo and get_poster_template, plus brand_poster, social_post and brand_check prompts. Server card: https://hurfi.com/.well-known/mcp/server-card.json
 
+## Case studies
+- [Squoobee Case Study: US Squishy-Toy Store | Hurfi Global](https://hurfi.com/projects/squoobee/): How Hurfi Global built Squoobee's US online store and social media: 1,000+ orders, bundles that beat the end of de minimis, and AI-made product video.
+- [iEye Magnet Case Study: US Streetwear Store | Hurfi Global](https://hurfi.com/projects/ieye-magnet/): How Hurfi Global built the iEye Magnet store: one signature tee, clear specs that justify a premium price, and transparent US shipping and returns.
+- [Real Sign Case Study: Menswear E-commerce | Hurfi Global](https://hurfi.com/projects/real-sign/): Hurfi Global is building e-commerce software for Real Sign, a panjabi and menswear brand in Bangladesh: catalogue, cash-on-delivery checkout and order tracking.
+- [ZAIAX Case Study: Fashion Store and POS Support | Hurfi Global](https://hurfi.com/projects/zaiax/): Hurfi Global maintains the zaiax.com store, the POS and the technical systems of ZAIAX, a fashion brand in Bogura, Bangladesh that sells online and in-store.
+- [Cendria Health Case Study: Private Membership Site | Hurfi Global](https://hurfi.com/projects/cendria-health/): How Hurfi Global presented Cendria's private health membership, Five Pillars framework and five-day Manila Experience in one clear website and enquiry journey.
+- [Get A Drip Manila Case Study: Clinic Booking Site | Hurfi Global](https://hurfi.com/projects/get-a-drip-manila/): How Hurfi Global built Get A Drip Manila's website: a seven-category service catalogue, a free-consultation path, online booking with Stripe and booking recovery.
+- [BWBA Case Study: Online Business Academy | Hurfi Global](https://hurfi.com/projects/bwba/): How Hurfi Global built and marketed BWBA, an online business school: clear positioning, three program levels, free-training sign-ups and Stripe checkout.
+- [Rabby Slo Case Study: Artist Website and Fan Hub | Hurfi Global](https://hurfi.com/projects/rabby-slo/): How Hurfi Global built rabbyslo.com, a bilingual English and French site for the Beninese artist Rabby Slo, with fan-engagement automations behind it.
+
 ## Guides, city pages and Chinese pages
 - [Guangdong Manufacturers: Export Websites & SEO | Hurfi Global](https://hurfi.com/locations/china/guangdong/): Guangdong’s manufacturing cities in official 2025 figures, from Shenzhen to Jiangmen, and how their exporters win overseas buyers online.
 - [Zhejiang Manufacturers: Export Websites & SEO | Hurfi Global](https://hurfi.com/locations/china/zhejiang/): Zhejiang’s manufacturing cities in official 2025 figures, from Hangzhou to Taizhou, and how its private exporters win overseas buyers online.

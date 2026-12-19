@@ -111,13 +111,13 @@ export const COMPARE = {
 };
 
 export const CASE = {
-  name: "Squoobee", url: "https://squoobee.com", img: "/assets/img/projects/squoobee.webp", w: 1200, h: 750,
+  name: "Squoobee", url: "https://squoobee.com", page: "/projects/squoobee/", img: "/assets/img/projects/squoobee.webp", w: 1200, h: 750,
   kicker: { en: "Case study", zh: "项目案例" },
   title: { en: "Squoobee — online store for a US squishy-toy brand", zh: "Squoobee：面向美国市场的捏捏玩具品牌网店" },
-  text: { en: "Squoobee — a squishy toy brand based in Zhangzhou, Fujian, selling directly to US customers. Online store with product categories, mystery boxes, seasonal collections, order tracking, WhatsApp chat, and a 'Make Your Own Squishy' custom-print upload flow for OEM orders.",
-    zh: "Squoobee：总部位于福建漳州的捏捏玩具品牌，直接面向美国消费者销售。网站包含产品分类、盲盒、节日系列、订单追踪、WhatsApp咨询，以及支持客户上传设计图的“定制捏捏”OEM下单流程。" },
+  text: { en: "Squoobee — a squishy toy brand based in Zhangzhou, Fujian, selling directly to US customers. We built the online store (categories, mystery boxes, seasonal collections, order tracking, a 'Make Your Own Squishy' custom-print flow) and run its Instagram and Facebook: 1,000+ orders so far.",
+    zh: "Squoobee：总部位于福建漳州的捏捏玩具品牌，直接面向美国消费者销售。我们搭建了独立站（商品分类、盲盒、节日系列、订单查询、“定制捏捏”印刷下单流程），并运营 Instagram 和 Facebook，店铺累计订单已超过1,000单。" },
   alt: { en: "Squoobee online store home page", zh: "Squoobee 网店首页" },
-  link: { en: "Visit squoobee.com", zh: "访问 squoobee.com" },
+  link: { en: "Read the Squoobee case study", zh: "查看 Squoobee 项目案例" },
 };
 
 export const FEEDBACK = { title: { en: "What clients told us", zh: "客户反馈" }, lead: { en: "Screenshots of real messages from clients.", zh: "客户真实留言截图。" } };
