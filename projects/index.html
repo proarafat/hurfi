@@ -776,20 +776,24 @@ html[lang="zh-CN"] p, html[lang="zh-CN"] li{line-height: 1.75;}
 .logos-title{margin: 0; color: #f7f8fb; font-size: clamp(1.15rem, 2.2vw, 1.5rem); letter-spacing: -0.02em;}
 .logos-head p{margin: 0.4rem 0 0; color: rgba(232, 237, 245, 0.72); font-size: 0.95rem;}
 .hx-price-cta .btn, .hx-trust-card .btn{display: inline-flex; align-items: center; min-height: 44px;}
-.hx-case{padding-top: 3rem;}
-.hx-case-grid{display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 2rem; align-items: center; padding: 1.4rem; border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 26px; background: #10141c;}
-.hx-case-grid:not(:has(figure)){grid-template-columns: 1fr;}
-.hx-case-media{margin: 0;}
-.hx-case-media img{display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.08);}
 .hx-case-kicker{margin: 0; color: #7dbaff; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;}
-.brief.hx-case h2{margin-top: 0.4rem; text-align: left; font-size: clamp(1.5rem, 2.8vw, 2.1rem); line-height: 1.15;}
-.hx-case-copy p{color: rgba(232, 237, 245, 0.82); line-height: 1.65; margin: 0.8rem 0 0;}
-@media (max-width: 960px){.hx-case-grid{grid-template-columns: 1fr;}}
 @media (max-width: 600px){.hx-trust-card{align-items: flex-start;}}
 html, body{overflow-x: clip;}
+.cs-cards{list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1rem; margin: 1.4rem 0 0; padding: 0;}
+.cs-card a{display: flex; flex-direction: column; height: 100%; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; background: linear-gradient(180deg, #131a27 0%, #0e121a 100%); color: inherit; text-decoration: none; transition: border-color 0.2s, transform 0.2s;}
+.cs-card a:hover{border-color: rgba(125, 186, 255, 0.4); transform: translateY(-2px);}
+.cs-card img{display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;}
+.cs-card strong{color: #fff; font-size: 1.12rem;}
+.brief.cs-hub{padding-top: 3rem;}
+.cs-hub > p{max-width: 44rem;}
+.cs-group{margin: 2rem 0 0;}
+.cs-group h3{margin: 0; color: #fff; font-size: 1.2rem; text-align: left;}
+.cs-group > p{margin: 0.3rem 0 0; color: rgba(232, 237, 245, 0.7); font-size: 0.95rem; text-align: left;}
+@media (max-width: 960px){.cs-cards, .cs-cards--3{grid-template-columns: repeat(2, minmax(0, 1fr));}}
+@media (max-width: 560px){.cs-cards, .cs-cards--3{grid-template-columns: 1fr;}}
 </style>
   <link rel="preload" href="/assets/css/style.css?v=36532682f1" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/style.css?v=36532682f1"></noscript>
-  <link rel="preload" href="/assets/css/site-shared.css?v=6085d679bd" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/site-shared.css?v=6085d679bd"></noscript>
+  <link rel="preload" href="/assets/css/site-shared.css?v=ad789dea3e" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/site-shared.css?v=ad789dea3e"></noscript>
   <meta name="theme-color" content="#07090d">
   <link rel="icon" href="/assets/img/hurfi-icon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://hurfi.com/projects/">
@@ -943,14 +947,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="rk-meter-note">以上每一个数字，都可以在免费咨询中向我们核实。</p>
     </section>
 
-        <section class="brief hx-case" aria-labelledby="case-title">
-      <div class="hx-case-grid"><figure class="hx-case-media"><img src="/assets/img/projects/squoobee.webp" alt="Squoobee 网店首页" width="1200" height="750" loading="lazy" decoding="async"></figure>
-        <div class="hx-case-copy">
-          <p class="hx-case-kicker">项目案例</p>
-          <h2 id="case-title">Squoobee：面向美国市场的捏捏玩具品牌网店</h2>
-          <p>Squoobee：总部位于福建漳州的捏捏玩具品牌，直接面向美国消费者销售。网站包含产品分类、盲盒、节日系列、订单追踪、WhatsApp咨询，以及支持客户上传设计图的“定制捏捏”OEM下单流程。</p>
-          <p><a class="hx-case-link" href="https://squoobee.com" target="_blank" rel="noopener">访问 squoobee.com <span aria-hidden="true">↗</span></a></p>
-        </div>
+        <section class="brief cs-hub" aria-labelledby="cs-hub-title">
+      <p class="hx-case-kicker">项目案例</p>
+      <h2 id="cs-hub-title">项目案例详解</h2>
+      <p>每个案例都说明客户遇到的问题、我们做了什么、交付了什么，以及中国制造企业可以借鉴的经验。只有客户自己的数据能支撑时，才展示结果数字。</p>
+      <div class="cs-group">
+        <h3>品牌网店与零售系统</h3>
+        <p>线上销售的消费品牌：从美国玩具品牌到孟加拉服装零售。</p>
+        <ul class="cs-cards"><li class="cs-card"><a href="/projects/squoobee/"><img src="/assets/img/cases/squoobee/cover-640.webp" width="640" height="360" alt="Squoobee：福建捏捏玩具品牌直接卖给美国消费者" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">独立站 · 社媒运营</span><strong>Squoobee</strong><span>为福建漳州捏捏玩具品牌搭建面向美国的独立站，并做日常社媒运营。</span></span></a></li><li class="cs-card"><a href="/projects/ieye-magnet/"><img src="/assets/img/cases/ieye-magnet/cover-640.webp" width="640" height="360" alt="iEye Magnet：围绕一件T恤打造的美国街头服饰独立站" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">独立站 · 营销</span><strong>iEye Magnet</strong><span>为美国街头服饰品牌搭建聚焦单品的 D2C 独立站。</span></span></a></li><li class="cs-card"><a href="/projects/real-sign/"><img src="/assets/img/cases/real-sign/cover-640.webp" width="640" height="360" alt="Real Sign：为孟加拉男装品牌搭建电商系统" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">电商系统 · 进行中</span><strong>Real Sign</strong><span>为线上线下同时销售的男装品牌开发电商系统。</span></span></a></li><li class="cs-card"><a href="/projects/zaiax/"><img src="/assets/img/cases/zaiax/cover-640.webp" width="640" height="360" alt="ZAIAX：让服装品牌的网站和收银系统稳定运行" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站维护 · POS支持</span><strong>ZAIAX</strong><span>为孟加拉服装品牌提供网站维护、POS支持和技术系统管理。</span></span></a></li></ul>
+      </div>
+      <div class="cs-group">
+        <h3>服务品牌的网站与营销</h3>
+        <p>健康、教育和音乐品牌：清晰的网站，加上能带来咨询的流程。</p>
+        <ul class="cs-cards"><li class="cs-card"><a href="/projects/cendria-health/"><img src="/assets/img/cases/cendria-health/cover-640.webp" width="640" height="360" alt="Cendria Health：把私人健康会员服务讲清楚" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站 · 营销</span><strong>Cendria Health</strong><span>为马尼拉私人健康会员机构负责网站、营销和技术工作。</span></span></a></li><li class="cs-card"><a href="/projects/get-a-drip-manila/"><img src="/assets/img/cases/get-a-drip-manila/cover-640.webp" width="640" height="360" alt="Get A Drip Manila：健康诊所的线上前台" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站 · 在线预约 · 营销</span><strong>Get A Drip Manila</strong><span>为马卡蒂健康诊所搭建含服务目录、咨询和在线付款的预约网站。</span></span></a></li><li class="cs-card"><a href="/projects/bwba/"><img src="/assets/img/cases/bwba/cover-640.webp" width="640" height="360" alt="BWBA：为线上商学院打好数字基础" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站 · 获客 · 营销</span><strong>BWBA</strong><span>为马尼拉线上商学院负责网站、获客和营销。</span></span></a></li><li class="cs-card"><a href="/projects/rabby-slo/"><img src="/assets/img/cases/rabby-slo/cover-640.webp" width="640" height="360" alt="Rabby Slo：把音乐人网站变成粉丝互动中心" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站 · 自动化</span><strong>Rabby Slo</strong><span>为贝宁音乐人搭建英法双语官网和粉丝互动自动化。</span></span></a></li></ul>
       </div>
     </section>
 <section class="proof-band" aria-labelledby="web-title">

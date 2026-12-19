@@ -24,11 +24,27 @@ url: https://hurfi.com/projects/
 
 项目案例
 
-## Squoobee：面向美国市场的捏捏玩具品牌网店
+## 项目案例详解
 
-Squoobee：总部位于福建漳州的捏捏玩具品牌，直接面向美国消费者销售。网站包含产品分类、盲盒、节日系列、订单追踪、WhatsApp咨询，以及支持客户上传设计图的“定制捏捏”OEM下单流程。
+每个案例都说明客户遇到的问题、我们做了什么、交付了什么，以及中国制造企业可以借鉴的经验。只有客户自己的数据能支撑时，才展示结果数字。
 
-[访问 squoobee.com](https://squoobee.com/)
+### 品牌网店与零售系统
+
+线上销售的消费品牌：从美国玩具品牌到孟加拉服装零售。
+
+- [独立站 · 社媒运营Squoobee为福建漳州捏捏玩具品牌搭建面向美国的独立站，并做日常社媒运营。](https://hurfi.com/projects/squoobee/)
+- [独立站 · 营销iEye Magnet为美国街头服饰品牌搭建聚焦单品的 D2C 独立站。](https://hurfi.com/projects/ieye-magnet/)
+- [电商系统 · 进行中Real Sign为线上线下同时销售的男装品牌开发电商系统。](https://hurfi.com/projects/real-sign/)
+- [网站维护 · POS支持ZAIAX为孟加拉服装品牌提供网站维护、POS支持和技术系统管理。](https://hurfi.com/projects/zaiax/)
+
+### 服务品牌的网站与营销
+
+健康、教育和音乐品牌：清晰的网站，加上能带来咨询的流程。
+
+- [网站 · 营销Cendria Health为马尼拉私人健康会员机构负责网站、营销和技术工作。](https://hurfi.com/projects/cendria-health/)
+- [网站 · 在线预约 · 营销Get A Drip Manila为马卡蒂健康诊所搭建含服务目录、咨询和在线付款的预约网站。](https://hurfi.com/projects/get-a-drip-manila/)
+- [网站 · 获客 · 营销BWBA为马尼拉线上商学院负责网站、获客和营销。](https://hurfi.com/projects/bwba/)
+- [网站 · 自动化Rabby Slo为贝宁音乐人搭建英法双语官网和粉丝互动自动化。](https://hurfi.com/projects/rabby-slo/)
 
 ## 网站建设
 

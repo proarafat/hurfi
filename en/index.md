@@ -59,9 +59,9 @@ Case study
 
 ## Squoobee — online store for a US squishy-toy brand
 
-Squoobee — a squishy toy brand based in Zhangzhou, Fujian, selling directly to US customers. Online store with product categories, mystery boxes, seasonal collections, order tracking, WhatsApp chat, and a 'Make Your Own Squishy' custom-print upload flow for OEM orders.
+Squoobee — a squishy toy brand based in Zhangzhou, Fujian, selling directly to US customers. We built the online store (categories, mystery boxes, seasonal collections, order tracking, a 'Make Your Own Squishy' custom-print flow) and run its Instagram and Facebook: 1,000+ orders so far.
 
-[Visit squoobee.com](https://squoobee.com/)
+[Read the Squoobee case study](https://hurfi.com/en/projects/squoobee/)
 
 Our services
 

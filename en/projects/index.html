@@ -771,18 +771,14 @@ html[lang="zh-CN"] p, html[lang="zh-CN"] li{line-height: 1.75;}
 .logos-title{margin: 0; color: #f7f8fb; font-size: clamp(1.15rem, 2.2vw, 1.5rem); letter-spacing: -0.02em;}
 .logos-head p{margin: 0.4rem 0 0; color: rgba(232, 237, 245, 0.72); font-size: 0.95rem;}
 .hx-price-cta .btn, .hx-trust-card .btn{display: inline-flex; align-items: center; min-height: 44px;}
-.hx-case{padding-top: 3rem;}
-.hx-case-grid{display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 2rem; align-items: center; padding: 1.4rem; border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 26px; background: #10141c;}
-.hx-case-grid:not(:has(figure)){grid-template-columns: 1fr;}
-.hx-case-media{margin: 0;}
-.hx-case-media img{display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.08);}
-.brief.hx-case h2{margin-top: 0.4rem; text-align: left; font-size: clamp(1.5rem, 2.8vw, 2.1rem); line-height: 1.15;}
-@media (max-width: 960px){.hx-case-grid{grid-template-columns: 1fr;}}
+.hx-case-kicker{margin: 0; color: #7dbaff; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;}
 @media (max-width: 600px){.hx-trust-card{align-items: flex-start;}}
 html, body{overflow-x: clip;}
+.brief.cs-hub{padding-top: 3rem;}
+.cs-hub > p{max-width: 44rem;}
 </style>
   <link rel="preload" href="/assets/css/style.css?v=36532682f1" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/style.css?v=36532682f1"></noscript>
-  <link rel="preload" href="/assets/css/site-shared.css?v=6085d679bd" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/site-shared.css?v=6085d679bd"></noscript>
+  <link rel="preload" href="/assets/css/site-shared.css?v=ad789dea3e" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/site-shared.css?v=ad789dea3e"></noscript>
   <meta name="theme-color" content="#07090d">
   <link rel="icon" href="/assets/img/hurfi-icon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://hurfi.com/en/projects/">
@@ -936,14 +932,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="rk-meter-note">Every number here can be verified — ask us in a free call.</p>
     </section>
 
-        <section class="brief hx-case" aria-labelledby="case-title">
-      <div class="hx-case-grid"><figure class="hx-case-media"><img src="/assets/img/projects/squoobee.webp" alt="Squoobee online store home page" width="1200" height="750" loading="lazy" decoding="async"></figure>
-        <div class="hx-case-copy">
-          <p class="hx-case-kicker">Case study</p>
-          <h2 id="case-title">Squoobee — online store for a US squishy-toy brand</h2>
-          <p>Squoobee — a squishy toy brand based in Zhangzhou, Fujian, selling directly to US customers. Online store with product categories, mystery boxes, seasonal collections, order tracking, WhatsApp chat, and a 'Make Your Own Squishy' custom-print upload flow for OEM orders.</p>
-          <p><a class="hx-case-link" href="https://squoobee.com" target="_blank" rel="noopener">Visit squoobee.com <span aria-hidden="true">↗</span></a></p>
-        </div>
+        <section class="brief cs-hub" aria-labelledby="cs-hub-title">
+      <p class="hx-case-kicker">Case studies</p>
+      <h2 id="cs-hub-title">Case studies: the work in detail</h2>
+      <p>Each case explains the client's problem, what we did, what was delivered and what a Chinese manufacturer can take from it. Results are shown only where the client's own numbers back them.</p>
+      <div class="cs-group">
+        <h3>Online stores and retail systems</h3>
+        <p>Consumer brands that sell online, from a US toy label to fashion stores in Bangladesh.</p>
+        <ul class="cs-cards"><li class="cs-card"><a href="/en/projects/squoobee/"><img src="/assets/img/cases/squoobee/cover-640.webp" width="640" height="360" alt="Squoobee: taking a Fujian squishy-toy brand direct to US shoppers" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">Online store · Social media</span><strong>Squoobee</strong><span>A US online store and daily social content for a squishy-toy brand from Zhangzhou, Fujian.</span></span></a></li><li class="cs-card"><a href="/en/projects/ieye-magnet/"><img src="/assets/img/cases/ieye-magnet/cover-640.webp" width="640" height="360" alt="iEye Magnet: an identity-led US streetwear store built around one tee" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">Online store · Marketing</span><strong>iEye Magnet</strong><span>A focused D2C store for a US streetwear label, built around one signature tee.</span></span></a></li><li class="cs-card"><a href="/en/projects/real-sign/"><img src="/assets/img/cases/real-sign/cover-640.webp" width="640" height="360" alt="Real Sign: building the e-commerce engine for a Bangladeshi menswear brand" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">E-commerce software · In progress</span><strong>Real Sign</strong><span>E-commerce software for a panjabi and menswear brand with online and showroom sales.</span></span></a></li><li class="cs-card"><a href="/en/projects/zaiax/"><img src="/assets/img/cases/zaiax/cover-640.webp" width="640" height="360" alt="ZAIAX: keeping a fashion brand's website and POS running" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">Website maintenance · POS support</span><strong>ZAIAX</strong><span>Website maintenance, POS support and technical systems for a Bangladeshi fashion brand.</span></span></a></li></ul>
+      </div>
+      <div class="cs-group">
+        <h3>Websites and marketing for service brands</h3>
+        <p>Health, education and music brands that needed a clear site and a working enquiry path.</p>
+        <ul class="cs-cards"><li class="cs-card"><a href="/en/projects/cendria-health/"><img src="/assets/img/cases/cendria-health/cover-640.webp" width="640" height="360" alt="Cendria Health: one clear journey for a private health membership" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">Website · Marketing</span><strong>Cendria Health</strong><span>Website, marketing and technical work for a private health membership in Manila.</span></span></a></li><li class="cs-card"><a href="/en/projects/get-a-drip-manila/"><img src="/assets/img/cases/get-a-drip-manila/cover-640.webp" width="640" height="360" alt="Get A Drip Manila: a digital front desk for a wellness clinic" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">Website · Booking · Marketing</span><strong>Get A Drip Manila</strong><span>A booking website with catalogue, consultations and online payment for a Makati clinic.</span></span></a></li><li class="cs-card"><a href="/en/projects/bwba/"><img src="/assets/img/cases/bwba/cover-640.webp" width="640" height="360" alt="BWBA: a digital foundation for an online business academy" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">Website · Lead generation · Marketing</span><strong>BWBA</strong><span>Website, lead generation and marketing for an online business academy in Manila.</span></span></a></li><li class="cs-card"><a href="/en/projects/rabby-slo/"><img src="/assets/img/cases/rabby-slo/cover-640.webp" width="640" height="360" alt="Rabby Slo: turning an artist website into a fan-engagement hub" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">Website · Automation</span><strong>Rabby Slo</strong><span>A bilingual artist website with fan-engagement automations for a Beninese musician.</span></span></a></li></ul>
       </div>
     </section>
 <section class="proof-band" aria-labelledby="web-title">

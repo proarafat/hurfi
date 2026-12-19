@@ -76,3 +76,20 @@ html[lang="zh-CN"] p, html[lang="zh-CN"] li{line-height: 1.75;}
 .rk-hero .logos-title{color: #141c33;}
 .rk-hero .logos-head p, .rk-hero .rk-meter-note{color: #34405e;}
 html, body{overflow-x: clip;}
+.cs-cards{list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1rem; margin: 1.4rem 0 0; padding: 0;}
+.cs-cards--3{grid-template-columns: repeat(3, minmax(0, 1fr));}
+.cs-card a{display: flex; flex-direction: column; height: 100%; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; background: linear-gradient(180deg, #131a27 0%, #0e121a 100%); color: inherit; text-decoration: none; transition: border-color 0.2s, transform 0.2s;}
+.cs-card a:hover{border-color: rgba(125, 186, 255, 0.4); transform: translateY(-2px);}
+.cs-card img{display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;}
+.cs-card-body{display: flex; flex-direction: column; gap: 0.3rem; padding: 1rem 1.1rem 1.2rem;}
+.cs-card-kicker{color: #7dbaff; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;}
+.cs-card strong{color: #fff; font-size: 1.12rem;}
+.cs-card-body > span:last-child{color: rgba(232, 237, 245, 0.74); font-size: 0.92rem; line-height: 1.5;}
+.cs-all{margin-top: 1.2rem; text-align: center;}
+.brief.cs-hub{padding-top: 3rem;}
+.cs-hub > p{max-width: 44rem;}
+.cs-group{margin: 2rem 0 0;}
+.cs-group h3{margin: 0; color: #fff; font-size: 1.2rem; text-align: left;}
+.cs-group > p{margin: 0.3rem 0 0; color: rgba(232, 237, 245, 0.7); font-size: 0.95rem; text-align: left;}
+@media (max-width: 960px){.cs-cards, .cs-cards--3{grid-template-columns: repeat(2, minmax(0, 1fr));}}
+@media (max-width: 560px){.cs-cards, .cs-cards--3{grid-template-columns: 1fr;}}

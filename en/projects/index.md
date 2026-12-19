@@ -22,13 +22,29 @@ That's how we know what Western buyers check before they send an RFQ.
 - **17+** Team members
 Every number here can be verified — ask us in a free call.
 
-Case study
+Case studies
 
-## Squoobee — online store for a US squishy-toy brand
+## Case studies: the work in detail
 
-Squoobee — a squishy toy brand based in Zhangzhou, Fujian, selling directly to US customers. Online store with product categories, mystery boxes, seasonal collections, order tracking, WhatsApp chat, and a 'Make Your Own Squishy' custom-print upload flow for OEM orders.
+Each case explains the client's problem, what we did, what was delivered and what a Chinese manufacturer can take from it. Results are shown only where the client's own numbers back them.
 
-[Visit squoobee.com](https://squoobee.com/)
+### Online stores and retail systems
+
+Consumer brands that sell online, from a US toy label to fashion stores in Bangladesh.
+
+- [Online store · Social mediaSquoobeeA US online store and daily social content for a squishy-toy brand from Zhangzhou, Fujian.](https://hurfi.com/en/projects/squoobee/)
+- [Online store · MarketingiEye MagnetA focused D2C store for a US streetwear label, built around one signature tee.](https://hurfi.com/en/projects/ieye-magnet/)
+- [E-commerce software · In progressReal SignE-commerce software for a panjabi and menswear brand with online and showroom sales.](https://hurfi.com/en/projects/real-sign/)
+- [Website maintenance · POS supportZAIAXWebsite maintenance, POS support and technical systems for a Bangladeshi fashion brand.](https://hurfi.com/en/projects/zaiax/)
+
+### Websites and marketing for service brands
+
+Health, education and music brands that needed a clear site and a working enquiry path.
+
+- [Website · MarketingCendria HealthWebsite, marketing and technical work for a private health membership in Manila.](https://hurfi.com/en/projects/cendria-health/)
+- [Website · Booking · MarketingGet A Drip ManilaA booking website with catalogue, consultations and online payment for a Makati clinic.](https://hurfi.com/en/projects/get-a-drip-manila/)
+- [Website · Lead generation · MarketingBWBAWebsite, lead generation and marketing for an online business academy in Manila.](https://hurfi.com/en/projects/bwba/)
+- [Website · AutomationRabby SloA bilingual artist website with fan-engagement automations for a Beninese musician.](https://hurfi.com/en/projects/rabby-slo/)
 
 ## Website Development
 

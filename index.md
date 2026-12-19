@@ -59,9 +59,9 @@ Hurfi Global 如何带来增长
 
 ## Squoobee：面向美国市场的捏捏玩具品牌网店
 
-Squoobee：总部位于福建漳州的捏捏玩具品牌，直接面向美国消费者销售。网站包含产品分类、盲盒、节日系列、订单追踪、WhatsApp咨询，以及支持客户上传设计图的“定制捏捏”OEM下单流程。
+Squoobee：总部位于福建漳州的捏捏玩具品牌，直接面向美国消费者销售。我们搭建了独立站（商品分类、盲盒、节日系列、订单查询、“定制捏捏”印刷下单流程），并运营 Instagram 和 Facebook，店铺累计订单已超过1,000单。
 
-[访问 squoobee.com](https://squoobee.com/)
+[查看 Squoobee 项目案例](https://hurfi.com/projects/squoobee/)
 
 我们的服务
 
