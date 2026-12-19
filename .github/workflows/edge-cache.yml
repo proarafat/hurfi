@@ -1,5 +1,5 @@
 # Keep Cloudflare's edge cache of the site's HTML warm (see scripts/site/warm-cache.mjs for why).
-# - Every 2 hours: request every sitemap page, so the 3-hour edge cache never expires and crawlers that the
+# - Every 2 hours: request every sitemap page, so the 4-hour edge cache never expires (2 h of slack for delayed scheduled runs) and crawlers that the
 #   Hostinger firewall blocks (some Baiduspider IPs) are answered by Cloudflare.
 # - After each deploy: wait for Hostinger to pick up the build, purge the cached pages (only when the
 #   optional secrets CF_API_TOKEN, with Zone → Cache Purge permission, and CF_ZONE_ID exist), then warm.

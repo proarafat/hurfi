@@ -2,7 +2,7 @@
 //
 // Why: the Hostinger origin's firewall answers some genuine Baiduspider IPs with HTTP 403 (they have an
 // AbuseIPDB score, and Hostinger cannot allowlist them on shared hosting). A Cloudflare cache rule
-// (zone hurfi.com → Caching → Cache Rules) keeps HTML pages at the edge for 3 hours with Smart Tiered Cache,
+// (zone hurfi.com → Caching → Cache Rules) keeps HTML pages at the edge for 4 hours with Smart Tiered Cache,
 // so a crawler is answered from Cloudflare and never reaches the origin, as long as the page is in the cache.
 // This script requests every page in the live sitemap so the cache never runs cold.
 //
@@ -10,7 +10,7 @@
 //
 // 1. If CF_API_TOKEN and CF_ZONE_ID are set (and PURGE=true, used after a deploy), purges the cached HTML of
 //    every sitemap page first, so the new build is what gets cached. Without them nothing is purged and a
-//    changed page shows its new version at the latest 3 hours after the deploy.
+//    changed page shows its new version at the latest 4 hours after the deploy.
 // 2. Requests every URL of https://hurfi.com/sitemap.xml (Chinese and English pages) and reports the cache
 //    status Cloudflare gives back. Fails only when pages answer with an error.
 const SITE = "https://hurfi.com";
@@ -26,7 +26,7 @@ const urls = [...new Set([...(await res.text()).matchAll(/<loc>([^<]+)<\/loc>/g)
 console.log(`sitemap: ${urls.length} pages`);
 
 if (PURGE) {
-  if (!TOKEN || !ZONE) console.log("purge: CF_API_TOKEN / CF_ZONE_ID not set, nothing purged (pages refresh within 3 hours)");
+  if (!TOKEN || !ZONE) console.log("purge: CF_API_TOKEN / CF_ZONE_ID not set, nothing purged (pages refresh within 4 hours)");
   else {
     let purged = 0;
     for (let i = 0; i < urls.length; i += 30) { // Cloudflare accepts up to 30 URLs per purge request on this plan
