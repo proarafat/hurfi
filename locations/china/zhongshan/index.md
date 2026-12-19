@@ -1,6 +1,6 @@
 ---
 title: "中山制造商的出口网站与 SEO-Hurfi Global"
-description: "为中山灯具、家电、电气设备、电子和家具出口企业提供英文网站和谷歌 SEO。"
+description: "Hurfi Global 为中山灯具、家电、电气设备、电子和家具出口工厂做英文外贸网站和谷歌 SEO，帮您拿到更多海外询盘。"
 url: https://hurfi.com/locations/china/zhongshan/
 ---
 
