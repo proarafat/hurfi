@@ -337,7 +337,7 @@ ${galleryInner}    </section>
 ` : "";
   // the video: a light player on the native <video>; nothing loads before play
   // wide screens: 1080p WebM, then 1080p MP4; others: 720p WebM, then the 720p MP4 (also the VideoObject's contentUrl)
-  const V = (f) => `/assets/videos/cases/${f}`, wide = ' media="(min-width: 900px)"';
+  const V = (f) => `/assets/videos/cases/${f}`, wide = ' media="(min-width: 1500px), (min-width: 900px) and (min-resolution: 1.5dppx)"'; // 1080p only where the popup is wider than ~1280 device px; 720p starts faster elsewhere
   const vsrc = !M.video ? "" : `<source src="${V(c.slug + "-1080.webm")}" type="video/webm"${wide}><source src="${V(c.slug + "-1080.mp4")}" type="video/mp4"${wide}><source src="${V(c.slug + "-720.webm")}" type="video/webm">`;
   const vposter = M.thumb ? pic(c, "thumb", M.thumb, U.video(c.name), "(max-width: 960px) 100vw, 960px") : img(poster, U.video(c.name));
   const videoSec = hasVideo ? `    <section class="brief sc-features cx-sec" id="cx-video" aria-labelledby="cx-video-h">

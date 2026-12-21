@@ -33,6 +33,25 @@
     $$("[data-reveal]").forEach(function (el) { ro.observe(el); });
   }
 
+  /* ---------- the video dialog lives in the video section in the HTML; move it to <main> at once. Inside a section it
+     is caught by that section's rules: site.js marks off-screen sections .anim-off (all animations paused), so opening
+     it from the hero froze its fade-in at opacity 0 (sound, no picture). <main> keeps the client's colour variables. */
+  var vmEl = d.querySelector(".cx-vmodal"), mainEl = d.querySelector("main");
+  if (vmEl && mainEl && vmEl.parentNode !== mainEl) mainEl.appendChild(vmEl);
+  // warm up: the poster inside the closed dialog is lazy (never loads while hidden), so load it now; the video starts
+  // buffering the moment the visitor points at, touches or tabs to a video link, before the click
+  if (vmEl) {
+    $$(".cx-poster img", vmEl).forEach(function (i) { i.loading = "eager"; });
+    var warm = function (e) {
+      var a = e.target.closest && e.target.closest("[data-vopen]"), v = vmEl.querySelector("video");
+      if (!a || !v || v.getAttribute("data-warm")) return;
+      v.setAttribute("data-warm", "1"); v.preload = "auto"; if (v.readyState === 0) v.load();
+    };
+    d.addEventListener("pointerover", warm, { passive: true });
+    d.addEventListener("touchstart", warm, { passive: true });
+    d.addEventListener("focusin", warm);
+  }
+
   var later = w.requestIdleCallback || function (f) { return w.setTimeout(f, 200); };
   later(function () {
 
