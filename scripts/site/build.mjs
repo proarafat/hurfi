@@ -835,7 +835,8 @@ for (const f of fs.readdirSync(ROOT)) {
     sheets[name] = { nodes, v: crypto.createHash("sha1").update(text).digest("hex").slice(0, 10), before: fs.statSync(path.join(ROOT, "assets/css", name)).size, after: Buffer.byteLength(text) };
   }
   const GTM = (C.GTM_ID || "GTM-TCWX44KL"), GA = (C.GA4_ID || "G-T8MMZH7KBP"), CLARITY = (C.CLARITY_ID || "yz67hx1ht5");
-  const LOADER = `<script>
+  // Google Tag Manager only on the English pages (/en/); Chinese pages (/ and /zh/) load GA4 and Clarity without it
+  const LOADER = (zh) => `<script>
   /* Analytics load after the first interaction or 4 s after load, so they never block the first paint
      (and pages work in mainland China, where Google is blocked). */
   window.dataLayer = window.dataLayer || []; window.gtag = window.gtag || function () { dataLayer.push(arguments); };
@@ -847,8 +848,7 @@ for (const f of fs.readdirSync(ROOT)) {
     function load() {
       if (done) return; done = true;
       ev.forEach(function (e) { removeEventListener(e, load, opt); });
-      dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" }); add("https://www.googletagmanager.com/gtm.js?id=${GTM}");
-      gtag("js", new Date()); gtag("config", "${GA}"); add("https://www.googletagmanager.com/gtag/js?id=${GA}");
+${zh ? "" : `      dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" }); add("https://www.googletagmanager.com/gtm.js?id=${GTM}");\n`}      gtag("js", new Date()); gtag("config", "${GA}"); add("https://www.googletagmanager.com/gtag/js?id=${GA}");
       window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); }; add("https://www.clarity.ms/tag/${CLARITY}");
     }
     ev.forEach(function (e) { addEventListener(e, load, opt); });
@@ -865,7 +865,10 @@ for (const f of fs.readdirSync(ROOT)) {
     s = s.replace(/<!-- Google Tag Manager -->[\s\S]*?<!-- End Google Tag Manager -->\n?/, "")
       .replace(/<!-- Google tag \(gtag\.js\) -->\n?<script async src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=[^"]+"><\/script>\n?<script>[\s\S]*?<\/script>\n?/, "")
       .replace(/<!-- Clarity tracking code[^>]*-->\n?<script>[\s\S]*?<\/script>\n?/, "");
-    if (!s.includes("Analytics load after the first interaction")) s = s.replace(/<meta charset="UTF-8">/i, (m) => m + "\n  " + LOADER);
+    if (zh) s = s.replace(/[ \t]*<!-- Google Tag Manager \(noscript\) -->[\s\S]*?<!-- End Google Tag Manager \(noscript\) -->\n?/g, "")
+      .replace(/[ \t]*<noscript><iframe src="https:\/\/www\.googletagmanager\.com\/ns\.html[^"]*"[\s\S]*?<\/noscript>\n?/g, "");
+    if (!s.includes("Analytics load after the first interaction")) s = s.replace(/<meta charset="UTF-8">/i, (m) => m + "\n  " + LOADER(zh));
+    if (zh && s.includes("GTM-")) throw new Error(`Google Tag Manager left on a Chinese page: ${path.relative(DIST, f)}`);
     // critical CSS for what is on screen first: tokens up to the end of the hero (or the first part of <main>)
     const bodyAt = s.indexOf("<body"), b = s.slice(bodyAt);
     const hm = /<(section|header) class="(?:[^"]*\s)?(rk-hero|about-hero)(?:\s[^"]*)?"[^>]*>/.exec(b);
