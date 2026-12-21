@@ -8,11 +8,23 @@ Case study · Health & wellness · Philippines
 
 # Get A Drip Manila: a digital front desk for a wellness clinic
 
+Result: A live site at getadripmanila.com where every visit can end in an enquiry or a booking request.
+
 A wellness clinic in Makati needed more than a brochure. We built a digital front desk: browse the services, ask for a free consultation, or book and pay online.
 
 - Website
 - Booking
 - Marketing
+
+## Watch the case study
+
+Case study video (about 50 seconds).
+
+Get A Drip Manila case study video
+
+## The website, top to bottom
+
+The full home page as it is live today. It scrolls by itself; click or drag it to look around.
 
 ## In short
 
@@ -50,8 +62,6 @@ A wellness clinic in Makati needed more than a brochure. We built a digital fron
 Get A Drip Manila is an IV drip and wellness clinic at Centuria Medical Makati, owned by Cendria.
 
 Its website lists IV drips, PRP, peptide and metabolic therapies, stem cell-related services, diagnostics, gift vouchers and supplements. Assessments and treatment decisions stay with qualified healthcare professionals.
-
-Get A Drip Manila brand guidelines.
 
 ## The challenge
 
@@ -95,12 +105,6 @@ A four-stage flow from service selection and basket review to appointment coordi
 
 A Find my booking page, map, phone, WhatsApp and email, plus booking terms, privacy notice and a medical disclaimer.
 
-## The work
-
-Screens from the live site and the brand system behind it.
-
-Case study video (about 50 seconds).
-
 ## Results
 
 ### What was delivered
@@ -109,6 +113,25 @@ Case study video (about 50 seconds).
 - A consultation form, basket-based selection and online booking with payment
 - A booking recovery page, contact options and published policy pages
 These are visible deliverables, not measured outcomes. Booking volume and revenue were not supplied, so no growth figures are claimed.
+
+## Brand palette
+
+Get A Drip Manila's logo and colours, from its brand guideline.
+
+- Ink#0B1820
+- Cendria Petrol#054450
+- Clinic Teal#1F6A68
+- Helix Teal#0B7A86
+- Antique Gold#9C8047
+- Amber#C88D3B
+- Linen#F3F0EA
+- Slate#5C6B73
+- White#FFFFFF
+Get A Drip Manila brand guidelines.
+
+## The work
+
+Screens from the live site and the brand system behind it.
 
 ## What Chinese manufacturers can take from this
 

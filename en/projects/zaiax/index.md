@@ -8,10 +8,22 @@ Case study · Retail technology · Bangladesh
 
 # ZAIAX: keeping a fashion brand's website and POS running
 
+Result: One technical partner for the website, POS and systems, so the team can keep selling while ranges and promotions change.
+
 ZAIAX sells a wide fashion range online and from its display centre in Bogura. We look after the website, the POS and the technical systems behind both.
 
 - Website maintenance
 - POS support
+
+## Watch the case study
+
+Case study video (about 50 seconds).
+
+ZAIAX case study video
+
+## The website, top to bottom
+
+The full home page as it is live today. It scrolls by itself; click or drag it to look around.
 
 ## In short
 
@@ -92,12 +104,6 @@ We also maintain the POS that serves the physical display centre, as part of the
 
 One partner to call when any system behind the retail operation needs attention.
 
-## The work
-
-Screens from the live site and the brand system behind it.
-
-Case study video (about 50 seconds).
-
 ## Results
 
 ### What was delivered
@@ -107,6 +113,21 @@ Case study video (about 50 seconds).
 - Promotion areas for Flash Sale and Mystery Box
 - Ongoing support for the website, the POS and the business's technical systems
 No verified order, conversion or uptime figures were supplied, so this case describes the scope of work rather than claiming a sales result.
+
+## Brand palette
+
+ZAIAX's logo and colours, from its brand guideline.
+
+- Zaiax Black#000000
+- Zaiax Amber#FFA904
+- Forest#103F15
+- Sage#B5C9BD
+- Stone#F4F1EC
+- Order Green#1E9E45
+
+## The work
+
+Screens from the live site and the brand system behind it.
 
 ## What Chinese manufacturers can take from this
 

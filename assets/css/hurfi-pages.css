@@ -238,17 +238,7 @@ body .about-hero.hx-hero.sc-hero.cs-hero h1{font-size: clamp(2rem, 3.6vw, 3.1rem
 .cs-context{padding: 0.8rem 1rem; border-left: 3px solid #4da3ff; background: rgba(77, 163, 255, 0.06); border-radius: 0 12px 12px 0;}
 .cs-num{color: #7dbaff; font-weight: 800; font-size: 0.85rem; letter-spacing: 0.1em;}
 .cs-num + h3{margin-top: 0.5rem;}
-.cs-steps{grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));}
 .cs-gallery > p{margin-bottom: 0;}
-.cs-video{margin: 1.6rem auto 0; max-width: 56rem;}
-.cs-video video{display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.1); background: #000;}
-.cs-video figcaption{margin-top: 0.5rem; text-align: center; color: rgba(232, 237, 245, 0.6); font-size: 0.85rem;}
-.cs-phones{list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1.6rem auto 0; padding: 0; max-width: 60rem;}
-.cs-phones img, .cs-posts img{display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid rgba(255, 255, 255, 0.12); background: #10141c;}
-.cs-banners{display: grid; gap: 1rem; margin-top: 1.6rem;}
-.cs-subhead{margin: 1.8rem 0 0; color: #fff; font-size: 1.05rem; text-align: center;}
-.cs-posts{list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem auto 0; padding: 0; max-width: 46rem;}
-.cs-posts img{border-radius: 16px;}
 .cs-stats-label{margin: 1rem 0 0; color: rgba(232, 237, 245, 0.62); font-size: 0.85rem; text-align: center;}
 .cs-stats.sc-stats{margin-top: 1rem;}
 .cs-stats--4{grid-template-columns: repeat(4, minmax(0, 1fr));}
@@ -257,12 +247,8 @@ body .about-hero.hx-hero.sc-hero.cs-hero h1{font-size: clamp(2rem, 3.6vw, 3.1rem
 .cs-results .hx-src-note{margin-top: 0.9rem; text-align: center; color: rgba(232, 237, 245, 0.6); font-size: 0.85rem;}
 .cs-sources{padding-top: 2rem;}
 .cs-sources .hx-meta{text-align: center; font-size: 0.85rem;}
-@media (max-width: 960px){.cs-phones{grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 30rem;}
-.cs-stats--4{grid-template-columns: repeat(2, minmax(0, 1fr));}}
+@media (max-width: 960px){.cs-stats--4{grid-template-columns: repeat(2, minmax(0, 1fr));}}
 @media (max-width: 640px){.cs-stats--2, .cs-stats--4{grid-template-columns: 1fr;}
-.cs-facts dl > div{grid-template-columns: 1fr; gap: 0.1rem;}
-.cs-posts{gap: 0.5rem;}
-.cs-phones{gap: 0.6rem;}}
-@media (min-width: 761px){.cs-banners{grid-template-columns: 1fr 1fr;}}
+.cs-facts dl > div{grid-template-columns: 1fr; gap: 0.1rem;}}
 .cs-sources h2{font-size: clamp(1.25rem, 2vw, 1.5rem);}
 .cs-sources .hx-src-list{font-size: 0.88rem;}

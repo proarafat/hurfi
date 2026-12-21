@@ -8,10 +8,22 @@ Case study · Health & wellness · Philippines
 
 # Cendria Health: one clear journey for a private health membership
 
+Result: A live site at cendria.health that explains the process before it asks for an enquiry.
+
 Cendria brings assessment, consultations and a five-day Manila programme into one private membership. We made that multi-part offer easy to follow, and easy to enquire about.
 
 - Website
 - Marketing
+
+## Watch the case study
+
+Case study video (about 50 seconds).
+
+Cendria Health case study video
+
+## The website, top to bottom
+
+The full home page as it is live today. It scrolls by itself; click or drag it to look around.
 
 ## In short
 
@@ -46,8 +58,6 @@ Cendria brings assessment, consultations and a five-day Manila programme into on
 Cendria is a private health optimisation and longevity membership in Manila, for individuals and couples, with a corporate programme for leadership teams.
 
 Its offer combines biomarker analysis, a health assessment, medical consultations and diagnostics, a Five Pillars assessment and a personal strategy. Cendria does not practise medicine: clinical decisions belong to qualified medical professionals.
-
-Cendria Health brand guidelines.
 
 ## The challenge
 
@@ -91,12 +101,6 @@ Dedicated pages for the approach, programmes, Manila Experience, background and 
 
 A private consultation request and a separate corporate route, with contact, privacy, FAQ and medical-disclaimer pages.
 
-## The work
-
-Screens from the live site and the brand system behind it.
-
-Case study video (about 50 seconds).
-
 ## Results
 
 ### What was delivered
@@ -107,6 +111,23 @@ Case study video (about 50 seconds).
 - A step-by-step Manila Experience
 - Separate enquiry paths and clear medical boundaries
 No verified lead or revenue figures were supplied, so no numerical results are claimed.
+
+## Brand palette
+
+Cendria Health's logo and colours, from its brand guideline.
+
+- Deep Teal#004450
+- Cendria Teal#087884
+- Amber#D1923A
+- Ink#0B1820
+- Button Teal#1F6A68
+- Soft Gold#C5A86A
+- Ivory#F3F0EA
+Cendria Health brand guidelines.
+
+## The work
+
+Screens from the live site and the brand system behind it.
 
 ## What Chinese manufacturers can take from this
 

@@ -393,10 +393,15 @@ html[lang="zh-CN"] body{font-family: "Plus Jakarta Sans", "PingFang SC", "Micros
     background: #070b14;
     border-right: 1px solid rgba(255, 255, 255, 0.1);
     box-shadow: 8px 0 32px rgba(0, 0, 0, 0.4);
-    transform: translateX(-100%);
-    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    
+    transform: translateX(calc(-100% - 48px));
+    visibility: hidden;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.32s;
     overflow: hidden;}
-.site-nav.is-open{transform: translateX(0);}
+.site-nav.is-open{transform: translateX(0);
+    visibility: visible;
+    transition-delay: 0s;}
+.lang-switch + .site-nav{margin-left: 0;}
 .nav-drawer-head,
   .nav-drawer-head[hidden]{display: flex !important;
     align-items: center;
@@ -790,8 +795,15 @@ html, body{overflow-x: clip;}
 .cs-group > p{margin: 0.3rem 0 0; color: rgba(232, 237, 245, 0.7); font-size: 0.95rem; text-align: left;}
 @media (max-width: 960px){.cs-cards, .cs-cards--3{grid-template-columns: repeat(2, minmax(0, 1fr));}}
 @media (max-width: 560px){.cs-cards, .cs-cards--3{grid-template-columns: 1fr;}}
+.cs-card a{position: relative;}
+.cx-card-media{position: relative; display: block; overflow: hidden;}
+.cx-card-media img, .cx-card-media video{display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;}
+.cx-card-media video{position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity 0.35s;}
+.cx-card-media::after{content: ""; position: absolute; right: 0.7rem; bottom: 0.7rem; width: 2rem; height: 2rem; border-radius: 50%;
+  background: rgba(8, 12, 20, 0.7) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center / 0.9rem no-repeat;
+  transition: opacity 0.3s;}
 </style>
-  <link rel="preload" href="/assets/css/style.css?v=36532682f1" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/style.css?v=36532682f1"></noscript>
+  <link rel="preload" href="/assets/css/style.css?v=5c53cb0354" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/style.css?v=5c53cb0354"></noscript>
   <link rel="preload" href="/assets/css/site-shared.css?v=ad789dea3e" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/site-shared.css?v=ad789dea3e"></noscript>
   <meta name="theme-color" content="#07090d">
   <link rel="icon" href="/assets/img/hurfi-icon.svg" type="image/svg+xml">
@@ -822,6 +834,7 @@ html, body{overflow-x: clip;}
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://hurfi.com/#professionalservice","name":"Hurfi Global","url":"https://hurfi.com","email":"yasir@hurfi.com","telephone":"+8617792239260","description":"Hurfi Global helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.","areaServed":{"@type":"Country","name":"China"},"address":[{"@type":"PostalAddress","streetAddress":"Colony Chokforid Road","addressLocality":"Bogura","addressCountry":"BD"},{"@type":"PostalAddress","streetAddress":"Dongxiang Road, Chang'an District","addressLocality":"Xi'an","addressRegion":"Shaanxi","postalCode":"710129","addressCountry":"CN"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Hurfi Global services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website Development","serviceType":"Website Development","audience":{"@type":"BusinessAudience","audienceType":"Chinese manufacturers, Chinese suppliers, Chinese exporters, and Chinese B2B companies"},"provider":{"@id":"https://hurfi.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"SEO","serviceType":"SEO","audience":{"@type":"BusinessAudience","audienceType":"Chinese manufacturers, Chinese suppliers, Chinese exporters, and Chinese B2B companies"},"provider":{"@id":"https://hurfi.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Digital Marketing","serviceType":"Digital Marketing","audience":{"@type":"BusinessAudience","audienceType":"Chinese manufacturers, Chinese suppliers, Chinese exporters, and Chinese B2B companies"},"provider":{"@id":"https://hurfi.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Social Media Management","serviceType":"Social Media Management","audience":{"@type":"BusinessAudience","audienceType":"Chinese manufacturers, Chinese suppliers, Chinese exporters, and Chinese B2B companies"},"provider":{"@id":"https://hurfi.com/#organization"}}}]}}</script>
   <!-- hurfi:gen:jsonld:end -->
 <script>var _hmt=_hmt||[];(function(){var h=location.hostname;if(h!=="hurfi.com"&&h!=="www.hurfi.com")return;var hm=document.createElement("script");hm.async=true;hm.src="https://hm.baidu.com/hm.js?5e1db8368a36ab2ad2b2d0d609dfad52";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);})();</script>
+  <link rel="preload" href="/assets/css/case-study.css?v=be2334d754" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/case-study.css?v=be2334d754"></noscript>
 </head>
 <body data-page="projects">
   <header class="site-header">
@@ -949,12 +962,12 @@ html, body{overflow-x: clip;}
       <div class="cs-group">
         <h3>品牌网店与零售系统</h3>
         <p>线上销售的消费品牌：从美国玩具品牌到孟加拉服装零售。</p>
-        <ul class="cs-cards"><li class="cs-card"><a href="/projects/squoobee/"><img src="/assets/img/cases/squoobee/cover-640.webp" width="640" height="360" alt="Squoobee：福建捏捏玩具品牌直接卖给美国消费者" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">独立站 · 社媒运营</span><strong>Squoobee</strong><span>为福建漳州捏捏玩具品牌搭建面向美国的独立站，并做日常社媒运营。</span></span></a></li><li class="cs-card"><a href="/projects/ieye-magnet/"><img src="/assets/img/cases/ieye-magnet/cover-640.webp" width="640" height="360" alt="iEye Magnet：围绕一件T恤打造的美国街头服饰独立站" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">独立站 · 营销</span><strong>iEye Magnet</strong><span>为美国街头服饰品牌搭建聚焦单品的 D2C 独立站。</span></span></a></li><li class="cs-card"><a href="/projects/real-sign/"><img src="/assets/img/cases/real-sign/cover-640.webp" width="640" height="360" alt="Real Sign：为孟加拉男装品牌搭建电商系统" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">电商系统 · 进行中</span><strong>Real Sign</strong><span>为线上线下同时销售的男装品牌开发电商系统。</span></span></a></li><li class="cs-card"><a href="/projects/zaiax/"><img src="/assets/img/cases/zaiax/cover-640.webp" width="640" height="360" alt="ZAIAX：让服装品牌的网站和收银系统稳定运行" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站维护 · POS支持</span><strong>ZAIAX</strong><span>为孟加拉服装品牌提供网站维护、POS支持和技术系统管理。</span></span></a></li></ul>
+        <ul class="cs-cards"><li class="cs-card"><a href="/projects/squoobee/"><span class="cx-card-media" data-preview="/assets/videos/cases/preview/squoobee"><img src="/assets/img/cases/squoobee/cover-640.webp" width="640" height="360" alt="Squoobee：福建捏捏玩具品牌直接卖给美国消费者" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">独立站 · 社媒运营</span><strong>Squoobee</strong><span>为福建漳州捏捏玩具品牌搭建面向美国的独立站，并做日常社媒运营。</span></span></a></li><li class="cs-card"><a href="/projects/ieye-magnet/"><span class="cx-card-media" data-preview="/assets/videos/cases/preview/ieye-magnet"><img src="/assets/img/cases/ieye-magnet/cover-640.webp" width="640" height="360" alt="iEye Magnet：围绕一件T恤打造的美国街头服饰独立站" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">独立站 · 营销</span><strong>iEye Magnet</strong><span>为美国街头服饰品牌搭建聚焦单品的 D2C 独立站。</span></span></a></li><li class="cs-card"><a href="/projects/real-sign/"><span class="cx-card-media" data-preview="/assets/videos/cases/preview/real-sign"><img src="/assets/img/cases/real-sign/cover-640.webp" width="640" height="360" alt="Real Sign：为孟加拉男装品牌搭建电商系统" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">电商系统 · 进行中</span><strong>Real Sign</strong><span>为线上线下同时销售的男装品牌开发电商系统。</span></span></a></li><li class="cs-card"><a href="/projects/zaiax/"><span class="cx-card-media" data-preview="/assets/videos/cases/preview/zaiax"><img src="/assets/img/cases/zaiax/cover-640.webp" width="640" height="360" alt="ZAIAX：让服装品牌的网站和收银系统稳定运行" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">网站维护 · POS支持</span><strong>ZAIAX</strong><span>为孟加拉服装品牌提供网站维护、POS支持和技术系统管理。</span></span></a></li></ul>
       </div>
       <div class="cs-group">
         <h3>服务品牌的网站与营销</h3>
         <p>健康、教育和音乐品牌：清晰的网站，加上能带来咨询的流程。</p>
-        <ul class="cs-cards"><li class="cs-card"><a href="/projects/cendria-health/"><img src="/assets/img/cases/cendria-health/cover-640.webp" width="640" height="360" alt="Cendria Health：把私人健康会员服务讲清楚" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站 · 营销</span><strong>Cendria Health</strong><span>为马尼拉私人健康会员机构负责网站、营销和技术工作。</span></span></a></li><li class="cs-card"><a href="/projects/get-a-drip-manila/"><img src="/assets/img/cases/get-a-drip-manila/cover-640.webp" width="640" height="360" alt="Get A Drip Manila：健康诊所的线上前台" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站 · 在线预约 · 营销</span><strong>Get A Drip Manila</strong><span>为马卡蒂健康诊所搭建含服务目录、咨询和在线付款的预约网站。</span></span></a></li><li class="cs-card"><a href="/projects/bwba/"><img src="/assets/img/cases/bwba/cover-640.webp" width="640" height="360" alt="BWBA：为线上商学院打好数字基础" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站 · 获客 · 营销</span><strong>BWBA</strong><span>为马尼拉线上商学院负责网站、获客和营销。</span></span></a></li><li class="cs-card"><a href="/projects/rabby-slo/"><img src="/assets/img/cases/rabby-slo/cover-640.webp" width="640" height="360" alt="Rabby Slo：把音乐人网站变成粉丝互动中心" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">网站 · 自动化</span><strong>Rabby Slo</strong><span>为贝宁音乐人搭建英法双语官网和粉丝互动自动化。</span></span></a></li></ul>
+        <ul class="cs-cards"><li class="cs-card"><a href="/projects/cendria-health/"><span class="cx-card-media" data-preview="/assets/videos/cases/preview/cendria-health"><img src="/assets/img/cases/cendria-health/cover-640.webp" width="640" height="360" alt="Cendria Health：把私人健康会员服务讲清楚" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">网站 · 营销</span><strong>Cendria Health</strong><span>为马尼拉私人健康会员机构负责网站、营销和技术工作。</span></span></a></li><li class="cs-card"><a href="/projects/get-a-drip-manila/"><span class="cx-card-media" data-preview="/assets/videos/cases/preview/get-a-drip-manila"><img src="/assets/img/cases/get-a-drip-manila/cover-640.webp" width="640" height="360" alt="Get A Drip Manila：健康诊所的线上前台" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">网站 · 在线预约 · 营销</span><strong>Get A Drip Manila</strong><span>为马卡蒂健康诊所搭建含服务目录、咨询和在线付款的预约网站。</span></span></a></li><li class="cs-card"><a href="/projects/bwba/"><span class="cx-card-media" data-preview="/assets/videos/cases/preview/bwba"><img src="/assets/img/cases/bwba/cover-640.webp" width="640" height="360" alt="BWBA：为线上商学院打好数字基础" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">网站 · 获客 · 营销</span><strong>BWBA</strong><span>为马尼拉线上商学院负责网站、获客和营销。</span></span></a></li><li class="cs-card"><a href="/projects/rabby-slo/"><span class="cx-card-media" data-preview="/assets/videos/cases/preview/rabby-slo"><img src="/assets/img/cases/rabby-slo/cover-640.webp" width="640" height="360" alt="Rabby Slo：把音乐人网站变成粉丝互动中心" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">网站 · 自动化</span><strong>Rabby Slo</strong><span>为贝宁音乐人搭建英法双语官网和粉丝互动自动化。</span></span></a></li></ul>
       </div>
     </section>
 <section class="proof-band" aria-labelledby="web-title">
@@ -1299,7 +1312,7 @@ html, body{overflow-x: clip;}
   </script>
   <script src="/assets/js/site-data.js?v=6c9c0afaf1" defer></script>
   <script src="/assets/js/schema-data.js?v=a40a194896" defer></script>
-  <script src="/assets/js/i18n-run.js?v=b86d432454" defer></script>
+  <script src="/assets/js/i18n-run.js?v=f08601d24f" defer></script>
   <script>
 (function () {
   function arm(el) {
@@ -1327,6 +1340,7 @@ html, body{overflow-x: clip;}
 })();
 </script>
 <script src="/assets/js/site.js?v=315ff4f019" defer></script>
+  <script src="/assets/js/case-study.js?v=bbc531644d" defer></script>
 <script>
   (function () {
     var key = "hurfi-en-bar-closed";

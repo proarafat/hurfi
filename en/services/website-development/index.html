@@ -389,10 +389,15 @@ html[lang="zh-CN"] body{font-family: "Plus Jakarta Sans", "PingFang SC", "Micros
     background: #070b14;
     border-right: 1px solid rgba(255, 255, 255, 0.1);
     box-shadow: 8px 0 32px rgba(0, 0, 0, 0.4);
-    transform: translateX(-100%);
-    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    
+    transform: translateX(calc(-100% - 48px));
+    visibility: hidden;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.32s;
     overflow: hidden;}
-.site-nav.is-open{transform: translateX(0);}
+.site-nav.is-open{transform: translateX(0);
+    visibility: visible;
+    transition-delay: 0s;}
+.lang-switch + .site-nav{margin-left: 0;}
 .nav-drawer-head,
   .nav-drawer-head[hidden]{display: flex !important;
     align-items: center;
@@ -769,9 +774,9 @@ html[lang^="zh"] .wd-kicker{letter-spacing: 0.08em;}
 .wd-hero-media .wd-slides{max-height: 80cqw;}}
 .wd-cols + *{margin-top: 1.1rem;}
 </style>
-  <link rel="preload" href="/assets/css/style.css?v=36532682f1" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/style.css?v=36532682f1"></noscript>
+  <link rel="preload" href="/assets/css/style.css?v=5c53cb0354" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/style.css?v=5c53cb0354"></noscript>
   <link rel="preload" href="/assets/css/site-shared.css?v=ad789dea3e" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/site-shared.css?v=ad789dea3e"></noscript>
-  <link rel="preload" href="/assets/css/hurfi-pages.css?v=0272c83654" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/hurfi-pages.css?v=0272c83654"></noscript>
+  <link rel="preload" href="/assets/css/hurfi-pages.css?v=b947f882bd" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/hurfi-pages.css?v=b947f882bd"></noscript>
   <link rel="preload" href="/assets/css/service-page.css?v=dbe440a561" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/service-page.css?v=dbe440a561"></noscript>
   <meta name="theme-color" content="#07090d">
   <link rel="icon" href="/assets/img/hurfi-icon.svg" type="image/svg+xml">

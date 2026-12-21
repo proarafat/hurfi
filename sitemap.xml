@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://hurfi.com/</loc>
     <lastmod>2026-11-15</lastmod>
@@ -782,6 +782,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/ai-search-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/ai-search-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/ai-search-for-manufacturers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-ai-search-for-manufacturers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/ai-search-for-manufacturers/</loc>
@@ -791,6 +792,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/ai-search-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/ai-search-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/ai-search-for-manufacturers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-ai-search-for-manufacturers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/canton-fair-guide-for-exporters/</loc>
@@ -800,6 +802,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/canton-fair-guide-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/canton-fair-guide-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/canton-fair-guide-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-canton-fair-guide-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/canton-fair-guide-for-exporters/</loc>
@@ -809,6 +812,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/canton-fair-guide-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/canton-fair-guide-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/canton-fair-guide-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-canton-fair-guide-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/cbam-for-chinese-exporters/</loc>
@@ -818,6 +822,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/cbam-for-chinese-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/cbam-for-chinese-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/cbam-for-chinese-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-cbam-for-chinese-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/cbam-for-chinese-exporters/</loc>
@@ -827,6 +832,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/cbam-for-chinese-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/cbam-for-chinese-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/cbam-for-chinese-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-cbam-for-chinese-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/</loc>
@@ -836,6 +842,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/ce-marking-for-chinese-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-ce-marking-for-chinese-manufacturers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/ce-marking-for-chinese-manufacturers/</loc>
@@ -845,6 +852,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/ce-marking-for-chinese-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-ce-marking-for-chinese-manufacturers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/certifications-page-for-export-websites/</loc>
@@ -854,6 +862,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/certifications-page-for-export-websites/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/certifications-page-for-export-websites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/certifications-page-for-export-websites/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-certifications-page-for-export-websites.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/certifications-page-for-export-websites/</loc>
@@ -863,6 +872,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/certifications-page-for-export-websites/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/certifications-page-for-export-websites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/certifications-page-for-export-websites/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-certifications-page-for-export-websites.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/china-export-markets-2025/</loc>
@@ -872,6 +882,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/china-export-markets-2025/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/china-export-markets-2025/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/china-export-markets-2025/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-china-export-markets-2025.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/china-export-markets-2025/</loc>
@@ -881,6 +892,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/china-export-markets-2025/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/china-export-markets-2025/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/china-export-markets-2025/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-china-export-markets-2025.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/choosing-an-export-marketing-agency/</loc>
@@ -890,6 +902,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/choosing-an-export-marketing-agency/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/choosing-an-export-marketing-agency/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/choosing-an-export-marketing-agency/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-choosing-an-export-marketing-agency.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/choosing-an-export-marketing-agency/</loc>
@@ -899,6 +912,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/choosing-an-export-marketing-agency/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/choosing-an-export-marketing-agency/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/choosing-an-export-marketing-agency/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-choosing-an-export-marketing-agency.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/cnc-machining-quote-comparison/</loc>
@@ -908,6 +922,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/cnc-machining-quote-comparison/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/cnc-machining-quote-comparison/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/cnc-machining-quote-comparison/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-cnc-machining-quote-comparison.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/cnc-machining-quote-comparison/</loc>
@@ -917,6 +932,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/cnc-machining-quote-comparison/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/cnc-machining-quote-comparison/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/cnc-machining-quote-comparison/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-cnc-machining-quote-comparison.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/commercial-energy-storage-procurement/</loc>
@@ -926,6 +942,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/commercial-energy-storage-procurement/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/commercial-energy-storage-procurement/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/commercial-energy-storage-procurement/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-commercial-energy-storage-procurement.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/commercial-energy-storage-procurement/</loc>
@@ -935,6 +952,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/commercial-energy-storage-procurement/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/commercial-energy-storage-procurement/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/commercial-energy-storage-procurement/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-commercial-energy-storage-procurement.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/export-website-speed-for-overseas-buyers/</loc>
@@ -944,6 +962,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/export-website-speed-for-overseas-buyers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/export-website-speed-for-overseas-buyers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/export-website-speed-for-overseas-buyers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-export-website-speed-for-overseas-buyers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/export-website-speed-for-overseas-buyers/</loc>
@@ -953,6 +972,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/export-website-speed-for-overseas-buyers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/export-website-speed-for-overseas-buyers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/export-website-speed-for-overseas-buyers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-export-website-speed-for-overseas-buyers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/factory-website-trust-signals/</loc>
@@ -962,6 +982,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/factory-website-trust-signals/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/factory-website-trust-signals/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/factory-website-trust-signals/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/og-default.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/factory-website-trust-signals/</loc>
@@ -971,6 +992,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/factory-website-trust-signals/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/factory-website-trust-signals/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/factory-website-trust-signals/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/og-default.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/google-ads-for-exporters/</loc>
@@ -980,6 +1002,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/google-ads-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/google-ads-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/google-ads-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-google-ads-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/google-ads-for-exporters/</loc>
@@ -989,6 +1012,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/google-ads-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/google-ads-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/google-ads-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-google-ads-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/green-claims-for-exporters/</loc>
@@ -998,6 +1022,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/green-claims-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/green-claims-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/green-claims-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-green-claims-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/green-claims-for-exporters/</loc>
@@ -1007,6 +1032,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/green-claims-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/green-claims-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/green-claims-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-green-claims-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/incoterms-2020-explained/</loc>
@@ -1016,6 +1042,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/incoterms-2020-explained/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/incoterms-2020-explained/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/incoterms-2020-explained/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-incoterms-2020-explained.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/incoterms-2020-explained/</loc>
@@ -1025,6 +1052,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/incoterms-2020-explained/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/incoterms-2020-explained/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/incoterms-2020-explained/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-incoterms-2020-explained.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/industrial-product-page-seo/</loc>
@@ -1034,6 +1062,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/industrial-product-page-seo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/industrial-product-page-seo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/industrial-product-page-seo/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-industrial-product-page-seo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/industrial-product-page-seo/</loc>
@@ -1043,6 +1072,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/industrial-product-page-seo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/industrial-product-page-seo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/industrial-product-page-seo/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-industrial-product-page-seo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/international-seo-checklist-for-exporters/</loc>
@@ -1052,6 +1082,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/international-seo-checklist-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/international-seo-checklist-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/international-seo-checklist-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-international-seo-checklist-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/international-seo-checklist-for-exporters/</loc>
@@ -1061,6 +1092,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/international-seo-checklist-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/international-seo-checklist-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/international-seo-checklist-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-international-seo-checklist-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/linkedin-for-factory-export-sales/</loc>
@@ -1070,6 +1102,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/linkedin-for-factory-export-sales/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/linkedin-for-factory-export-sales/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/linkedin-for-factory-export-sales/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-linkedin-for-factory-export-sales.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/linkedin-for-factory-export-sales/</loc>
@@ -1079,6 +1112,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/linkedin-for-factory-export-sales/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/linkedin-for-factory-export-sales/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/linkedin-for-factory-export-sales/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-linkedin-for-factory-export-sales.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/manufacturer-website-rfq-checklist/</loc>
@@ -1088,6 +1122,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/manufacturer-website-rfq-checklist/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/manufacturer-website-rfq-checklist/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/manufacturer-website-rfq-checklist/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/og-default.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/manufacturer-website-rfq-checklist/</loc>
@@ -1097,6 +1132,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/manufacturer-website-rfq-checklist/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/manufacturer-website-rfq-checklist/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/manufacturer-website-rfq-checklist/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/og-default.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/</loc>
@@ -1106,6 +1142,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/market-pages-for-asean-middle-east-africa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-market-pages-for-asean-middle-east-africa.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/market-pages-for-asean-middle-east-africa/</loc>
@@ -1115,6 +1152,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/market-pages-for-asean-middle-east-africa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/market-pages-for-asean-middle-east-africa/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-market-pages-for-asean-middle-east-africa.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/overseas-buyer-inquiries/</loc>
@@ -1124,6 +1162,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/overseas-buyer-inquiries/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/overseas-buyer-inquiries/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/overseas-buyer-inquiries/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/og-default.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/overseas-buyer-inquiries/</loc>
@@ -1133,6 +1172,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/overseas-buyer-inquiries/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/overseas-buyer-inquiries/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/overseas-buyer-inquiries/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/og-default.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/pdf-catalogue-to-product-pages/</loc>
@@ -1142,6 +1182,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/pdf-catalogue-to-product-pages/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/pdf-catalogue-to-product-pages/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/pdf-catalogue-to-product-pages/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-pdf-catalogue-to-product-pages.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/pdf-catalogue-to-product-pages/</loc>
@@ -1151,6 +1192,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/pdf-catalogue-to-product-pages/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/pdf-catalogue-to-product-pages/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/pdf-catalogue-to-product-pages/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-pdf-catalogue-to-product-pages.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/shipping-logistics-page-for-exporters/</loc>
@@ -1160,6 +1202,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/shipping-logistics-page-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/shipping-logistics-page-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/shipping-logistics-page-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-shipping-logistics-page-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/shipping-logistics-page-for-exporters/</loc>
@@ -1169,6 +1212,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/shipping-logistics-page-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/shipping-logistics-page-for-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/shipping-logistics-page-for-exporters/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-shipping-logistics-page-for-exporters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/standing-out-in-an-industrial-cluster/</loc>
@@ -1178,6 +1222,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/standing-out-in-an-industrial-cluster/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/standing-out-in-an-industrial-cluster/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/standing-out-in-an-industrial-cluster/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-standing-out-in-an-industrial-cluster.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/standing-out-in-an-industrial-cluster/</loc>
@@ -1187,6 +1232,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/standing-out-in-an-industrial-cluster/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/standing-out-in-an-industrial-cluster/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/standing-out-in-an-industrial-cluster/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-standing-out-in-an-industrial-cluster.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/sustainability-page-for-manufacturers/</loc>
@@ -1196,6 +1242,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/sustainability-page-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/sustainability-page-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/sustainability-page-for-manufacturers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-sustainability-page-for-manufacturers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/sustainability-page-for-manufacturers/</loc>
@@ -1205,6 +1252,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/sustainability-page-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/sustainability-page-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/sustainability-page-for-manufacturers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-sustainability-page-for-manufacturers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/</loc>
@@ -1214,6 +1262,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/trade-show-follow-up-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-trade-show-follow-up-for-manufacturers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/trade-show-follow-up-for-manufacturers/</loc>
@@ -1223,6 +1272,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/trade-show-follow-up-for-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-trade-show-follow-up-for-manufacturers.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/what-if-china-never-became-worlds-factory/</loc>
@@ -1232,6 +1282,10 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/what-if-china-never-became-worlds-factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/what-if-china-never-became-worlds-factory/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/what-if-china-never-became-worlds-factory/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/opt/wf-thumb-zh-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/opt/wf-shenzhen-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/opt/wf-containers-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/opt/wf-solar-prices-850.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/what-if-china-never-became-worlds-factory/</loc>
@@ -1241,6 +1295,10 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/what-if-china-never-became-worlds-factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/what-if-china-never-became-worlds-factory/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/what-if-china-never-became-worlds-factory/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/opt/wf-thumb-en-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/opt/wf-shenzhen-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/opt/wf-containers-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/opt/wf-solar-prices-850.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/what-is-an-oem-manufacturer/</loc>
@@ -1250,6 +1308,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/what-is-an-oem-manufacturer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/what-is-an-oem-manufacturer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/what-is-an-oem-manufacturer/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-what-is-an-oem-manufacturer.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/what-is-an-oem-manufacturer/</loc>
@@ -1259,6 +1318,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/what-is-an-oem-manufacturer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/what-is-an-oem-manufacturer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/what-is-an-oem-manufacturer/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-what-is-an-oem-manufacturer.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/insights/what-is-international-seo/</loc>
@@ -1268,6 +1328,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/what-is-international-seo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/what-is-international-seo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/what-is-international-seo/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-what-is-international-seo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/en/insights/what-is-international-seo/</loc>
@@ -1277,6 +1338,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/insights/what-is-international-seo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/insights/what-is-international-seo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/insights/what-is-international-seo/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/guides/insight-what-is-international-seo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://hurfi.com/locations/</loc>
@@ -2252,7 +2314,7 @@
   </url>
   <url>
     <loc>https://hurfi.com/projects/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/"/>
@@ -2261,7 +2323,7 @@
   </url>
   <url>
     <loc>https://hurfi.com/en/projects/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/"/>
@@ -2276,6 +2338,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/bwba/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/bwba/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/bwba/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/bwba/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/bwba/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/bwba/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/bwba/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/bwba/poster.webp</video:thumbnail_loc>
+      <video:title>BWBA 案例视频</video:title>
+      <video:description>为马尼拉线上商学院负责网站、获客和营销。</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/bwba.mp4</video:content_loc>
+      <video:duration>49</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/en/projects/bwba/</loc>
@@ -2285,6 +2359,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/bwba/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/bwba/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/bwba/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/bwba/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/bwba/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/bwba/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/bwba/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/bwba/poster.webp</video:thumbnail_loc>
+      <video:title>BWBA case study video</video:title>
+      <video:description>Website, lead generation and marketing for an online business academy in Manila.</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/bwba.mp4</video:content_loc>
+      <video:duration>49</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/projects/cendria-health/</loc>
@@ -2294,6 +2380,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/cendria-health/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/cendria-health/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/cendria-health/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/cendria-health/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/cendria-health/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/cendria-health/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/cendria-health/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/cendria-health/poster.webp</video:thumbnail_loc>
+      <video:title>Cendria Health 案例视频</video:title>
+      <video:description>为马尼拉私人健康会员机构负责网站、营销和技术工作。</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/cendria-health.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/en/projects/cendria-health/</loc>
@@ -2303,6 +2401,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/cendria-health/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/cendria-health/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/cendria-health/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/cendria-health/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/cendria-health/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/cendria-health/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/cendria-health/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/cendria-health/poster.webp</video:thumbnail_loc>
+      <video:title>Cendria Health case study video</video:title>
+      <video:description>Website, marketing and technical work for a private health membership in Manila.</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/cendria-health.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/projects/get-a-drip-manila/</loc>
@@ -2312,6 +2422,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/get-a-drip-manila/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/get-a-drip-manila/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/get-a-drip-manila/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/poster.webp</video:thumbnail_loc>
+      <video:title>Get A Drip Manila 案例视频</video:title>
+      <video:description>为马卡蒂健康诊所搭建含服务目录、咨询和在线付款的预约网站。</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/get-a-drip-manila.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/en/projects/get-a-drip-manila/</loc>
@@ -2321,6 +2443,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/get-a-drip-manila/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/get-a-drip-manila/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/get-a-drip-manila/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/get-a-drip-manila/poster.webp</video:thumbnail_loc>
+      <video:title>Get A Drip Manila case study video</video:title>
+      <video:description>A booking website with catalogue, consultations and online payment for a Makati clinic.</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/get-a-drip-manila.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/projects/ieye-magnet/</loc>
@@ -2330,6 +2464,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/ieye-magnet/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/ieye-magnet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/ieye-magnet/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/ieye-magnet/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/ieye-magnet/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/ieye-magnet/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/ieye-magnet/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/ieye-magnet/poster.webp</video:thumbnail_loc>
+      <video:title>iEye Magnet 案例视频</video:title>
+      <video:description>为美国街头服饰品牌搭建聚焦单品的 D2C 独立站。</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/ieye-magnet.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/en/projects/ieye-magnet/</loc>
@@ -2339,6 +2485,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/ieye-magnet/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/ieye-magnet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/ieye-magnet/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/ieye-magnet/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/ieye-magnet/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/ieye-magnet/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/ieye-magnet/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/ieye-magnet/poster.webp</video:thumbnail_loc>
+      <video:title>iEye Magnet case study video</video:title>
+      <video:description>A focused D2C store for a US streetwear label, built around one signature tee.</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/ieye-magnet.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/projects/rabby-slo/</loc>
@@ -2348,6 +2506,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/rabby-slo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/rabby-slo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/rabby-slo/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/rabby-slo/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/rabby-slo/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/rabby-slo/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/rabby-slo/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/rabby-slo/poster.webp</video:thumbnail_loc>
+      <video:title>Rabby Slo 案例视频</video:title>
+      <video:description>为贝宁音乐人搭建英法双语官网和粉丝互动自动化。</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/rabby-slo.mp4</video:content_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/en/projects/rabby-slo/</loc>
@@ -2357,6 +2527,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/rabby-slo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/rabby-slo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/rabby-slo/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/rabby-slo/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/rabby-slo/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/rabby-slo/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/rabby-slo/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/rabby-slo/poster.webp</video:thumbnail_loc>
+      <video:title>Rabby Slo case study video</video:title>
+      <video:description>A bilingual artist website with fan-engagement automations for a Beninese musician.</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/rabby-slo.mp4</video:content_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/projects/real-sign/</loc>
@@ -2366,6 +2548,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/real-sign/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/real-sign/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/real-sign/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/real-sign/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/real-sign/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/real-sign/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/real-sign/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/real-sign/poster.webp</video:thumbnail_loc>
+      <video:title>Real Sign 案例视频</video:title>
+      <video:description>为线上线下同时销售的男装品牌开发电商系统。</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/real-sign.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/en/projects/real-sign/</loc>
@@ -2375,6 +2569,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/real-sign/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/real-sign/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/real-sign/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/real-sign/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/real-sign/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/real-sign/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/real-sign/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/real-sign/poster.webp</video:thumbnail_loc>
+      <video:title>Real Sign case study video</video:title>
+      <video:description>E-commerce software for a panjabi and menswear brand with online and showroom sales.</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/real-sign.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/projects/squoobee/</loc>
@@ -2384,6 +2590,16 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/squoobee/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/squoobee/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/squoobee/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/squoobee/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/squoobee/og-1200.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/squoobee/poster.webp</video:thumbnail_loc>
+      <video:title>Squoobee 案例视频</video:title>
+      <video:description>为福建漳州捏捏玩具品牌搭建面向美国的独立站，并做日常社媒运营。</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/squoobee.mp4</video:content_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/en/projects/squoobee/</loc>
@@ -2393,6 +2609,16 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/squoobee/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/squoobee/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/squoobee/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/squoobee/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/squoobee/og-1200.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/squoobee/poster.webp</video:thumbnail_loc>
+      <video:title>Squoobee case study video</video:title>
+      <video:description>A US online store and daily social content for a squishy-toy brand from Zhangzhou, Fujian.</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/squoobee.mp4</video:content_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/projects/zaiax/</loc>
@@ -2402,6 +2628,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/zaiax/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/zaiax/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/zaiax/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/zaiax/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/zaiax/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/zaiax/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/zaiax/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/zaiax/poster.webp</video:thumbnail_loc>
+      <video:title>ZAIAX 案例视频</video:title>
+      <video:description>为孟加拉服装品牌提供网站维护、POS支持和技术系统管理。</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/zaiax.mp4</video:content_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/en/projects/zaiax/</loc>
@@ -2411,6 +2649,18 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hurfi.com/projects/zaiax/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/en/projects/zaiax/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/zaiax/"/>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/zaiax/cover-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/zaiax/og-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/zaiax/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://hurfi.com/assets/img/cases/zaiax/shot-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hurfi.com/assets/img/cases/zaiax/poster.webp</video:thumbnail_loc>
+      <video:title>ZAIAX case study video</video:title>
+      <video:description>Website maintenance, POS support and technical systems for a Bangladeshi fashion brand.</video:description>
+      <video:content_loc>https://hurfi.com/assets/videos/cases/zaiax.mp4</video:content_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-19T09:00:00+08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hurfi.com/refund-policy/</loc>

@@ -8,10 +8,22 @@ Case study · E-commerce · Bangladesh · In progress
 
 # Real Sign: building the e-commerce engine for a Bangladeshi menswear brand
 
+Result: E-commerce software for a panjabi and menswear brand with online and showroom sales.
+
 Real Sign sells panjabi, casualwear and attar online and in its showroom. We are building the software behind its store, from catalogue to cash-on-delivery orders.
 
 - E-commerce software
 - In progress
+
+## Watch the case study
+
+Case study video (about 50 seconds).
+
+Real Sign case study video
+
+## The website, top to bottom
+
+The full home page as it is live today. It scrolls by itself; click or drag it to look around.
 
 ## In short
 
@@ -55,8 +67,6 @@ Beyond panjabi it sells Supima cotton T-shirts, polos, trousers, denim, shoes an
 
 Real Sign sources products from Chinese suppliers, so supplier product data has to become a clear local retail catalogue.
 
-Real Sign brand guidelines.
-
 ## The challenge
 
 Three problems the project had to solve.
@@ -99,12 +109,6 @@ One way to name and organise products and variants, so sourced items become a co
 
 End-to-end tests on mobile and desktop: navigation, cart, cash-on-delivery orders, tracking and return links.
 
-## The work
-
-Screens from the live site and the brand system behind it.
-
-Case study video (about 50 seconds).
-
 ## Results
 
 Real Sign's own figures before this project (from its About page)
@@ -115,6 +119,24 @@ Real Sign's own figures before this project (from its About page)
 - Catalogue structure planned around how customers shop
 - Checkout, order tracking and returns scoped for the Bangladesh market
 The figures above are Real Sign's existing numbers, not results of Hurfi's work. We will add measured results after launch.
+
+## Brand palette
+
+Real Sign's logo and colours, from its brand guideline.
+
+- Maroon#6D1A24
+- Deep Maroon#4F1219
+- Soft Rose#E7C3C7
+- Ink Black#121212
+- Slate Text#1F2937
+- Line Grey#D4D4D4
+- Light Grey#F4F4F4
+- White#FFFFFF
+Real Sign brand guidelines.
+
+## The work
+
+Screens from the live site and the brand system behind it.
 
 ## What Chinese manufacturers can take from this
 

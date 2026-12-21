@@ -8,10 +8,22 @@ Case study · E-commerce · USA
 
 # Squoobee: taking a Fujian squishy-toy brand direct to US shoppers
 
+Result: 1,000+ orders through the store; Halloween 2026 was the best-selling period.
+
 A squishy-toy maker from Zhangzhou, Fujian wanted a retail brand American shoppers could buy from directly. We built the store and ran its Instagram and Facebook.
 
 - Online store
 - Social media
+
+## Watch the case study
+
+Case study video (about 50 seconds).
+
+Squoobee case study video
+
+## The website, top to bottom
+
+The full home page as it is live today. It scrolls by itself; click or drag it to look around.
 
 ## In short
 
@@ -55,8 +67,6 @@ The company already sold wholesale. It wanted a retail brand of its own, with th
 
 Timing helped. Circana reported triple-digit growth for US squishy toys in early 2026, and US squishy sales reached about $671 million by September 2026, roughly six times a year earlier.
 
-Squoobee brand guidelines.
-
 ## The challenge
 
 Three problems the project had to solve.
@@ -99,14 +109,6 @@ A custom-print form: customers upload art (PNG, JPG, PDF, AI, PSD) with every de
 
 Instagram and Facebook: 2 Reels a week and 3 posts a day, product and unboxing videos made with AI tools, plus seasonal pushes for Halloween and Christmas.
 
-## The work
-
-Screens from the live site and the brand system behind it.
-
-Case study video (about 50 seconds).
-
-### Seasonal social posts
-
 ## Results
 
 ### What was delivered
@@ -116,6 +118,28 @@ Case study video (about 50 seconds).
 - A US-ready trust layer: brand story, policies, shipping terms and WhatsApp support
 - An active Instagram and Facebook presence
 Order and view figures come from the store and the social accounts; the market figures are Circana's.
+
+## Brand palette
+
+Squoobee's logo and colours, from its brand guideline.
+
+- Squoobee Blue#5B4DFF
+- Honey Pop#FFC83D
+- Bubblegum#FF6FAE
+- Mint Bounce#66DCCB
+- Soft Cream#FFF8EC
+- Squoobee Ink#211D35
+Squoobee brand guidelines.
+
+## The work
+
+Screens from the live site and the brand system behind it.
+
+### Store banners
+
+### Seasonal social posts
+
+### Products
 
 ## What Chinese manufacturers can take from this
 

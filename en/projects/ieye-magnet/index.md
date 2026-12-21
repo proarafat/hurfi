@@ -8,10 +8,22 @@ Case study · E-commerce · USA
 
 # iEye Magnet: an identity-led US streetwear store built around one tee
 
+Result: A live store at ieyemagnet.com that moves a shopper from the brand idea to checkout in a few steps.
+
 A new US streetwear label wanted its first drop to carry the whole brand. We built a store where one black tee tells the story and sells itself.
 
 - Online store
 - Marketing
+
+## Watch the case study
+
+Case study video (about 50 seconds).
+
+iEye Magnet case study video
+
+## The website, top to bottom
+
+The full home page as it is live today. It scrolls by itself; click or drag it to look around.
 
 ## In short
 
@@ -49,8 +61,6 @@ A new US streetwear label wanted its first drop to carry the whole brand. We bui
 iEye Magnet (say "ai-mag-nuht") is a US streetwear label about self-worth and quiet confidence: value yourself, and attention follows.
 
 Its first release, the Definition Tee, is heavyweight cotton with three print placements: the definition on the chest, a small sleeve symbol and a large iMAG mark on the back.
-
-iEye Magnet brand guidelines.
 
 ## The challenge
 
@@ -94,12 +104,6 @@ US$7.99 for the first item and US$2 for each extra, 1–2 days processing, 3–4
 
 One clear story, one product and a direct buying path give every campaign the same destination.
 
-## The work
-
-Screens from the live site and the brand system behind it.
-
-Case study video (about 50 seconds).
-
 ## Results
 
 Store facts (not campaign results)
@@ -110,6 +114,22 @@ Store facts (not campaign results)
 - A product page with five sizes, full specs, a size chart and purchase controls
 - Brand story, graphic details, contact details and published shopping policies
 Sales, traffic and campaign figures were not supplied, so no performance improvement is claimed.
+
+## Brand palette
+
+iEye Magnet's logo and colours, from its brand guideline.
+
+- Jet Black#0A0A0A
+- Night#0D0B10
+- Graphite#202126
+- Pure White#FFFFFF
+- Silver Grey#999999
+- Paper Grey#E6E6E6
+iEye Magnet brand guidelines.
+
+## The work
+
+Screens from the live site and the brand system behind it.
 
 ## What Chinese manufacturers can take from this
 

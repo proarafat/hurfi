@@ -8,10 +8,22 @@ Case study · Music & entertainment · Benin
 
 # Rabby Slo: turning an artist website into a fan-engagement hub
 
+Result: rabbyslo.com is the artist's central home online, with a system ready for future releases.
+
 Rabby Slo is a Beninese singer-songwriter with fans at home and abroad. We built his bilingual website and the automations that keep fans connected after the first visit.
 
 - Website
 - Automation
+
+## Watch the case study
+
+Case study video (about 50 seconds).
+
+Rabby Slo case study video
+
+## The website, top to bottom
+
+The full home page as it is live today. It scrolls by itself; click or drag it to look around.
 
 ## In short
 
@@ -49,8 +61,6 @@ Rabby Slo is a Beninese singer-songwriter with fans at home and abroad. We built
 Rabby Slo, born Wilfrid Houwanou, is a Beninese singer-songwriter, performer and producer. His early songs include "Mawu Mawu", "FIFA" and "Ferme pas kokoko".
 
 After about 19 years in the United States, he returned to Benin in February 2023. His sound, AfroTchink, builds on Tchinkounmè rhythms; in 2023 he released "Bisou Bisou" featuring Teni.
-
-Rabby Slo brand guidelines.
 
 ## The challenge
 
@@ -94,12 +104,6 @@ Automations that keep in touch with interested fans beyond a first visit or one 
 
 The website is the stable reference point; automation supports what happens after a fan shows interest.
 
-## The work
-
-Screens from the live site and the brand system behind it.
-
-Case study video (about 50 seconds).
-
 ## Results
 
 ### What was delivered
@@ -108,6 +112,22 @@ Case study video (about 50 seconds).
 - A central online home built around "The Art of Becoming"
 - A fan-engagement automation system for ongoing communication
 No verified audience or automation figures were supplied, so this case focuses on the work delivered.
+
+## Brand palette
+
+Rabby Slo's logo and colours, from its brand guideline.
+
+- Black#000000
+- Yellow#FAF402
+- Red#D50000
+- Teal#0D5D50
+- Blush#F5B7B8
+- Neutral#F2F2F2
+Rabby Slo brand guidelines.
+
+## The work
+
+Screens from the live site and the brand system behind it.
 
 ## What Chinese manufacturers can take from this
 

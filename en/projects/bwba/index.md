@@ -8,11 +8,23 @@ Case study · Online education · Philippines
 
 # BWBA: a digital foundation for an online business academy
 
+Result: A live academy site at bwba.online with three clearly presented programs and a working lead path.
+
 The Beauty & Wellness Business Academy teaches business, not beauty treatments. We built the site and marketing that make that clear and lead visitors to the right program.
 
 - Website
 - Lead generation
 - Marketing
+
+## Watch the case study
+
+Case study video (about 50 seconds).
+
+BWBA case study video
+
+## The website, top to bottom
+
+The full home page as it is live today. It scrolls by itself; click or drag it to look around.
 
 ## In short
 
@@ -50,8 +62,6 @@ The Beauty & Wellness Business Academy teaches business, not beauty treatments. 
 BWBA is an online business school based in Manila. Despite its name, it does not teach beauty treatments: it uses the beauty and wellness industry as the setting for learning entrepreneurship, marketing, sales and growth.
 
 Students follow a set path: a free four-week introduction, a six-week Starter Program and an advanced Builder Program, full-time or part-time. BWBA reports students in 12+ countries.
-
-BWBA brand guidelines.
 
 ## The challenge
 
@@ -95,12 +105,6 @@ Paid programs link to Stripe checkout, so a visitor can move from interest to en
 
 Founder profile, mission, FAQ, clear prices, terms, privacy policy and WhatsApp access.
 
-## The work
-
-Screens from the live site and the brand system behind it.
-
-Case study video (about 50 seconds).
-
 ## Results
 
 ### What was delivered
@@ -111,6 +115,24 @@ Case study video (about 50 seconds).
 - Free-training sign-up, strategy-call and WhatsApp options
 - Stripe checkout for paid programs
 Verified traffic, lead and enrolment figures were not available for publication, so no growth is claimed.
+
+## Brand palette
+
+BWBA's logo and colours, from its brand guideline.
+
+- Deep Charcoal#1A1A1A
+- Soft Ivory#F5F3EF
+- Muted Gold#C6A96B
+- Deep Sage Green#5F6F64
+- Warm Nude#D8C3A5
+- Forest Green#12301E
+- Button Gold#CC9C42
+- Cream#FAF7EE
+BWBA brand guidelines.
+
+## The work
+
+Screens from the live site and the brand system behind it.
 
 ## What Chinese manufacturers can take from this
 
