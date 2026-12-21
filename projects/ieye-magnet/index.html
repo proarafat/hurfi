@@ -927,7 +927,7 @@ body .about-hero.hx-hero.sc-hero.cs-hero h1{font-size: clamp(2rem, 3.6vw, 3.1rem
 .cx-vbar{display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0 0 0.75rem;}
 .cx-vtitle{margin: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 1rem; font-weight: 700; color: #f4f7fb;}
 .cx-vmodal::backdrop{background: rgba(3, 6, 12, 0.88); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);}
-.cx-vmodal[open]{animation: cx-vin 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);}
+.cx-vmodal[open]{animation: cx-vin 0.18s cubic-bezier(0.2, 0.7, 0.2, 1); animation-play-state: running !important;}
 .cx-vmodal .cx-player{margin: 0; max-width: none;}
 .cx-vclose{flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 50%; background: rgba(255, 255, 255, 0.08); color: #fff; font: 400 1.6rem/1 system-ui, sans-serif; cursor: pointer;}
@@ -944,7 +944,7 @@ body .about-hero.hx-hero.sc-hero.cs-hero h1{font-size: clamp(2rem, 3.6vw, 3.1rem
   <link rel="preload" href="/assets/css/style.css?v=5c53cb0354" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/style.css?v=5c53cb0354"></noscript>
   <link rel="preload" href="/assets/css/site-shared.css?v=ad789dea3e" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/site-shared.css?v=ad789dea3e"></noscript>
   <link rel="preload" href="/assets/css/hurfi-pages.css?v=b947f882bd" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/hurfi-pages.css?v=b947f882bd"></noscript>
-  <link rel="preload" href="/assets/css/case-study.css?v=be2334d754" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/case-study.css?v=be2334d754"></noscript>
+  <link rel="preload" href="/assets/css/case-study.css?v=40ee4eb412" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/case-study.css?v=40ee4eb412"></noscript>
   <meta name="theme-color" content="#07090d">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/assets/img/hurfi-icon.svg" type="image/svg+xml">
@@ -1013,7 +1013,7 @@ body .about-hero.hx-hero.sc-hero.cs-hero h1{font-size: clamp(2rem, 3.6vw, 3.1rem
       <dialog class="cx-vmodal" aria-labelledby="cx-video-h">
         <div class="cx-vbar"><p class="cx-vtitle">iEye Magnet 案例视频</p><button class="cx-vclose" type="button" data-vclose aria-label="关闭视频">×</button></div>
         <div class="cx-player" data-player tabindex="-1">
-          <video controls preload="none" playsinline width="1280" height="720" aria-label="iEye Magnet 案例视频"><source src="/assets/videos/cases/ieye-magnet-1080.webm" type="video/webm" media="(min-width: 900px)"><source src="/assets/videos/cases/ieye-magnet-1080.mp4" type="video/mp4" media="(min-width: 900px)"><source src="/assets/videos/cases/ieye-magnet-720.webm" type="video/webm"><source src="/assets/videos/cases/ieye-magnet.mp4" type="video/mp4"></video>
+          <video controls preload="none" playsinline width="1280" height="720" aria-label="iEye Magnet 案例视频"><source src="/assets/videos/cases/ieye-magnet-1080.webm" type="video/webm" media="(min-width: 1500px), (min-width: 900px) and (min-resolution: 1.5dppx)"><source src="/assets/videos/cases/ieye-magnet-1080.mp4" type="video/mp4" media="(min-width: 1500px), (min-width: 900px) and (min-resolution: 1.5dppx)"><source src="/assets/videos/cases/ieye-magnet-720.webm" type="video/webm"><source src="/assets/videos/cases/ieye-magnet.mp4" type="video/mp4"></video>
           <div class="cx-poster"><picture><source type="image/avif" srcset="/assets/img/cases/ieye-magnet/thumb-640.avif 640w, /assets/img/cases/ieye-magnet/thumb-1280.avif 1280w" sizes="(max-width: 960px) 100vw, 960px"><img src="/assets/img/cases/ieye-magnet/thumb-1280.webp" srcset="/assets/img/cases/ieye-magnet/thumb-640.webp 640w, /assets/img/cases/ieye-magnet/thumb-1280.webp 1280w" sizes="(max-width: 960px) 100vw, 960px" width="1280" height="720" alt="iEye Magnet 案例视频" loading="lazy" decoding="async"></picture></div>
           <button class="cx-play" type="button" aria-label="播放 iEye Magnet 案例视频"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg></button>
         </div>
@@ -1389,7 +1389,7 @@ body .about-hero.hx-hero.sc-hero.cs-hero h1{font-size: clamp(2rem, 3.6vw, 3.1rem
 })();
 </script>
 <script src="/assets/js/site.js?v=315ff4f019" defer></script>
-  <script src="/assets/js/case-study.js?v=bbc531644d" defer></script>
+  <script src="/assets/js/case-study.js?v=6ef727edf9" defer></script>
 <script>
   (function () {
     var key = "hurfi-en-bar-closed";

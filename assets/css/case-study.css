@@ -200,7 +200,7 @@
   border: 3px solid rgba(255, 255, 255, 0.25); border-top-color: var(--cx-a); animation: cx-spin 0.8s linear infinite;}
 @keyframes cx-spin{ to { transform: rotate(360deg); } }
 .cx-vmodal::backdrop{background: rgba(3, 6, 12, 0.88); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);}
-.cx-vmodal[open]{animation: cx-vin 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);}
+.cx-vmodal[open]{animation: cx-vin 0.18s cubic-bezier(0.2, 0.7, 0.2, 1); animation-play-state: running !important;}
 @keyframes cx-vin{ from { opacity: 0; transform: scale(0.96); } }
 .cx-vmodal .cx-player{margin: 0; max-width: none;}
 .cx-vclose{flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid rgba(255, 255, 255, 0.25);
