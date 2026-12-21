@@ -15,7 +15,6 @@
     function load() {
       if (done) return; done = true;
       ev.forEach(function (e) { removeEventListener(e, load, opt); });
-      dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" }); add("https://www.googletagmanager.com/gtm.js?id=GTM-TCWX44KL");
       gtag("js", new Date()); gtag("config", "G-T8MMZH7KBP"); add("https://www.googletagmanager.com/gtag/js?id=G-T8MMZH7KBP");
       window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); }; add("https://www.clarity.ms/tag/yz67hx1ht5");
     }
