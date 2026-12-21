@@ -605,6 +605,8 @@ function transform(html, url, L, enHtml, zhHtml) {
   h = h.replace(/[ \t]*<link[^>]*fonts\.(googleapis|gstatic)\.com[^>]*>\n?/g, "").replace(/[ \t]*<noscript>\s*<\/noscript>\n?/g, "");
   h = h.replace(/(<link rel="stylesheet" href="\/assets\/css\/style\.css\?v=[^"]+">)/, `${FONTS_CSS}\n  $1\n  ${SHARED_CSS}`);
   if (!h.includes("fonts.css")) h = h.replace("</head>", `  ${FONTS_CSS}\n  ${SHARED_CSS}\n</head>`);
+  // /favicon.ico (16/32/48 px) next to the SVG icon: Google's crawler and older browsers ask for it (it used to 404)
+  if (!h.includes('href="/favicon.ico"')) h = h.replace(/([ \t]*)(<link rel="icon" href="\/assets\/img\/hurfi-icon\.svg")/, '$1<link rel="icon" href="/favicon.ico" sizes="48x48">\n$1$2');
   // canonical + hreflang
   h = h.replace(/[ \t]*<!-- hurfi:gen:hreflang:(start|end) -->\n/g, "").replace(/[ \t]*<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n/g, "");
   const alts = hasZh && !noindex
