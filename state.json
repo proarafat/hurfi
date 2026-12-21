@@ -633,13 +633,13 @@
    "source": "github-actions"
   },
   "https://hurfi.com/services/digital-marketing/": {
-   "hash": "f34416778effe92fc88748b75cfb900973fbd185",
-   "at": "2026-12-08",
+   "hash": "41eaa9b5ea2491e4c49af0dd8d6bc2e17ab4f3c9",
+   "at": "2026-12-21",
    "source": "github-actions"
   },
   "https://hurfi.com/services/seo/": {
-   "hash": "8841db702904c259e3e3abce98cfada70bb19ef0",
-   "at": "2026-12-08",
+   "hash": "ddf745d8a7ec1db3089c561f6ceaaf7e00d2778b",
+   "at": "2026-12-21",
    "source": "github-actions"
   },
   "https://hurfi.com/services/social-media-management/": {
@@ -681,59 +681,49 @@
    "hash": "8ff74739e0c3ccaa0af3839fa82dcc7c81cbd4fd",
    "at": "2026-12-20",
    "source": "github-actions"
+  },
+  "https://hurfi.com/projects/bwba/": {
+   "hash": "2da1b7fe8514f531e19ec89e277957980b1168c4",
+   "at": "2026-12-21",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/projects/cendria-health/": {
+   "hash": "f2b985c1ac454cf4a3fc8d55a4bd387b471b343e",
+   "at": "2026-12-21",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/projects/get-a-drip-manila/": {
+   "hash": "9369260c25c02c5b7193ead605bfbcf89e4a510d",
+   "at": "2026-12-21",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/projects/ieye-magnet/": {
+   "hash": "021f5ff6227402a6462b8cf9c800f20e56f87d7a",
+   "at": "2026-12-21",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/projects/rabby-slo/": {
+   "hash": "6cdce41e69852efb93ac475216d2dc08f65ad3eb",
+   "at": "2026-12-21",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/projects/real-sign/": {
+   "hash": "a0b8b401dfa22c31fb0335a012dea475dedd6b1e",
+   "at": "2026-12-21",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/projects/squoobee/": {
+   "hash": "dc5b927317a562d829658b54db8faadeea0a0039",
+   "at": "2026-12-21",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/projects/zaiax/": {
+   "hash": "7ce0fba95a636504924a230c6ee174961310f8fe",
+   "at": "2026-12-21",
+   "source": "github-actions"
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/projects/bwba/",
-   "reason": "new",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/projects/cendria-health/",
-   "reason": "new",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/projects/get-a-drip-manila/",
-   "reason": "new",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/projects/ieye-magnet/",
-   "reason": "new",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/projects/rabby-slo/",
-   "reason": "new",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/projects/real-sign/",
-   "reason": "new",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/projects/squoobee/",
-   "reason": "new",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/projects/zaiax/",
-   "reason": "new",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/services/digital-marketing/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/services/seo/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
   {
    "url": "https://hurfi.com/services/social-media-management/",
    "reason": "changed",
@@ -1381,8 +1371,8 @@
   }
  ],
  "rejected": {},
- "dailyQuota": 9,
- "quotaUsedUpOn": "2026-12-20",
+ "dailyQuota": 10,
+ "quotaUsedUpOn": "2026-12-21",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1623,17 +1613,27 @@
    "remain": 0,
    "stillQueued": 139,
    "calls": 3
+  },
+  {
+   "date": "2026-12-21",
+   "queued": 139,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 129,
+   "calls": 2
   }
  ],
  "lastRun": {
-  "at": "2026-12-20T06:42:28.559Z",
-  "date": "2026-12-20",
-  "queued": 148,
-  "posted": 9,
-  "accepted": 9,
+  "at": "2026-12-21T07:27:08.621Z",
+  "date": "2026-12-21",
+  "queued": 139,
+  "posted": 10,
+  "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 139,
-  "calls": 3
+  "stillQueued": 129,
+  "calls": 2
  }
 }
