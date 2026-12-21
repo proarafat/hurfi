@@ -195,7 +195,9 @@ const CASE_HUB = {
 };
 function caseHub(L) {
   const k = L.key;
-  const card = (c) => `<li class="cs-card"><a href="${hrefOf(`/projects/${c.slug}/`, L)}"><img src="/assets/img/cases/${c.slug}/cover-640.webp" width="640" height="360" alt="${E(c[k].h1)}" loading="lazy" decoding="async"><span class="cs-card-body"><span class="cs-card-kicker">${E(c[k].tags.join(" · "))}</span><strong>${E(c.name)}</strong><span>${E(c[k].card)}</span></span></a></li>`;
+  // the cover plays a 6 s muted preview while the pointer is over the card (assets/js/case-study.js; files from the case asset script)
+  const prev = (c) => fs.existsSync(path.join(ROOT, `assets/videos/cases/preview/${c.slug}.mp4`)) ? ` data-preview="/assets/videos/cases/preview/${c.slug}"` : "";
+  const card = (c) => `<li class="cs-card"><a href="${hrefOf(`/projects/${c.slug}/`, L)}"><span class="cx-card-media"${prev(c)}><img src="/assets/img/cases/${c.slug}/cover-640.webp" width="640" height="360" alt="${E(c[k].h1)}" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">${E(c[k].tags.join(" · "))}</span><strong>${E(c.name)}</strong><span>${E(c[k].card)}</span></span></a></li>`;
   return `    <section class="brief cs-hub" aria-labelledby="cs-hub-title">
       <p class="hx-case-kicker">${E(T(CASE_HUB.kicker, L))}</p>
       <h2 id="cs-hub-title">${E(T(CASE_HUB.title, L))}</h2>
@@ -637,7 +639,10 @@ function transform(html, url, L, enHtml, zhHtml) {
     if (zTitle && !noindex) h = h.replace("</head>", baiduTime(h, selfUrl, zTitle) + "</head>");
   }
 
+  // /projects/: the case cards use the case-study styles and script (hover previews)
+  if (url === "/projects/" && !h.includes("case-study.css")) h = h.replace("</head>", '  <link rel="stylesheet" href="/assets/css/case-study.css?v=1">\n</head>');
   let b = bodyPart;
+  if (url === "/projects/" && !b.includes("case-study.js")) b = b.replace(/<\/body>/, '  <script src="/assets/js/case-study.js?v=1" defer></script>\n</body>');
   // links
   b = b.replace(/(\shref=")([^"]+)(")/g, (m, a, u, z) => a + (u.startsWith(SITE) || u.startsWith("/") ? mapUrl(u, L) : u) + z);
   // header: 中文 / EN links that keep the visitor on the same page
@@ -780,7 +785,24 @@ for (const f of fs.readdirSync(ROOT)) {
     const g = (t) => (m[2].match(new RegExp(`<${t}>([^<]+)</${t}>`)) || [])[1];
     old[m[1]] = { lastmod: g("lastmod"), changefreq: g("changefreq"), priority: g("priority") };
   }
-  let xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n';
+  let xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n';
+  // image and video entries, taken from a page's own JSON-LD (Article / WebPage images, VideoObject)
+  const X = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const media = (html) => {
+    let o = "";
+    const imgs = new Set();
+    for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      let j; try { j = JSON.parse(m[1]); } catch { continue; }
+      for (const n of j["@graph"] || [j]) {
+        if (/^(Article|WebPage)$/.test(n["@type"])) for (const i of [].concat(n.image || [])) if (typeof i === "string" && !/\.svg$/.test(i)) imgs.add(i);
+        if (n["@type"] === "VideoObject" && n.contentUrl) {
+          const th = [].concat(n.thumbnailUrl)[0], sec = /^PT(?:(\d+)M)?(\d+)S$/.exec(n.duration || "");
+          o += `    <video:video>\n      <video:thumbnail_loc>${X(th)}</video:thumbnail_loc>\n      <video:title>${X(n.name)}</video:title>\n      <video:description>${X(n.description || n.name)}</video:description>\n      <video:content_loc>${X(n.contentUrl)}</video:content_loc>\n${sec ? `      <video:duration>${(+(sec[1] || 0)) * 60 + +sec[2]}</video:duration>\n` : ""}      <video:publication_date>${X(n.uploadDate)}</video:publication_date>\n    </video:video>\n`;
+        }
+      }
+    }
+    return [...imgs].map((i) => `    <image:image><image:loc>${X(i)}</image:loc></image:image>\n`).join("") + o;
+  };
   // sitemap-zh.xml: the Chinese pages only (for Baidu; declared in robots.txt next to sitemap.xml)
   let zhXml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
   const today = new Date().toISOString().slice(0, 10);
@@ -792,10 +814,10 @@ for (const f of fs.readdirSync(ROOT)) {
     const zmeta = { ...meta, lastmod: [meta.lastmod, zold.lastmod].filter(Boolean).sort().pop() };
     const hasZh = HAS_ZH.has(url);
     const alt = hasZh ? `    <xhtml:link rel="alternate" hreflang="zh-CN" href="${SITE}${url}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${SITE}/en${url}"/>\n    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${url}"/>\n` : "";
-    const entry = (loc, m) => `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${m.lastmod || today}</lastmod>\n    <changefreq>${m.changefreq || "monthly"}</changefreq>\n    <priority>${m.priority || "0.6"}</priority>\n${alt}  </url>\n`;
-    if (hasZh) xml += entry(SITE + url, zmeta);
+    const entry = (loc, m, extra = "") => `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${m.lastmod || today}</lastmod>\n    <changefreq>${m.changefreq || "monthly"}</changefreq>\n    <priority>${m.priority || "0.6"}</priority>\n${alt}${extra}  </url>\n`;
+    if (hasZh) xml += entry(SITE + url, zmeta, media(rd(fileOf(url, ZH))));
     if (hasZh) zhXml += `  <url>\n    <loc>${SITE}${url}</loc>\n    <lastmod>${zmeta.lastmod || today}</lastmod>\n    <changefreq>${zmeta.changefreq || "monthly"}</changefreq>\n    <priority>${zmeta.priority || "0.6"}</priority>\n  </url>\n`;
-    xml += entry(SITE + "/en" + url, meta);
+    xml += entry(SITE + "/en" + url, meta, media(src));
   }
   out("sitemap.xml", xml + "</urlset>\n");
   out("sitemap-zh.xml", zhXml + "</urlset>\n");

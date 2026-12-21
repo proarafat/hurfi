@@ -1,0 +1,1342 @@
+{
+ "ieye-magnet": {
+  "logo": [
+   516,
+   160
+  ],
+  "logoSrc": "logo.webp",
+  "page": [
+   [
+    800,
+    1851
+   ],
+   [
+    1280,
+    2961
+   ]
+  ],
+  "pageSrc": "ieyemagnet-full page screnshort.png",
+  "mobile": [
+   [
+    390,
+    2532
+   ],
+   [
+    780,
+    5064
+   ]
+  ],
+  "gallery": [
+   {
+    "base": "g-shop",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "shop",
+    "zh": "商店页"
+   },
+   {
+    "base": "g-product-ieye-magnet-definition-tee",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "product page",
+    "zh": "商品详情页"
+   },
+   {
+    "base": "g-about-us",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "about page",
+    "zh": "关于我们页"
+   },
+   {
+    "base": "g-contact-us",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "contact page",
+    "zh": "联系页"
+   }
+  ],
+  "thumb": [
+   [
+    640,
+    360
+   ],
+   [
+    1280,
+    720
+   ]
+  ],
+  "brand": [
+   [
+    800,
+    718
+   ],
+   [
+    1600,
+    1436
+   ]
+  ],
+  "videoSeconds": 50,
+  "video": {
+   "ieye-magnet-1080.mp4": 3699072,
+   "ieye-magnet-1080.webm": 5306052,
+   "ieye-magnet-720.webm": 2938278
+  }
+ },
+ "real-sign": {
+  "logo": [
+   640,
+   114
+  ],
+  "logoSrc": "realsign-logo-2026.webp",
+  "page": [
+   [
+    800,
+    3350
+   ],
+   [
+    1280,
+    5361
+   ]
+  ],
+  "pageSrc": "realsignbd screenshort.png",
+  "mobile": [
+   [
+    390,
+    2532
+   ],
+   [
+    780,
+    5064
+   ]
+  ],
+  "gallery": [
+   {
+    "base": "g-products-panjabi",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "panjabi collection",
+    "zh": "旁遮普长衫系列"
+   },
+   {
+    "base": "g-product-kashmiri-cotton-310",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "product page",
+    "zh": "商品详情页"
+   },
+   {
+    "base": "g-products-attar",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "attar collection",
+    "zh": "香油系列"
+   },
+   {
+    "base": "g-showrooms",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "showrooms page",
+    "zh": "门店页"
+   },
+   {
+    "base": "g-about",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "about page",
+    "zh": "关于我们页"
+   },
+   {
+    "base": "g-contact",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "contact page",
+    "zh": "联系页"
+   },
+   {
+    "base": "g-track-order",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "order tracking page",
+    "zh": "订单查询页"
+   }
+  ],
+  "thumb": [
+   [
+    640,
+    360
+   ],
+   [
+    1280,
+    720
+   ]
+  ],
+  "brand": [
+   [
+    800,
+    608
+   ],
+   [
+    1600,
+    1215
+   ]
+  ],
+  "videoSeconds": 50,
+  "video": {
+   "real-sign-1080.mp4": 5956158,
+   "real-sign-1080.webm": 6117804,
+   "real-sign-720.webm": 3585013
+  }
+ },
+ "cendria-health": {
+  "logo": [
+   489,
+   160
+  ],
+  "logoSrc": "cendria-health-logo.webp",
+  "page": [
+   [
+    800,
+    8932
+   ],
+   [
+    1280,
+    14291
+   ]
+  ],
+  "pageSrc": "cendria-health fullpage screenshort.png",
+  "mobile": [
+   [
+    390,
+    2532
+   ],
+   [
+    780,
+    5064
+   ]
+  ],
+  "gallery": [
+   {
+    "base": "g-approch",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "approach page",
+    "zh": "理念页"
+   },
+   {
+    "base": "g-programmes",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "programmes page",
+    "zh": "项目页"
+   },
+   {
+    "base": "g-manila",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "Manila clinic page",
+    "zh": "马尼拉诊所页"
+   },
+   {
+    "base": "g-about",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "about page",
+    "zh": "关于我们页"
+   },
+   {
+    "base": "g-apply",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "application page",
+    "zh": "申请页"
+   },
+   {
+    "base": "g-contact",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "contact page",
+    "zh": "联系页"
+   }
+  ],
+  "thumb": [
+   [
+    640,
+    360
+   ],
+   [
+    1280,
+    720
+   ]
+  ],
+  "brand": [
+   [
+    800,
+    608
+   ],
+   [
+    1600,
+    1215
+   ]
+  ],
+  "videoSeconds": 50,
+  "video": {
+   "cendria-health-1080.mp4": 6905691,
+   "cendria-health-1080.webm": 6046253,
+   "cendria-health-720.webm": 3604210
+  }
+ },
+ "get-a-drip-manila": {
+  "logo": [
+   640,
+   119
+  ],
+  "logoSrc": "getadrip-brand-guideline.png (Get-A-Drip Manila lockup)",
+  "page": [
+   [
+    800,
+    2192
+   ],
+   [
+    1280,
+    3508
+   ]
+  ],
+  "pageSrc": "getadripmanila- full page screeenshort.png",
+  "mobile": [
+   [
+    390,
+    2532
+   ],
+   [
+    780,
+    5064
+   ]
+  ],
+  "gallery": [
+   {
+    "base": "g-health-goals",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "health goals page",
+    "zh": "健康目标页"
+   },
+   {
+    "base": "g-prp-treatments",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "PRP treatments page",
+    "zh": "PRP 疗程页"
+   },
+   {
+    "base": "g-stem-cell",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "stem cell page",
+    "zh": "干细胞疗程页"
+   },
+   {
+    "base": "g-gift-vouchers",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "gift vouchers page",
+    "zh": "礼品券页"
+   },
+   {
+    "base": "g-booking-find",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "booking page",
+    "zh": "预约页"
+   }
+  ],
+  "thumb": [
+   [
+    640,
+    360
+   ],
+   [
+    1280,
+    720
+   ]
+  ],
+  "brand": [
+   [
+    800,
+    718
+   ],
+   [
+    1600,
+    1436
+   ]
+  ],
+  "videoSeconds": 50,
+  "video": {
+   "get-a-drip-manila-1080.mp4": 4304618,
+   "get-a-drip-manila-1080.webm": 5108903,
+   "get-a-drip-manila-720.webm": 3053561
+  }
+ },
+ "bwba": {
+  "logo": [
+   156,
+   160
+  ],
+  "logoSrc": "BWBA logo.jpg",
+  "page": [
+   [
+    800,
+    5610
+   ],
+   [
+    1280,
+    8975
+   ]
+  ],
+  "pageSrc": "bwba full page screenshort.png",
+  "mobile": [
+   [
+    390,
+    2532
+   ],
+   [
+    780,
+    5064
+   ]
+  ],
+  "gallery": [
+   {
+    "base": "g-wp-form",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "enquiry form",
+    "zh": "咨询表单"
+   },
+   {
+    "base": "g-starter",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "starter programme page",
+    "zh": "入门课程页"
+   },
+   {
+    "base": "g-builder",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "business builder page",
+    "zh": "创业课程页"
+   }
+  ],
+  "thumb": [
+   [
+    640,
+    360
+   ],
+   [
+    1280,
+    720
+   ]
+  ],
+  "brand": [
+   [
+    800,
+    608
+   ],
+   [
+    1600,
+    1215
+   ]
+  ],
+  "videoSeconds": 49,
+  "video": {
+   "bwba-1080.mp4": 4065273,
+   "bwba-1080.webm": 4670171,
+   "bwba-720.webm": 2849380
+  }
+ },
+ "rabby-slo": {
+  "logo": [
+   480,
+   160
+  ],
+  "logoSrc": "rabyslo-main-logo.webp",
+  "page": [
+   [
+    800,
+    1158
+   ],
+   [
+    1280,
+    1852
+   ]
+  ],
+  "pageSrc": "rabbyslo- screenshort.png",
+  "mobile": [
+   [
+    390,
+    2532
+   ],
+   [
+    780,
+    5064
+   ]
+  ],
+  "gallery": [
+   {
+    "base": "g-listen",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "listen page",
+    "zh": "收听页"
+   },
+   {
+    "base": "g-moments",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "moments page",
+    "zh": "精彩瞬间页"
+   },
+   {
+    "base": "g-chapter-one",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "Chapter One page",
+    "zh": "第一章页"
+   },
+   {
+    "base": "g-inside",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "inside page",
+    "zh": "幕后页"
+   },
+   {
+    "base": "g-process",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "process page",
+    "zh": "创作过程页"
+   },
+   {
+    "base": "g-behind-the-story",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "behind the story page",
+    "zh": "故事背后页"
+   },
+   {
+    "base": "g-archive",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "archive page",
+    "zh": "作品档案页"
+   },
+   {
+    "base": "g-documentaire",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "documentary page",
+    "zh": "纪录片页"
+   }
+  ],
+  "thumb": [
+   [
+    640,
+    360
+   ],
+   [
+    1280,
+    720
+   ]
+  ],
+  "brand": [
+   [
+    800,
+    608
+   ],
+   [
+    1600,
+    1215
+   ]
+  ],
+  "videoSeconds": 48,
+  "video": {
+   "rabby-slo-1080.mp4": 6240960,
+   "rabby-slo-1080.webm": 5750259,
+   "rabby-slo-720.webm": 3544144
+  }
+ },
+ "zaiax": {
+  "logo": [
+   149,
+   160
+  ],
+  "logoSrc": "zaiax logo.jpg",
+  "page": [
+   [
+    800,
+    6701
+   ],
+   [
+    1280,
+    10721
+   ]
+  ],
+  "pageSrc": "zaiax fullpage screenshort.png",
+  "mobile": [
+   [
+    390,
+    2532
+   ],
+   [
+    780,
+    5064
+   ]
+  ],
+  "gallery": [
+   {
+    "base": "g-polo-shirt",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "polo shirt",
+    "zh": "polo shirt"
+   },
+   {
+    "base": "g-winter",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "winter",
+    "zh": "winter"
+   },
+   {
+    "base": "g-trouser",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "trouser",
+    "zh": "trouser"
+   },
+   {
+    "base": "g-product-olive-trouser",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "product olive trouser",
+    "zh": "product olive trouser"
+   },
+   {
+    "base": "g-elite",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "elite",
+    "zh": "elite"
+   },
+   {
+    "base": "g-contact",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "contact page",
+    "zh": "联系页"
+   },
+   {
+    "base": "g-about-us",
+    "sizes": [
+     [
+      360,
+      779
+     ],
+     [
+      720,
+      1558
+     ]
+    ],
+    "kind": "phone",
+    "en": "about page",
+    "zh": "关于我们页"
+   }
+  ],
+  "thumb": [
+   [
+    640,
+    360
+   ],
+   [
+    1280,
+    720
+   ]
+  ],
+  "brand": [
+   [
+    800,
+    613
+   ],
+   [
+    1600,
+    1227
+   ]
+  ],
+  "videoSeconds": 48,
+  "video": {
+   "zaiax-1080.mp4": 6668180,
+   "zaiax-1080.webm": 5965921,
+   "zaiax-720.webm": 3605313
+  }
+ },
+ "squoobee": {
+  "logo": [
+   213,
+   160
+  ],
+  "logoSrc": "logo with fab icon for white bg.png",
+  "page": [
+   [
+    800,
+    5762
+   ],
+   [
+    1280,
+    9219
+   ]
+  ],
+  "pageSrc": "squoobee-full-page.png",
+  "gallery": [
+   {
+    "base": "x-cute-christmas-limited-offer-banner",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      960,
+      960
+     ]
+    ],
+    "kind": "image",
+    "src": "Cute Christmas Limited Offer Banner.png"
+   },
+   {
+    "base": "x-festive-christmas-squishy-toy-collection",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      960,
+      960
+     ]
+    ],
+    "kind": "image",
+    "src": "Festive Christmas Squishy Toy Collection.png"
+   },
+   {
+    "base": "x-festive-christmas-squishy-toy-sale",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      960,
+      960
+     ]
+    ],
+    "kind": "image",
+    "src": "Festive Christmas Squishy Toy Sale.png"
+   },
+   {
+    "base": "x-festive-squoobee-holiday-display",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      960,
+      960
+     ]
+    ],
+    "kind": "image",
+    "src": "Festive Squoobee Holiday Display.png"
+   },
+   {
+    "base": "x-rainbow-dumpling-squishy-plush",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      500,
+      500
+     ]
+    ],
+    "kind": "image",
+    "src": "Rainbow-Dumpling-Squishy-Plush.png"
+   },
+   {
+    "base": "x-raw-potato",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      500,
+      500
+     ]
+    ],
+    "kind": "image",
+    "src": "Raw-Potato.jpg"
+   },
+   {
+    "base": "x-squobee-holiday-gift-promo",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      960,
+      960
+     ]
+    ],
+    "kind": "image",
+    "src": "Squobee Holiday Gift Promo.png"
+   },
+   {
+    "base": "x-squoobee-christmas-snack-wonderland",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      960,
+      960
+     ]
+    ],
+    "kind": "image",
+    "src": "Squoobee Christmas Snack Wonderland.png"
+   },
+   {
+    "base": "x-squoobee-christmas-toy-sale",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      960,
+      960
+     ]
+    ],
+    "kind": "image",
+    "src": "Squoobee Christmas Toy Sale.png"
+   },
+   {
+    "base": "x-squoobee-holiday-hot-products",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      960,
+      960
+     ]
+    ],
+    "kind": "image",
+    "src": "Squoobee Holiday Hot Products.png"
+   },
+   {
+    "base": "x-squoobee-limited-offer-plush-banner",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      960,
+      960
+     ]
+    ],
+    "kind": "image",
+    "src": "Squoobee Limited Offer Plush Banner.png"
+   },
+   {
+    "base": "x-lemonate",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      500,
+      500
+     ]
+    ],
+    "kind": "image",
+    "src": "lemonate.png"
+   },
+   {
+    "base": "x-product-8",
+    "sizes": [
+     [
+      480,
+      480
+     ],
+     [
+      500,
+      500
+     ]
+    ],
+    "kind": "image",
+    "src": "product-8.png"
+   },
+   {
+    "base": "x-web-banner-1",
+    "sizes": [
+     [
+      480,
+      200
+     ],
+     [
+      960,
+      400
+     ]
+    ],
+    "kind": "image",
+    "src": "web-banner-1.webp"
+   },
+   {
+    "base": "x-web-banner-2",
+    "sizes": [
+     [
+      480,
+      200
+     ],
+     [
+      960,
+      400
+     ]
+    ],
+    "kind": "image",
+    "src": "web-banner-2.webp"
+   },
+   {
+    "base": "x-web-banner-3",
+    "sizes": [
+     [
+      480,
+      230
+     ],
+     [
+      960,
+      461
+     ]
+    ],
+    "kind": "image",
+    "src": "web-banner-3.png"
+   }
+  ],
+  "thumb": [
+   [
+    640,
+    360
+   ],
+   [
+    1280,
+    720
+   ]
+  ],
+  "brand": [
+   [
+    800,
+    600
+   ],
+   [
+    1448,
+    1086
+   ]
+  ],
+  "videoSeconds": 52,
+  "video": {
+   "squoobee-1080.mp4": 7529669,
+   "squoobee-1080.webm": 6554864,
+   "squoobee-720.webm": 3960313
+  },
+  "loops": [
+   {
+    "key": "squoobee-ads-redesigned",
+    "poster": "loop-ads-redesigned.webp",
+    "size": [
+     720,
+     1280
+    ],
+    "seconds": 12,
+    "src": "ads redesigned .mp4"
+   },
+   {
+    "key": "squoobee-squoobee-2",
+    "poster": "loop-squoobee-2.webp",
+    "size": [
+     720,
+     1280
+    ],
+    "seconds": 12,
+    "src": "squoobee 2.mp4"
+   }
+  ]
+ }
+}

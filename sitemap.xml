@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://hurfi.com/projects/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/"/>
@@ -245,12 +245,156 @@
   </url>
   <url>
     <loc>https://hurfi.com/zh/projects/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/projects/squoobee/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/squoobee/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/squoobee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/squoobee/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/projects/squoobee/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/squoobee/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/squoobee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/squoobee/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/projects/ieye-magnet/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/ieye-magnet/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/ieye-magnet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/ieye-magnet/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/projects/ieye-magnet/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/ieye-magnet/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/ieye-magnet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/ieye-magnet/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/projects/real-sign/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/real-sign/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/real-sign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/real-sign/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/projects/real-sign/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/real-sign/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/real-sign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/real-sign/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/projects/zaiax/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/zaiax/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/zaiax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/zaiax/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/projects/zaiax/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/zaiax/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/zaiax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/zaiax/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/projects/cendria-health/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/cendria-health/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/cendria-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/cendria-health/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/projects/cendria-health/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/cendria-health/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/cendria-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/cendria-health/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/projects/get-a-drip-manila/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/get-a-drip-manila/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/get-a-drip-manila/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/get-a-drip-manila/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/projects/get-a-drip-manila/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/get-a-drip-manila/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/get-a-drip-manila/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/get-a-drip-manila/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/projects/bwba/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/bwba/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/bwba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/bwba/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/projects/bwba/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/bwba/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/bwba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/bwba/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/projects/rabby-slo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/rabby-slo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/rabby-slo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/rabby-slo/"/>
+  </url>
+  <url>
+    <loc>https://hurfi.com/zh/projects/rabby-slo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hurfi.com/projects/rabby-slo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hurfi.com/zh/projects/rabby-slo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hurfi.com/projects/rabby-slo/"/>
   </url>
   <url>
     <loc>https://hurfi.com/industries/</loc>

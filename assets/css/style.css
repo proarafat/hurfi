@@ -741,13 +741,22 @@ html[lang="zh-CN"] body {
     background: #070b14;
     border-right: 1px solid rgba(255, 255, 255, 0.1);
     box-shadow: 8px 0 32px rgba(0, 0, 0, 0.4);
-    transform: translateX(-100%);
-    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    /* closed: fully off-screen (the 8px/32px shadow would bleed in otherwise) and hidden */
+    transform: translateX(calc(-100% - 48px));
+    visibility: hidden;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.32s;
     overflow: hidden;
   }
 
   .site-nav.is-open {
     transform: translateX(0);
+    visibility: visible;
+    transition-delay: 0s;
+  }
+
+  /* the desktop ".lang-switch + .site-nav" margin pushed the drawer 6px in from the left edge */
+  .lang-switch + .site-nav {
+    margin-left: 0;
   }
 
   .nav-drawer-head,
