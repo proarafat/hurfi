@@ -735,6 +735,46 @@
    "since": "2026-12-10"
   },
   {
+   "url": "https://hurfi.com/projects/bwba/",
+   "reason": "changed",
+   "since": "2026-12-22"
+  },
+  {
+   "url": "https://hurfi.com/projects/cendria-health/",
+   "reason": "changed",
+   "since": "2026-12-22"
+  },
+  {
+   "url": "https://hurfi.com/projects/get-a-drip-manila/",
+   "reason": "changed",
+   "since": "2026-12-22"
+  },
+  {
+   "url": "https://hurfi.com/projects/ieye-magnet/",
+   "reason": "changed",
+   "since": "2026-12-22"
+  },
+  {
+   "url": "https://hurfi.com/projects/rabby-slo/",
+   "reason": "changed",
+   "since": "2026-12-22"
+  },
+  {
+   "url": "https://hurfi.com/projects/real-sign/",
+   "reason": "changed",
+   "since": "2026-12-22"
+  },
+  {
+   "url": "https://hurfi.com/projects/squoobee/",
+   "reason": "changed",
+   "since": "2026-12-22"
+  },
+  {
+   "url": "https://hurfi.com/projects/zaiax/",
+   "reason": "changed",
+   "since": "2026-12-22"
+  },
+  {
    "url": "https://hurfi.com/industries/apparel-footwear-production/",
    "reason": "resend",
    "since": "2026-12-20"
@@ -1372,7 +1412,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-21",
+ "quotaUsedUpOn": "2026-12-22",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1623,17 +1663,27 @@
    "remain": 0,
    "stillQueued": 129,
    "calls": 2
+  },
+  {
+   "date": "2026-12-22",
+   "queued": 137,
+   "posted": 0,
+   "accepted": 0,
+   "rejected": 0,
+   "remain": null,
+   "stillQueued": 137,
+   "calls": 4
   }
  ],
  "lastRun": {
-  "at": "2026-12-21T07:27:08.621Z",
-  "date": "2026-12-21",
-  "queued": 139,
-  "posted": 10,
-  "accepted": 10,
+  "at": "2026-12-22T07:39:35.701Z",
+  "date": "2026-12-22",
+  "queued": 137,
+  "posted": 0,
+  "accepted": 0,
   "rejected": 0,
-  "remain": 0,
-  "stillQueued": 129,
-  "calls": 2
+  "remain": null,
+  "stillQueued": 137,
+  "calls": 4
  }
 }
