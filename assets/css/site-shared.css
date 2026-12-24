@@ -139,3 +139,21 @@ html, body { overflow-x: clip; }
 .cs-group > p { margin: 0.3rem 0 0; color: rgba(232, 237, 245, 0.7); font-size: 0.95rem; text-align: left; }
 @media (max-width: 960px) { .cs-cards, .cs-cards--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .cs-cards, .cs-cards--3 { grid-template-columns: 1fr; } }
+
+/* ---------- cookie bar (site.js initCookieBar): slim strip at the bottom; the WeChat button and language bar sit above it */
+.ck-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 72; display: flex; align-items: center; justify-content: center; gap: 0.6rem 1.5rem; padding: 0.55rem 1.25rem calc(0.55rem + env(safe-area-inset-bottom)); border-top: 1px solid rgba(255, 255, 255, 0.12); background: #10141c; color: #e8edf5; font-size: 0.9rem; line-height: 1.45; }
+.ck-bar p { margin: 0; }
+.ck-bar a { color: #9ecbff; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+.ck-actions { display: flex; flex: none; gap: 0.5rem; }
+.ck-actions button { min-height: 36px; padding: 0 1.1rem; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 999px; background: transparent; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.ck-actions .ck-yes { border-color: #0070ea; background: #0070ea; }
+.ck-actions .ck-no:hover { background: rgba(255, 255, 255, 0.12); }
+.ck-actions .ck-yes:hover { background: #005fcc; }
+.ck-bar a:focus-visible, .ck-actions button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.wx-dock { margin-bottom: var(--ck-h, 0px); }
+.en-bar { margin-bottom: var(--ck-h, 0px); }
+@media (max-width: 640px) {
+  .ck-bar { flex-wrap: wrap; justify-content: space-between; padding-inline: 1rem; font-size: 0.82rem; }
+  .ck-actions { width: 100%; }
+  .ck-actions button { flex: 1; min-height: 40px; }
+}

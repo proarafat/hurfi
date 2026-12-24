@@ -26,6 +26,8 @@ import { pageKey } from "./page-key.mjs";
 import * as CSS from "./css.mjs";
 import { CASES, GROUPS as CASE_GROUPS } from "../hurfi-pages/content/case-studies.mjs";
 import { hostingerize } from "./hostinger.mjs";
+import { homeBlocks } from "./home-blocks.mjs";
+import { BRAND } from "../hurfi-pages/content/case-brand.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..", "..");
@@ -451,7 +453,7 @@ function footerBlock(L) {
     `<div class="footer-place"><p class="footer-place-name">${E(T(FT.china, L))}</p><p class="footer-address">${E(T(C.ADDRESS.cn, L))}</p><a class="footer-phone" href="${C.CONTACT.phoneCNHref}">${C.CONTACT.phoneCN}</a></div>` +
     `<div class="footer-place"><p class="footer-place-name">${E(T(FT.bd, L))}</p><p class="footer-address">${E(T(C.ADDRESS.bd, L))}</p><a class="footer-phone" href="${C.CONTACT.phoneBDHref}">${C.CONTACT.phoneBD}</a></div></div>` +
     `<nav aria-label="${E(T(FT.contact, L))}"><p class="footer-kicker">${E(T(FT.contact, L))}</p><ul class="footer-list">${contact}${social}</ul></nav>` +
-    `<nav aria-label="${E(T(FT.legal, L))}"><p class="footer-kicker">${E(T(FT.legal, L))}</p><ul class="footer-list">${list(FT.links.legal)}</ul></nav></div>` +
+    `<nav aria-label="${E(T(FT.legal, L))}"><p class="footer-kicker">${E(T(FT.legal, L))}</p><ul class="footer-list">${list(FT.links.legal)}<li><button type="button" class="footer-link-btn" data-cookie-settings>${z ? "Cookie 设置" : "Cookie settings"}</button></li></ul></nav></div>` +
     `<div class="footer-partner"><a class="footer-partner-badge" href="https://www.hostinger.com?REFERRALCODE=DSZYASIRA579" target="_blank" rel="sponsored noopener"><img src="/assets/img/partners/hostinger-partner-brand-dark.svg" alt="${E(T(FT.partner, L))}" width="120" height="45" loading="lazy" decoding="async"></a>` +
     `<p class="footer-partner-text"><strong>${E(T(FT.partner, L))}</strong> <span>${E(T(FT.partnerSub, L))}</span></p>` +
     `<div class="footer-badges">` +
@@ -507,8 +509,11 @@ function trustFor(url, enHtml, zhHtml) {
 const ver = (rel) => crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, rel))).digest("hex").slice(0, 10);
 const FONTS_CSS = `<link rel="stylesheet" href="/assets/css/fonts.css?v=${ver("assets/css/fonts.css")}">`;
 const SHARED_CSS = `<link rel="stylesheet" href="/assets/css/site-shared.css?v=${ver("assets/css/site-shared.css")}">`;
+// Analytics (Baidu Tongji, GA4, GTM, Clarity) set cookies, so they load only after the visitor accepts in the cookie
+// bar (initCookieBar in assets/js/site.js). The choice is kept in localStorage for 12 months, then asked again.
+const CONSENT_OK = 'function ok(){try{var c=JSON.parse(localStorage.getItem("hurfi-consent"));return !!c&&c.v==="yes"&&Date.now()-c.t<31536e6}catch(e){return false}}';
 const BAIDU = C.BAIDU_TONGJI_ID
-  ? `<script>var _hmt=_hmt||[];(function(){var h=location.hostname;if(h!=="hurfi.com"&&h!=="www.hurfi.com")return;var hm=document.createElement("script");hm.async=true;hm.src="https://hm.baidu.com/hm.js?${C.BAIDU_TONGJI_ID}";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);})();</script>\n`
+  ? `<script>var _hmt=_hmt||[];(function(){var h=location.hostname;if(h!=="hurfi.com"&&h!=="www.hurfi.com")return;function go(){var hm=document.createElement("script");hm.async=true;hm.src="https://hm.baidu.com/hm.js?${C.BAIDU_TONGJI_ID}";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);}${CONSENT_OK}if(ok())go();else addEventListener("hurfi-consent",go,{once:true});})();</script>\n`
   : "";
 
 /* ------------------------------------------------------------ JSON-LD */
@@ -590,6 +595,10 @@ function baiduTime(head, selfUrl, title) {
   return `  <script type="application/ld+json">${JSON.stringify(o).replace(/<\//g, "<\\/")}</script>\n`;
 }
 
+/* ------------------------------------------------------------ home page (scroll-animated blocks) */
+const HOME = homeBlocks({ E, T, hrefOf, CASES, BRAND, CTA: C.OFFER.button,
+  MEDIA: JSON.parse(rd("scripts/hurfi-pages/content/case-media.json")) });
+
 /* ------------------------------------------------------------ page transform */
 const BANNED = /最|第一|唯一|顶级|首选|国家级|极致|100%/;
 function transform(html, url, L, enHtml, zhHtml) {
@@ -641,10 +650,13 @@ function transform(html, url, L, enHtml, zhHtml) {
     if (zTitle && !noindex) h = h.replace("</head>", baiduTime(h, selfUrl, zTitle) + "</head>");
   }
 
+  // home: its own spacing and scroll animations
+  if (url === "/") h = h.replace("</head>", '  <link rel="stylesheet" href="/assets/css/home.css?v=1">\n</head>');
   // /projects/: the case cards use the case-study styles and script (hover previews)
   if (url === "/projects/" && !h.includes("case-study.css")) h = h.replace("</head>", '  <link rel="stylesheet" href="/assets/css/case-study.css?v=1">\n</head>');
   let b = bodyPart;
   if (url === "/projects/" && !b.includes("case-study.js")) b = b.replace(/<\/body>/, '  <script src="/assets/js/case-study.js?v=1" defer></script>\n</body>');
+  if (url === "/") b = b.replace(/<\/body>/, '  <script src="/assets/js/home-motion.js?v=1" defer></script>\n</body>');
   // links
   b = b.replace(/(\shref=")([^"]+)(")/g, (m, a, u, z) => a + (u.startsWith(SITE) || u.startsWith("/") ? mapUrl(u, L) : u) + z);
   // header: 中文 / EN links that keep the visitor on the same page
@@ -686,7 +698,15 @@ function transform(html, url, L, enHtml, zhHtml) {
       m = m.replace(/(<section class="proof-band")/, (x) => caseHub(L) + x);
       if (FEED.length && !m.includes('class="brief hx-feedback"')) m = m.replace(/(<section class="proof-band")/, (x) => feedbackBlock(L) + x);
     }
-    if (url === "/") m = m.replace(/(<section class="rk-services")/, (x) => caseBlock(L, true) + x);
+    if (url === "/") {
+      m = m.replace(/(<section class="rk-services")/, (x) => HOME.workBlock(L) + x);
+      // growth timeline + its animated picture side by side
+      const tlr = blockRange(m, /<div class="rk-timeline"[^>]*>/, "div");
+      if (tlr) m = m.slice(0, tlr[0]) + `<div class="hm-growth-grid">\n        ${HOME.stageBlock(L)}\n        ` + m.slice(...tlr) + "\n        </div>" + m.slice(tlr[1]);
+      // film card: client phone screens above the text
+      const fr = blockRange(m, /<div class="rk-film-copy"[^>]*>/, "div");
+      if (fr) { const f = m.slice(...fr); m = m.slice(0, fr[0]) + f.replace(/^<div class="rk-film-copy"[^>]*>/, (x) => x + HOME.phonesBlock() + '<div class="hm-film-text">').replace(/<\/div>$/, "</div></div>") + m.slice(fr[1]); }
+    }
     if (url === "/services/website-development/") m = m.replace(/(<section class="proof-band")/, (x) => caseBlock(L, true) + x);
     // pricing: services hub, each service page, summary on home
     const svc = (url.match(/^\/services\/([a-z-]+)\/$/) || [])[1];
@@ -698,7 +718,7 @@ function transform(html, url, L, enHtml, zhHtml) {
     if (tr) {
       const block = trustBlock(T(tr.line, L), L, tr.where === "close");
       if (tr.where === "close") m = /<section class="brief hx-related-block"/.test(m) ? m.replace(/(    <section class="brief hx-related-block")/, (x) => block + x) : m + block;
-      else if (url === "/") m = m.replace(/(<section class="rk-system")/, (x) => block + x);
+      else if (url === "/") m = m.replace(/(<section class="rk-system")/, (x) => HOME.sayBlock(T(tr.line, L), T(C.UI.trustLabel, L)) + x);
       else if (/<nav class="hx-crumbs"/.test(m)) m = m.replace(/(<nav class="hx-crumbs"[\s\S]*?<\/nav>\n?)/, (x) => x + block);
       else if (/<\/header>/.test(m)) m = m.replace(/(<\/header>\n?)/, (x) => x + block);
       else m = m.replace(/(<main[^>]*>\n?)/, (x) => x + block);
@@ -861,7 +881,7 @@ for (const f of fs.readdirSync(ROOT)) {
   const GTM = (C.GTM_ID || "GTM-TCWX44KL"), GA = (C.GA4_ID || "G-T8MMZH7KBP"), CLARITY = (C.CLARITY_ID || "yz67hx1ht5");
   // Google Tag Manager only on the English pages (/en/); Chinese pages (/ and /zh/) load GA4 and Clarity without it
   const LOADER = (zh) => `<script>
-  /* Analytics load after the first interaction or 4 s after load, so they never block the first paint
+  /* Analytics load only with the visitor's consent, after the first interaction or 4 s after load, so they never block the first paint
      (and pages work in mainland China, where Google is blocked). */
   window.dataLayer = window.dataLayer || []; window.gtag = window.gtag || function () { dataLayer.push(arguments); };
   (function () {
@@ -875,8 +895,11 @@ for (const f of fs.readdirSync(ROOT)) {
 ${zh ? "" : `      dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" }); add("https://www.googletagmanager.com/gtm.js?id=${GTM}");\n`}      gtag("js", new Date()); gtag("config", "${GA}"); add("https://www.googletagmanager.com/gtag/js?id=${GA}");
       window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); }; add("https://www.clarity.ms/tag/${CLARITY}");
     }
-    ev.forEach(function (e) { addEventListener(e, load, opt); });
-    addEventListener("load", function () { setTimeout(load, 4000); });
+    ${CONSENT_OK}
+    if (ok()) {
+      ev.forEach(function (e) { addEventListener(e, load, opt); });
+      addEventListener("load", function () { setTimeout(load, 4000); });
+    } else addEventListener("hurfi-consent", load, { once: true });
   })();
 </script>`;
   const FONT_PRELOAD = '<link rel="preload" href="/assets/fonts/PlusJakartaSans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>';
@@ -889,9 +912,10 @@ ${zh ? "" : `      dataLayer.push({ "gtm.start": new Date().getTime(), event: "g
     s = s.replace(/<!-- Google Tag Manager -->[\s\S]*?<!-- End Google Tag Manager -->\n?/, "")
       .replace(/<!-- Google tag \(gtag\.js\) -->\n?<script async src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=[^"]+"><\/script>\n?<script>[\s\S]*?<\/script>\n?/, "")
       .replace(/<!-- Clarity tracking code[^>]*-->\n?<script>[\s\S]*?<\/script>\n?/, "");
-    if (zh) s = s.replace(/[ \t]*<!-- Google Tag Manager \(noscript\) -->[\s\S]*?<!-- End Google Tag Manager \(noscript\) -->\n?/g, "")
+    // the no-JavaScript GTM frame cannot ask for consent, so it is removed everywhere
+    s = s.replace(/[ \t]*<!-- Google Tag Manager \(noscript\) -->[\s\S]*?<!-- End Google Tag Manager \(noscript\) -->\n?/g, "")
       .replace(/[ \t]*<noscript><iframe src="https:\/\/www\.googletagmanager\.com\/ns\.html[^"]*"[\s\S]*?<\/noscript>\n?/g, "");
-    if (!s.includes("Analytics load after the first interaction")) s = s.replace(/<meta charset="UTF-8">/i, (m) => m + "\n  " + LOADER(zh));
+    if (!s.includes("Analytics load only with the visitor's consent")) s = s.replace(/<meta charset="UTF-8">/i, (m) => m + "\n  " + LOADER(zh));
     if (zh && s.includes("GTM-")) throw new Error(`Google Tag Manager left on a Chinese page: ${path.relative(DIST, f)}`);
     // critical CSS for what is on screen first: tokens up to the end of the hero (or the first part of <main>)
     const bodyAt = s.indexOf("<body"), b = s.slice(bodyAt);
