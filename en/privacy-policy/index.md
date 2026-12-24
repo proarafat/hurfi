@@ -47,7 +47,9 @@ We use this information to reply to you, prepare a proposal, and do the work you
 
 If you are in China, this notice tells you that your information may leave mainland China so the team in Bangladesh can work on your project.
 
-The inquiry form is delivered by FormSubmit (formsubmit.co), which receives what you type and emails it to Hurfi Global’s business mailboxes (yasir@hurfi.com and support@hurfi.com).
+The inquiry form is handled by this site’s own server at Hostinger. It saves what you type and emails it to Hurfi Global’s business mailbox. It also sends a short confirmation to the email address you enter.
+
+With each inquiry, the server also saves the time, the page it was sent from, your browser type, and a shortened code made from your IP address, which helps limit spam.
 
 After that, only the people at Hurfi Global who are replying to you or doing the project read it.
 
@@ -55,10 +57,10 @@ After that, only the people at Hurfi Global who are replying to you or doing the
 
 Some outside services handle data so this site can work. Each one has its own privacy policy.
 
-- **Netlify** hosts the site. Like any web host, it receives your IP address and browser details when a page loads.
+- **Hostinger** hosts the site and runs the inquiry form. Like any web host, it receives your IP address and browser details when a page loads.
 - **Cloudflare** sits in front of the site for speed and security, and also sees the request details of each page load.
-- **FormSubmit** (formsubmit.co) receives the inquiry form and forwards it to Hurfi Global by email. It may show a captcha to check that a person sent the form.
-- **Google Fonts** serves the site’s fonts, so your browser connects to Google’s servers when a page loads.
+- **Zoho Mail** receives the emails sent to Hurfi Global’s hurfi.com addresses.
+- **TechBehemoths** supplies the verification badge shown on some pages, so your browser may connect to its server to load that image.
 
 ## Cookies and analytics
 
