@@ -35,6 +35,21 @@ How Hurfi Global drives growth
 
 We build search-friendly websites, improve your visibility on Google, and turn interested visitors into valuable business opportunities.
 
+**Material**
+- Aluminium 6061
+
+**Tolerance**
+- ±0.01 mm
+
+**Certificate**
+- ISO 9001
+
+**Lead time**
+- 15 days
+We need 5,000 aluminium housings. The drawing is attached. Can you send a quote and lead time?
+
+Illustration of the path, not a client result.
+
 Optimize
 
 ### Built for Search Engines. Designed for Buyers.
@@ -55,13 +70,19 @@ We create clear conversion pathways that encourage potential buyers to request q
 
 More visibility. More trust. More opportunities.
 
-Case study
+## Scroll through our work.
 
-## Squoobee — online store for a US squishy-toy brand
+8 client projects, from a US toy store to a Manila clinic. Each home page moves as you scroll.
 
-Squoobee — a squishy toy brand based in Zhangzhou, Fujian, selling directly to US customers. We built the online store (categories, mystery boxes, seasonal collections, order tracking, a 'Make Your Own Squishy' custom-print flow) and run its Instagram and Facebook: 1,000+ orders so far.
-
-[Read the Squoobee case study](https://hurfi.com/en/projects/squoobee/)
+- [squoobee.com SquoobeeA US online store and daily social content for a squishy-toy brand from Zhangzhou, Fujian.Read the case study](https://hurfi.com/en/projects/squoobee/)
+- [cendria.health Cendria HealthWebsite, marketing and technical work for a private health membership in Manila.Read the case study](https://hurfi.com/en/projects/cendria-health/)
+- [ieyemagnet.com iEye MagnetA focused D2C store for a US streetwear label, built around one signature tee.Read the case study](https://hurfi.com/en/projects/ieye-magnet/)
+- [getadripmanila.com Get A Drip ManilaA booking website with catalogue, consultations and online payment for a Makati clinic.Read the case study](https://hurfi.com/en/projects/get-a-drip-manila/)
+- [zaiax.com ZAIAXWebsite maintenance, POS support and technical systems for a Bangladeshi fashion brand.Read the case study](https://hurfi.com/en/projects/zaiax/)
+- [bwba.online BWBAWebsite, lead generation and marketing for an online business academy in Manila.Read the case study](https://hurfi.com/en/projects/bwba/)
+- [realsignbd.com Real SignE-commerce software for a panjabi and menswear brand with online and showroom sales.Read the case study](https://hurfi.com/en/projects/real-sign/)
+- [rabbyslo.com Rabby SloA bilingual artist website with fan-engagement automations for a Beninese musician.Read the case study](https://hurfi.com/en/projects/rabby-slo/)
+Your factory could be next.
 
 Our services
 

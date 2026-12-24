@@ -35,6 +35,21 @@ Hurfi Global 如何带来增长
 
 我们建搜索友好的网站，提升您在谷歌上的曝光，把感兴趣的访客变成实实在在的商机。
 
+**材料**
+- 6061铝合金
+
+**公差**
+- ±0.01 mm
+
+**认证**
+- ISO 9001
+
+**交期**
+- 15天
+我们需要5,000个铝制外壳，图纸见附件。能否提供报价和交期？
+
+流程示意图，并非客户成果。
+
 优化
 
 ### 为搜索引擎而建，为买家而设计。
@@ -55,13 +70,19 @@ Hurfi Global 如何带来增长
 
 更多曝光，更多信任，更多商机。
 
-项目案例
+## 边滚动，边看案例。
 
-## Squoobee：面向美国市场的捏捏玩具品牌网店
+8个客户项目，从美国玩具网店到马尼拉诊所。页面滚动时，每个网站首页也会随之移动。
 
-Squoobee：总部位于福建漳州的捏捏玩具品牌，直接面向美国消费者销售。我们搭建了独立站（商品分类、盲盒、节日系列、订单查询、“定制捏捏”印刷下单流程），并运营 Instagram 和 Facebook，店铺累计订单已超过1,000单。
-
-[查看 Squoobee 项目案例](https://hurfi.com/projects/squoobee/)
+- [squoobee.com Squoobee为福建漳州捏捏玩具品牌搭建面向美国的独立站，并做日常社媒运营。查看项目案例](https://hurfi.com/projects/squoobee/)
+- [cendria.health Cendria Health为马尼拉私人健康会员机构负责网站、营销和技术工作。查看项目案例](https://hurfi.com/projects/cendria-health/)
+- [ieyemagnet.com iEye Magnet为美国街头服饰品牌搭建聚焦单品的 D2C 独立站。查看项目案例](https://hurfi.com/projects/ieye-magnet/)
+- [getadripmanila.com Get A Drip Manila为马卡蒂健康诊所搭建含服务目录、咨询和在线付款的预约网站。查看项目案例](https://hurfi.com/projects/get-a-drip-manila/)
+- [zaiax.com ZAIAX为孟加拉服装品牌提供网站维护、POS支持和技术系统管理。查看项目案例](https://hurfi.com/projects/zaiax/)
+- [bwba.online BWBA为马尼拉线上商学院负责网站、获客和营销。查看项目案例](https://hurfi.com/projects/bwba/)
+- [realsignbd.com Real Sign为线上线下同时销售的男装品牌开发电商系统。查看项目案例](https://hurfi.com/projects/real-sign/)
+- [rabbyslo.com Rabby Slo为贝宁音乐人搭建英法双语官网和粉丝互动自动化。查看项目案例](https://hurfi.com/projects/rabby-slo/)
+下一个，可以是您的工厂。
 
 我们的服务
 

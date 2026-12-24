@@ -10,7 +10,7 @@ Legal
 
 How Hurfi Global handles the information you share.
 
-Updated 16 October 2026
+Updated 24 December 2026
 
 ## Who this covers
 
@@ -59,6 +59,15 @@ Some outside services handle data so this site can work. Each one has its own pr
 - **Cloudflare** sits in front of the site for speed and security, and also sees the request details of each page load.
 - **FormSubmit** (formsubmit.co) receives the inquiry form and forwards it to Hurfi Global by email. It may show a captcha to check that a person sent the form.
 - **Google Fonts** serves the site’s fonts, so your browser connects to Google’s servers when a page loads.
+
+## Cookies and analytics
+
+With your consent, this site uses analytics tools to see which pages visitors read and how they use them. They set cookies in your browser and stay off until you accept.
+
+- Google Analytics and Google Tag Manager count visits and page views.
+- Microsoft Clarity shows how pages are used, such as clicks and scrolling.
+- Baidu Tongji counts visits from Baidu and mainland China.
+Your cookie choice is stored in this browser for 12 months. You can change it at any time with “Cookie settings” at the bottom of every page.
 
 ## How long we keep it
 

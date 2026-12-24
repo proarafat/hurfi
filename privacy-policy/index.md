@@ -10,7 +10,7 @@ url: https://hurfi.com/privacy-policy/
 
 Hurfi Global 如何处理您提供的信息。
 
-2026 年 10 月 16 日更新
+更新于2026年12月24日
 
 ## 适用范围
 
@@ -59,6 +59,15 @@ Hurfi Global 在孟加拉国博格拉和中国西安办公。您发送的信息�
 - **Cloudflare**位于网站前端以提升速度与安全性，同样会看到每次页面加载的请求信息。
 - **FormSubmit**（formsubmit.co）接收询盘表单并以电子邮件转发给 Hurfi Global。它可能会显示验证码，以确认表单由真人提交。
 - **Google Fonts**提供网站的字体，因此页面加载时您的浏览器会连接 Google 的服务器。
+
+## Cookie 与统计分析
+
+经您同意后，本站会使用统计工具，了解访客阅读哪些页面、如何使用页面。这些工具会在您的浏览器中设置 Cookie，在您同意之前不会启用。
+
+- Google Analytics 与 Google Tag Manager 统计访问量和页面浏览量。
+- Microsoft Clarity 显示页面的使用情况，例如点击和滚动。
+- 百度统计用于统计来自百度和中国大陆的访问。
+您的 Cookie 选择会在此浏览器中保存12个月。您可以随时通过每个页面底部的“Cookie 设置”更改。
 
 ## 保存多久
 

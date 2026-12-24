@@ -1750,6 +1750,67 @@
     io.observe(el);
   }
 
+  // Cookie bar: a slim strip at the bottom on the first visit. Analytics load only after "Accept" (the loaders in the
+  // page head listen for the hurfi-consent event). The footer button "Cookie settings" opens it again.
+  function initCookieBar() {
+    var KEY = "hurfi-consent", YEAR = 31536e6, bar = null, zh = /^zh/i.test(document.documentElement.lang);
+    var t = zh
+      ? { label: "Cookie 提示", text: "我们希望使用统计类 Cookie，了解访客如何使用本站。您同意后才会启用。", more: "隐私政策", no: "拒绝", yes: "同意" }
+      : { label: "Cookie notice", text: "We would like to use analytics cookies to see how visitors use this site. They stay off unless you accept.", more: "Privacy policy", no: "Decline", yes: "Accept" };
+    function saved() {
+      try {
+        var c = JSON.parse(localStorage.getItem(KEY));
+        return c && Date.now() - c.t < YEAR ? c.v : "";
+      } catch (e) { return ""; }
+    }
+    function dropCookies() {
+      var root = location.hostname.replace(/^www\./, "");
+      document.cookie.split(";").forEach(function (c) {
+        var name = c.split("=")[0].trim();
+        if (!/^(_ga|_gid|_gat|_gcl|_clck|_clsk|Hm_)/.test(name)) return;
+        ["", ";domain=" + root, ";domain=." + root].forEach(function (d) {
+          document.cookie = name + "=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/" + d;
+        });
+      });
+    }
+    function lift() { document.documentElement.style.setProperty("--ck-h", bar ? bar.offsetHeight + "px" : "0px"); }
+    function close() {
+      removeEventListener("resize", lift);
+      bar.parentNode.removeChild(bar);
+      bar = null;
+      lift();
+    }
+    function choose(v) {
+      var before = saved();
+      try { localStorage.setItem(KEY, JSON.stringify({ v: v, t: Date.now() })); } catch (e) {}
+      close();
+      if (v === "yes" && before !== "yes") dispatchEvent(new Event("hurfi-consent"));
+      if (v === "no") {
+        dropCookies();
+        if (before === "yes") location.reload(); // stops the scripts that are already running
+      }
+    }
+    function open(focus) {
+      if (!bar) {
+        bar = document.createElement("div");
+        bar.className = "ck-bar";
+        bar.setAttribute("role", "region");
+        bar.setAttribute("aria-label", t.label);
+        bar.innerHTML = '<p>' + t.text + ' <a href="' + (/^\/en\//.test(location.pathname) ? "/en" : "") + '/privacy-policy/#cookies">' + t.more + '</a></p><div class="ck-actions"><button type="button" class="ck-no">' + t.no + '</button><button type="button" class="ck-yes">' + t.yes + "</button></div>";
+        bar.querySelector(".ck-no").addEventListener("click", function () { choose("no"); });
+        bar.querySelector(".ck-yes").addEventListener("click", function () { choose("yes"); });
+        document.body.appendChild(bar);
+        addEventListener("resize", lift);
+        lift();
+      }
+      if (focus) bar.querySelector(".ck-no").focus();
+    }
+    document.querySelectorAll("[data-cookie-settings]").forEach(function (b) {
+      b.addEventListener("click", function () { open(true); });
+    });
+    if (!saved()) open(false);
+  }
+
   // Looping animations (logo belts, marquees, glows) pause while their section is off screen.
   function initPauseOffscreen() {
     if (!("IntersectionObserver" in window)) return;
@@ -1939,6 +2000,7 @@
     initRkConsult();
     initMediaPlaceholders();
     initPauseOffscreen();
+    initCookieBar();
     renderReceipt();
     trackLeadOnThanks();
     bindContactClicks();
