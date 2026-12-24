@@ -1637,5 +1637,13 @@
  "Google Analytics and Google Tag Manager count visits and page views.": "Google Analytics 与 Google Tag Manager 统计访问量和页面浏览量。",
  "Microsoft Clarity shows how pages are used, such as clicks and scrolling.": "Microsoft Clarity 显示页面的使用情况，例如点击和滚动。",
  "Baidu Tongji counts visits from Baidu and mainland China.": "百度统计用于统计来自百度和中国大陆的访问。",
- "Your cookie choice is stored in this browser for 12 months. You can change it at any time with “Cookie settings” at the bottom of every page.": "您的 Cookie 选择会在此浏览器中保存12个月。您可以随时通过每个页面底部的“Cookie 设置”更改。"
+ "Your cookie choice is stored in this browser for 12 months. You can change it at any time with “Cookie settings” at the bottom of every page.": "您的 Cookie 选择会在此浏览器中保存12个月。您可以随时通过每个页面底部的“Cookie 设置”更改。",
+ "The inquiry form is handled by this site’s own server at Hostinger. It saves what you type and emails it to Hurfi Global’s business mailbox. It also sends a short confirmation to the email address you enter.": "询盘表单由本网站位于 Hostinger 的服务器处理。服务器会保存您填写的内容，并通过电子邮件发送至 Hurfi Global 的业务邮箱，同时向您填写的邮箱发送一封简短的确认邮件。",
+ "With each inquiry, the server also saves the time, the page it was sent from, your browser type, and a shortened code made from your IP address, which helps limit spam.": "每次提交询盘时，服务器还会保存提交时间、提交所在页面、您的浏览器类型，以及由您的 IP 地址生成的一段简短代码，用于限制垃圾信息。",
+ "Hostinger": "Hostinger",
+ "Zoho Mail": "Zoho Mail",
+ "TechBehemoths": "TechBehemoths",
+ "hosts the site and runs the inquiry form. Like any web host, it receives your IP address and browser details when a page loads.": "托管本网站并运行询盘表单。与任何网站托管商一样，页面加载时会接收您的 IP 地址和浏览器信息。",
+ "receives the emails sent to Hurfi Global’s hurfi.com addresses.": "接收发送至 Hurfi Global 的 hurfi.com 邮箱的邮件。",
+ "supplies the verification badge shown on some pages, so your browser may connect to its server to load that image.": "提供部分页面上显示的认证徽章，因此您的浏览器可能会连接其服务器以加载该图片。"
 }
