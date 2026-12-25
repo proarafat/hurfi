@@ -3,8 +3,8 @@
  "site": "https://hurfi.com",
  "submitted": {
   "https://hurfi.com/": {
-   "hash": "4e630b529334834d18e528d8c6bc8391f6a8efbe",
-   "at": "2026-12-20",
+   "hash": "8d26f82c4c83b02f4aa507dacb83207b5961ab01",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/about/": {
@@ -103,48 +103,48 @@
    "source": "github-actions"
   },
   "https://hurfi.com/industries/food-processing-equipment/": {
-   "hash": "c7115f3e633c2350bd6c0aee009d8cf973990f0f",
-   "at": "2026-12-13",
+   "hash": "0c6d68a66d6062f24429c2665f04c1ba45dbf010",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/furniture-interior-manufacturing/": {
-   "hash": "a7029c2c79a22f07c5d326e9f213656e80f99d1b",
-   "at": "2026-12-13",
+   "hash": "817a2ef512c2cad30a9d06e5cede67d80ee38ed5",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/industrial-automation-robotics/": {
-   "hash": "ca8a671f47f72e80443944d02c08ce385a3e3209",
-   "at": "2026-12-13",
+   "hash": "6959fbb9713e819489e8dce364f01c863d1c8eaf",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/industrial-hvac-building-systems/": {
-   "hash": "f48d2b02414f151faa70433d321046dc0d213d72",
-   "at": "2026-12-13",
+   "hash": "f579a93fa7a2db5b50d7f99ff4822ecfac7df9dc",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/industrial-machinery-cnc/": {
-   "hash": "a98cab2c1640aa0bac613e053515aef356c413a2",
-   "at": "2026-12-13",
+   "hash": "15be46e5ec8f7185971757be86e900bf966aa19d",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/industrial-safety-testing/": {
-   "hash": "ee9e3ba2ffcf466c3cbde0b17a66c7994e9239be",
-   "at": "2026-12-13",
+   "hash": "e6b2a2cbe72b29ed618a92fb90d9fcf09d810af1",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/industrial-software-data/": {
-   "hash": "01f394823cf4c9cbe536c1da96fe380d4f55be9b",
-   "at": "2026-12-13",
+   "hash": "d95b706875f699124a7c8e53554494baffcd2c28",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/laboratory-scientific-equipment/": {
-   "hash": "c539b5bb0a4357cb75913bf710f9a022b33b8cec",
-   "at": "2026-12-13",
+   "hash": "a0160ba0681fd19f4ce910d9272d9de358021ade",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/logistics-warehouse-technology/": {
-   "hash": "a67780bb8d6bb23a8b063be5304af93a41f26514",
-   "at": "2026-12-13",
+   "hash": "0610f1291495a178db844598fb41be163e4f3262",
+   "at": "2026-12-25",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/marine-shipbuilding-supply-chain/": {
@@ -725,51 +725,6 @@
  },
  "pending": [
   {
-   "url": "https://hurfi.com/industries/food-processing-equipment/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/furniture-interior-manufacturing/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/industrial-automation-robotics/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/industrial-hvac-building-systems/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/industrial-machinery-cnc/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/industrial-safety-testing/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/industrial-software-data/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/laboratory-scientific-equipment/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/logistics-warehouse-technology/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
    "url": "https://hurfi.com/industries/marine-shipbuilding-supply-chain/",
    "reason": "resend",
    "since": "2026-12-20"
@@ -1312,7 +1267,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-24",
+ "quotaUsedUpOn": "2026-12-25",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1593,17 +1548,27 @@
    "remain": 0,
    "stillQueued": 117,
    "calls": 1
+  },
+  {
+   "date": "2026-12-25",
+   "queued": 118,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 108,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-24T07:33:34.336Z",
-  "date": "2026-12-24",
-  "queued": 127,
+  "at": "2026-12-25T07:46:51.044Z",
+  "date": "2026-12-25",
+  "queued": 118,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 117,
+  "stillQueued": 108,
   "calls": 1
  }
 }
