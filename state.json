@@ -148,53 +148,53 @@
    "source": "github-actions"
   },
   "https://hurfi.com/industries/marine-shipbuilding-supply-chain/": {
-   "hash": "b4931ff8078b1fa4d8d73962e768197904506481",
-   "at": "2026-12-13",
+   "hash": "e975c6d61a187b38371e85ff581a9610d628fcc6",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/medical-devices-diagnostics/": {
-   "hash": "292dad4cc6d5a65fd192c796026733855c6ab2da",
-   "at": "2026-12-14",
+   "hash": "3d690960dc83b2cb70af2c931b464e194dd85e59",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/mining-mineral-processing-equipment/": {
-   "hash": "e119262e8b39008ce14d1c84bacf899bf715e2dc",
-   "at": "2026-12-14",
+   "hash": "6eb25c40006ccd369eaf3f844cf01fb1d6378561",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/oem-odm/": {
-   "hash": "c1b1545b5a39f549c360a10e60eeb270ba9c8ded",
-   "at": "2026-12-14",
+   "hash": "0d4c830a41faea6b5591097f58716a8c375e4e6e",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/optics-photonics/": {
-   "hash": "a20f590cb65708101418492a19a7313f537f0401",
-   "at": "2026-12-14",
+   "hash": "d1402f56b242a95d9f601bb3781a03ca9cf019cf",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/packaging-printing-manufacturing/": {
-   "hash": "be2d0793e18f82e8308f0d9a64b1041d9460da78",
-   "at": "2026-12-14",
+   "hash": "9ce099f52a4f43e60a237a5c8c172a4eeed2242b",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/pharma-bioprocess-manufacturing/": {
-   "hash": "0c26e107672eca6b49f8267f593aa99fae7417f4",
-   "at": "2026-12-14",
+   "hash": "0b86d360787912f911fe8693aa3d1050f636c569",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/power-grid-electrical-equipment/": {
-   "hash": "306e81c10bd884ca0074a8937c10acd5a13e91af",
-   "at": "2026-12-14",
+   "hash": "d6ebef32cf406c0d37f37c357a1147f5e274120c",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/precision-manufacturing-components/": {
-   "hash": "2104ead6e5366a96dd6e6db2d8e59d90b02d9cee",
-   "at": "2026-12-14",
+   "hash": "c95c95f8a42184375f3172522aa4b538096d1927",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/smart-buildings-urban-infrastructure/": {
-   "hash": "5b5a3cf8db8503cfb3a8024081deb4f3e847a508",
-   "at": "2026-12-14",
+   "hash": "05b1fc5476478debbc1c002d6b77ef975730327a",
+   "at": "2026-12-26",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/solar-renewable-power/": {
@@ -725,56 +725,6 @@
  },
  "pending": [
   {
-   "url": "https://hurfi.com/industries/marine-shipbuilding-supply-chain/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/medical-devices-diagnostics/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/mining-mineral-processing-equipment/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/oem-odm/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/optics-photonics/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/packaging-printing-manufacturing/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/pharma-bioprocess-manufacturing/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/power-grid-electrical-equipment/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/precision-manufacturing-components/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/smart-buildings-urban-infrastructure/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
    "url": "https://hurfi.com/industries/solar-renewable-power/",
    "reason": "resend",
    "since": "2026-12-20"
@@ -1267,7 +1217,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-25",
+ "quotaUsedUpOn": "2026-12-26",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1558,17 +1508,27 @@
    "remain": 0,
    "stillQueued": 108,
    "calls": 1
+  },
+  {
+   "date": "2026-12-26",
+   "queued": 108,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 98,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-25T07:46:51.044Z",
-  "date": "2026-12-25",
-  "queued": 118,
+  "at": "2026-12-26T07:27:41.938Z",
+  "date": "2026-12-26",
+  "queued": 108,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 108,
+  "stillQueued": 98,
   "calls": 1
  }
 }
