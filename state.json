@@ -198,18 +198,18 @@
    "source": "github-actions"
   },
   "https://hurfi.com/industries/solar-renewable-power/": {
-   "hash": "0a1b39ca342068da3d63c9c5c425a431a52015f1",
-   "at": "2026-12-14",
+   "hash": "3e9c21dbee16ba01a46b31ef52197344955dc47c",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/textiles-technical-fabrics/": {
-   "hash": "2f72370cf9b4e711b3cf95a50cac39824a4e3ae6",
-   "at": "2026-12-16",
+   "hash": "558a485ed92de0bc80a04d6dbc8161b07b623e2b",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/water-wastewater-technology/": {
-   "hash": "8ea96ec000093dd314cefe9ad071a74bf03fa123",
-   "at": "2026-12-16",
+   "hash": "d99497cb188228f3a72048806788624078fa79c6",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/": {
@@ -338,8 +338,8 @@
    "source": "github-actions"
   },
   "https://hurfi.com/locations/": {
-   "hash": "fa31db27b4fc9a326a56618d2cc4677a8c22dcc0",
-   "at": "2026-12-18",
+   "hash": "583ca6ff61202353187870fc0e59f6d8a94e5e1c",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/": {
@@ -618,13 +618,13 @@
    "source": "github-actions"
   },
   "https://hurfi.com/seo-agency-guangzhou/": {
-   "hash": "cdf94511546295c9b4c719c46ddb55a36290da68",
-   "at": "2026-12-08",
+   "hash": "4e0fd4f295ed505ad6d21854939ed0f870f2d454",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/seo-agency-shenzhen/": {
-   "hash": "ff7b9adcbda99a7d161e7b85a8c21ff220a36cd5",
-   "at": "2026-12-08",
+   "hash": "3626450a80fc391855d825b170d10c196f4384e6",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/services/": {
@@ -653,13 +653,13 @@
    "source": "github-actions"
   },
   "https://hurfi.com/social-media-management-agency-guangzhou/": {
-   "hash": "7be5ee2bc49bd7a560cc8560295501d2a90fb097",
-   "at": "2026-12-09",
+   "hash": "5d39dd143cdc750d5a39beb7d0add582d1998a99",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/social-media-management-agency-shenzhen/": {
-   "hash": "39071f85ad302bbcaed1548450411ca4acbcff72",
-   "at": "2026-12-09",
+   "hash": "49a2766d8a80ae0f2afc3693981e1fef60418d2a",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/terms/": {
@@ -668,13 +668,13 @@
    "source": "github-actions"
   },
   "https://hurfi.com/website-development-agency-guangzhou/": {
-   "hash": "718e89f409d18a85f25c70b3c1bb80807291cab8",
-   "at": "2026-12-09",
+   "hash": "4e49253a53a924ca218f1531fb0743b130e1445c",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/website-development-agency-shenzhen/": {
-   "hash": "bdff398675e45701da2cf5f68747ee54c15b1285",
-   "at": "2026-12-09",
+   "hash": "5fb10039d318fb18fb5fa63ed4daa9708dc1f25b",
+   "at": "2026-12-27",
    "source": "github-actions"
   },
   "https://hurfi.com/services/green-export-marketing/": {
@@ -724,56 +724,6 @@
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/industries/solar-renewable-power/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/textiles-technical-fabrics/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/industries/water-wastewater-technology/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/seo-agency-guangzhou/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/seo-agency-shenzhen/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/social-media-management-agency-guangzhou/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/social-media-management-agency-shenzhen/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/website-development-agency-guangzhou/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/website-development-agency-shenzhen/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
   {
    "url": "https://hurfi.com/digital-marketing-agency-guangzhou/",
    "reason": "changed",
@@ -1217,7 +1167,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-26",
+ "quotaUsedUpOn": "2026-12-27",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1518,17 +1468,27 @@
    "remain": 0,
    "stillQueued": 98,
    "calls": 1
+  },
+  {
+   "date": "2026-12-27",
+   "queued": 98,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 88,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-26T07:27:41.938Z",
-  "date": "2026-12-26",
-  "queued": 108,
+  "at": "2026-12-27T07:27:10.037Z",
+  "date": "2026-12-27",
+  "queued": 98,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 98,
+  "stillQueued": 88,
   "calls": 1
  }
 }
