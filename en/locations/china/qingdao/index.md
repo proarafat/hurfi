@@ -161,21 +161,39 @@ Questions
 
 ## Questions from Qingdao manufacturers
 
+#### Does Hurfi Global have an office in Qingdao?
+
 No. Hurfi Global does not have an office or staff in Qingdao. We work with Qingdao manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We already export through the port. Why invest in a website?
 
 Because new buyers check you online before they ask for a quote. A strong site helps you win buyers who do not yet know you.
 
+#### We sell chemicals. What should the site show?
+
 Grades, specifications, safety data sheets, packaging and registrations you actually hold — written and checked by your technical team.
+
+#### Can you write about marine and rail equipment correctly?
 
 With your engineers, yes. We draft from your documents, ask questions, and your team approves every technical statement.
 
+#### Should we target Korea and Japan in their own languages?
+
 If you sell there, local-language pages can help. We plan them with proper language tags and real translation, not machine output alone.
+
+#### Do you run Google Ads for industrial products?
 
 Yes, for named products in chosen markets, once conversion tracking works.
 
+#### Can LinkedIn help us reach engineers abroad?
+
 Yes. Social media management covers LinkedIn posts about your products, tests and projects.
 
+#### Can you guarantee first-page rankings?
+
 No. Nobody can. We report honestly from your own Search Console.
+
+#### How do we start?
 
 Book a free consultation and tell us which product line and market to start with.
 

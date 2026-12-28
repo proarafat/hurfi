@@ -145,15 +145,27 @@ Questions
 
 ## Common questions
 
+#### What size commercial battery storage do I need?
+
 Sizing starts from interval load data and the bill problem, not from a standard kWh figure. Model twelve months of load against the tariff, then confirm the critical-load energy and the site’s connection limit.
+
+#### Is UL 9540 the same as UL 9540A?
 
 No. UL 9540 certifies a complete energy storage system and its equipment, while UL 9540A is the test method for evaluating thermal runaway fire propagation in battery energy storage systems.
 
+#### Does IEC 62619 certify a complete energy storage system?
+
 No. IEC 62619 covers safety requirements for industrial lithium cells and batteries; complete-system certification and installation approval are separate.
+
+#### What warranty terms should a commercial BESS include?
 
 The warranty should state usable energy and degradation limits, availability, response times, exclusions, the remedy if performance falls short, and whether it transfers to a new owner.
 
+#### Can a Chinese manufacturer quote DDP for a battery system?
+
 It can, but DDP requires the seller to clear import in the buyer’s country. Check who can act as importer of record, how dangerous-goods transport is handled, and who commissions the system before accepting DDP.
+
+#### What should an RFQ for commercial storage include?
 
 Include interval load data, the tariff, maximum demand, critical loads, the single-line diagram, site constraints, required certificates, warranty terms, commissioning scope and the delivery destination.
 

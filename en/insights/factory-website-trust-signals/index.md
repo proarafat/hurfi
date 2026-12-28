@@ -92,9 +92,15 @@ Questions
 
 ## Common questions
 
+#### Do we need to show client names?
+
 No. Many factories cannot. Capability, process, equipment and quality evidence can build trust without naming clients.
 
+#### Are reviews and ratings important?
+
 Only if they are real and verifiable. An unexplained rating is a warning sign, not a trust signal.
+
+#### Can Hurfi Global review our website for these issues?
 
 Yes. A [website review](https://hurfi.com/en/book-consultation/#book-form) covers these points. See also [website development](https://hurfi.com/en/services/website-development/).
 

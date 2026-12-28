@@ -109,9 +109,15 @@ Questions
 
 ## Questions factories ask
 
+#### Can you write about optical specifications accurately?
+
 We work from your engineering data and send technical pages back for review.
 
+#### Do custom shops need product pages?
+
 Yes — capability pages that work like product pages: what you can make, to what tolerance, and how to request a quote.
+
+#### Will this replace trade shows?
 
 Not necessarily. A clear website and search presence help buyers who met you at a show — or never did — check your capability afterwards.
 

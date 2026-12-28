@@ -157,21 +157,39 @@ Questions
 
 ## Questions from Shanghai manufacturers
 
+#### Does Hurfi Global have an office in Shanghai?
+
 No. Hurfi Global has no office or staff in Shanghai. We work with Shanghai companies remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We already sell to global companies. What does a better website add?
 
 It shortens supplier qualification for new buyers and makes you findable for new projects. Engineers often check a supplier’s site before agreeing to a first call.
 
+#### How much technical detail should we publish?
+
 Enough for a buyer to decide you are worth a call: key specifications, standards and capabilities. Keep confidential data for after an NDA, and say on the page that it is available.
+
+#### Should we use a .com, a country domain or subfolders?
 
 For most exporters a single .com with language or country subfolders is simplest to run. Google documents the trade-offs of each option.
 
+#### Can you write for aerospace or semiconductor buyers?
+
 Yes, from your own documents and with your engineers’ review. We do not invent specifications, approvals or customer names.
+
+#### Can you mention our customers on the site?
 
 Only with written permission. Otherwise we describe the application and sector without naming the customer.
 
+#### Do you run paid campaigns too?
+
 Yes, where they make sense — usually for specific product searches in specific countries, measured by RFQs from your own accounts.
 
+#### Can you promise results by a set date?
+
 No. Search results depend on competition and your current site. We set milestones, report progress monthly and change the plan when the data says so.
+
+#### How do we start working together?
 
 Book a free consultation. We look at your site, products and target buyers, then suggest a first scope.
 

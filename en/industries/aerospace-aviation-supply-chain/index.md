@@ -192,19 +192,35 @@ Questions
 
 ## Questions from aerospace and aviation manufacturers
 
+#### Can a website help us get qualified by aerospace customers?
+
 It cannot replace qualification audits. It helps the right buyers find you and see enough evidence to start the process.
+
+#### Should we list our machines?
 
 Yes. Machine lists, work envelopes and inspection equipment are among the most useful details for aerospace buyers.
 
+#### How do we handle confidential parts?
+
 Show part types and processes, not customer drawings. Use secure upload for RFQs.
+
+#### Do aerospace buyers use search engines?
 
 Supplier-development and procurement engineers do, especially for special processes and capacity.
 
+#### Can we mention programmes we supply?
+
 Only with written permission. Many customers do not allow it.
+
+#### Will you guarantee contracts?
 
 No. We improve visibility and credibility and report real inquiry data.
 
+#### Is Hurfi Global located near aerospace clusters?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with suppliers anywhere in China remotely.
+
+#### How do we begin?
 
 Book a free consultation to review your site, capabilities and certifications.
 

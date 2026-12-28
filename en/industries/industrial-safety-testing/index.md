@@ -191,19 +191,35 @@ Questions
 
 ## Questions from industrial safety and testing manufacturers
 
+#### How should we show certificates?
+
 With certifying body, certificate number, standard, models covered and validity, and a link to verify where possible.
+
+#### Are voluntary certificates useful?
 
 Not as proof of EU compliance; the Commission says they have no value in market surveillance checks. Do not present them as such.
 
+#### Can we target searches by standard number?
+
 Yes. Standard numbers are specific searches used by serious buyers.
+
+#### Should we sell through distributors?
 
 Often yes for PPE and instruments. The site should support both distributors and direct buyers.
 
+#### Can you write technical safety content?
+
 Yes, from your technical team’s input; they approve all claims.
+
+#### Will you guarantee orders?
 
 No. We improve visibility and credibility and report real data.
 
+#### Where is Hurfi Global based?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and certificates.
 

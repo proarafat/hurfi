@@ -158,21 +158,39 @@ Questions
 
 ## Questions from Xiamen manufacturers
 
+#### Does Hurfi Global have an office in Xiamen?
+
 No. Hurfi Global does not have an office or staff in Xiamen. We work with Xiamen manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We are adding a new product line. Should it get its own website?
 
 Usually not. A clear section on your main site, with its own product pages, benefits from the trust your site already has. A separate site starts from zero.
 
+#### How do we show quality without naming customers?
+
 Describe processes, inspection equipment, certificates and anonymised test reports. These convince buyers more than logos you are not allowed to use.
+
+#### Should we target Google or B2B marketplaces?
 
 Both can work. Marketplaces bring inquiries inside the platform; your own site is where buyers check you and where search traffic arrives. We help with the site and search side.
 
+#### Our site is slow from abroad. Does that matter?
+
 Yes. Slow pages lose buyers before they read anything. We measure speed from outside China and fix images, hosting and scripts.
+
+#### Can you write for pharmaceutical or medical products?
 
 Yes, carefully. We state registrations and GMP status exactly as your documents show, and your regulatory team approves the text.
 
+#### Do you run Google Ads?
+
 Yes, as part of digital marketing, when there is a clear product and market to target and conversion tracking is in place.
 
+#### Can you guarantee more inquiries?
+
 No. We plan for qualified inquiries and report them honestly from your own accounts. We do not promise numbers or rankings.
+
+#### How do we get started?
 
 Book a free consultation. We review your site and product lines and suggest where to begin.
 

@@ -145,21 +145,39 @@ Questions
 
 ## Common questions
 
+#### What makes an industrial product page rank?
+
 Clear relevance to the search — a descriptive title, specifications in text, application content — plus a site that is crawlable, fast and trusted.
+
+#### Should every variant have its own page?
 
 Usually not. Group minor variants in a table on one page. Give separate pages to products that buyers search for separately.
 
+#### Are PDF datasheets bad for SEO?
+
 Not bad, but not enough. Put the key specifications on the HTML page and offer the PDF too.
+
+#### Does Google use the keywords meta tag?
 
 No. Google states that it does not use the keywords meta tag.
 
+#### Which structured data should B2B product pages use?
+
 Usually Product snippets markup, which Google describes for non-purchase pages. Mark up only what is visible.
+
+#### Can we list CE or other certificates?
 
 Yes, if you hold them for that product. Name the product, scope and holder. The manufacturer is responsible for CE conformity assessment.
 
+#### Should we show prices?
+
 For configured or custom products, often not. Explain what affects price and invite an RFQ.
 
+#### How long should a product page be?
+
 As long as it needs to answer the buyer’s questions. Specifications, applications, compliance and an RFQ form usually take more than a paragraph.
+
+#### Can Hurfi Global write our product pages?
 
 Yes. We draft them from your documents with your engineers and you approve every technical statement.
 

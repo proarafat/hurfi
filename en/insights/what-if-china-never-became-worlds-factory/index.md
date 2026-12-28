@@ -142,9 +142,15 @@ Questions
 
 ## Frequently asked questions
 
+#### How much of the world's manufacturing happens in China?
+
 About 28% of global manufacturing value added in 2023, worth roughly $4.66 trillion. By gross output, China made about one-third of the world's manufactured goods in 2020.
 
+#### Did Chinese manufacturing really make things cheaper?
+
 Yes. Chinese imports lowered the US manufacturing price index by about 7.6% between 2000 and 2006, and solar module prices fell by about 99.8% between 1975 and 2024.
+
+#### Who gained the most?
 
 Lower-income households and developing countries, where a small price difference decides whether people can afford a phone, a solar panel or a machine at all.
 

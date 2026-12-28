@@ -199,19 +199,35 @@ Questions
 
 ## Questions from automotive components manufacturers
 
+#### Do overseas automotive buyers really source online?
+
 Yes. Engineers search by part, material, process and approval, and check your website before an audit.
+
+#### Should we publish part numbers and drawings?
 
 Publish part numbers and drawings you own. Keep customer drawings and confidential programmes off the site.
 
+#### Can we say we supply a well-known car brand?
+
 Only with written permission. Otherwise describe the vehicle segment, the component and the volume.
+
+#### Do we need IATF 16949 before we market abroad?
 
 OEM and Tier 1 programmes usually ask for it; many aftermarket buyers accept ISO 9001 with strong test data. Say exactly what you hold.
 
+#### How should aftermarket suppliers handle OE numbers?
+
 Use OE numbers as cross-references, state that parts are replacements, and keep fitment data accurate and up to date.
+
+#### Will you guarantee rankings or orders?
 
 No. We improve how buyers find and evaluate you, and we report real search and enquiry data.
 
+#### Where is Hurfi Global based?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site, part range and target markets.
 

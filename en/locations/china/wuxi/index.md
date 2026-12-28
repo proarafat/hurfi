@@ -74,9 +74,15 @@ Questions
 
 ## Questions from Wuxi manufacturers
 
+#### Do you have an office in Wuxi?
+
 No. Hurfi Global works with Wuxi manufacturers remotely from Xi’an and Bogura.
 
+#### Our company is in several of these clusters. Do we need several websites?
+
 Usually one site with clear sections is better than several thin ones. We decide this with you after reviewing your product lines.
+
+#### Where do the facts on this page come from?
 
 From the Wuxi Industry and Information Technology Bureau. The source is listed below with the date we checked it.
 

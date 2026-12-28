@@ -154,21 +154,39 @@ Questions
 
 ## Questions from Foshan manufacturers
 
+#### Does Hurfi Global have an office in Foshan?
+
 No. Hurfi Global does not have an office or staff in Foshan. We work with Foshan manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### Our US orders dropped. Can a website help us find other markets?
 
 A website cannot replace lost demand on its own, but market pages, search work and campaigns aimed at chosen regions can help new buyers find you. We plan them with you market by market.
 
+#### We sell through distributors. Should we still have a strong website?
+
 Yes. Distributors and their customers check the factory online. A clear site supports your partners and shows new ones what you offer.
+
+#### Our catalogue is a 200-page PDF. Is that enough?
 
 Keep the PDF for download, but buyers and Google need the products as web pages with text specifications they can search.
 
+#### Can you show our showroom and factory on the site?
+
 Yes. Real photos and short videos of showrooms, lines and packing are among the strongest trust signals for furniture and appliance buyers.
+
+#### Which certifications should we show?
 
 The ones you actually hold, on the product pages they cover, with the market each applies to.
 
+#### Do you write in Spanish or Arabic too?
+
 We can add language versions for markets you sell to, set up with the right language tags. We start with English.
 
+#### Can you guarantee more orders?
+
 No. We plan for more qualified inquiries and report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which product series and markets matter most.
 

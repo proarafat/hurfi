@@ -92,9 +92,15 @@ Hurfi Global 团队 · 2026年10月16日
 
 ## 常见问题
 
+#### 需要展示客户名称吗？
+
 不需要。很多工厂做不到。靠能力、工艺、设备和质量证据，同样可以在不点名客户的情况下建立信任。
 
+#### 评价和评分重要吗？
+
 只有在真实、可核查时才重要。来路不明的评分是警示信号，不是信任信号。
+
+#### Hurfi Global 能帮我们检查网站上的这些问题吗？
 
 可以。[网站检查](https://hurfi.com/book-consultation/#book-form)涵盖这些要点。另见[网站建设](https://hurfi.com/services/website-development/).
 

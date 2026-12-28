@@ -189,19 +189,35 @@ Questions
 
 ## Questions from HVAC and building systems manufacturers
 
+#### Should we publish full performance tables?
+
 Yes for standard rating points. Consultants shortlist on data; detailed selections can follow by request.
+
+#### How do we present refrigerant changes?
 
 Accurately: which models use which refrigerant now, and what is planned. Do not announce products that are not available.
 
+#### Do we need separate sites for distributors and consultants?
+
 No. One site with clear sections and downloads for each audience usually works.
+
+#### Can you write technical HVAC content?
 
 Yes, from your engineers’ material and data sheets; your team approves every technical statement.
 
+#### Which markets should we start with?
+
 Those where you already have distributors or approvals. Each market page should answer local rules and climate questions.
+
+#### Will you guarantee rankings or orders?
 
 No. We improve how you are found and evaluated and report real search and inquiry data.
 
+#### Does Hurfi Global have an office near our factory?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers across China remotely.
+
+#### How do we begin?
 
 Book a free consultation; we review your site and ranges and suggest the first steps.
 

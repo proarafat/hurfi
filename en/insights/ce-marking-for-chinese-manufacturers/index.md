@@ -130,13 +130,23 @@ Questions
 
 ## Common questions
 
+#### Is CE marking a quality mark?
+
 No. CE marking declares conformity with the EU legislation that applies to the product. It is not an EU approval, not a safety certificate issued by an authority, and not an indication of origin.
+
+#### Can a Chinese manufacturer self-certify?
 
 For many product families, yes: the manufacturer completes the conformity assessment, builds the technical file and signs the EU declaration of conformity. Where the legislation requires a notified body, self-declaration is not enough.
 
+#### Which directive applies to my product?
+
 The one that covers the product family: for example 2006/42/EC for machinery until 20 January 2027, 2014/30/EU for electromagnetic compatibility, 2014/35/EU for low voltage equipment and 2014/53/EU for radio equipment. A product can fall under more than one.
 
+#### What is the difference between a CE certificate and a declaration of conformity?
+
 There is no general “CE certificate” in EU law. The binding documents are the EU declaration of conformity, signed by the manufacturer, and the technical file that supports it. Certificates from non-notified bodies do not prove compliance.
+
+#### How long must the technical file be kept?
 
 Most harmonisation legislation requires the manufacturer to keep the technical file and the declaration available for about ten years after the product is placed on the market. The exact period is set by the legislation for that product family.
 

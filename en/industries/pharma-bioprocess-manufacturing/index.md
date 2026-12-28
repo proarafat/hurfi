@@ -107,9 +107,15 @@ Questions
 
 ## Questions factories ask
 
+#### Can you say our equipment is GMP compliant?
+
 We describe the design features and documents you provide. Compliance claims must be worded by your quality team.
 
+#### Do you help with technical documentation?
+
 We help present it on the website. The documents themselves come from your engineering and quality teams.
+
+#### Do you guarantee leads or rankings?
 
 No. Long evaluation cycles make honest reporting more important, not less.
 

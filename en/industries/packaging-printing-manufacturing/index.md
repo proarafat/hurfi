@@ -198,19 +198,35 @@ Questions
 
 ## Questions from packaging and printing manufacturers
 
+#### Should we write about the EU packaging rules?
+
 Yes, factually and with links to the official sources, and without giving legal advice.
+
+#### Can we claim our packaging is recyclable?
 
 Only where you can document it for the specific material and market.
 
+#### Should we show prices?
+
 Price bands or MOQ tiers can help. Custom work is usually quoted.
+
+#### Can we show brands we produce for?
 
 With permission. Otherwise describe the category and format.
 
+#### Do packaging buyers search online?
+
 Yes, especially for specific formats, materials and sustainable options.
+
+#### Will you guarantee orders?
 
 No. We improve visibility and evaluation and report real data.
 
+#### Where is Hurfi Global based?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and products.
 

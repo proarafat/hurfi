@@ -156,21 +156,39 @@ Questions
 
 ## Questions from Wenzhou manufacturers
 
+#### Does Hurfi Global have an office in Wenzhou?
+
 No. Hurfi Global does not have an office or staff in Wenzhou. We work with Wenzhou manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### There are hundreds of similar suppliers in Wenzhou. How do we stand out online?
 
 With specifics: ratings, standards, test steps, real photos and clear order terms. Most competitor sites stay generic, so detail is a real advantage.
 
+#### Should we list prices?
+
 Usually not exact prices, but MOQ ranges, price drivers and payment terms help buyers decide whether to ask.
+
+#### Can you build pages in other languages?
 
 Yes, for markets you sell to. We set them up with proper language tags so Google shows the right version.
 
+#### Our footwear exports fell. Can a website help?
+
 A site cannot change demand, but it can help you reach new brand buyers and markets with clear sampling, materials and compliance information.
+
+#### Do you work with family-owned factories without an export team?
 
 Yes. We keep the site simple to maintain and write it with whoever handles sales today.
 
+#### Can you help with LinkedIn?
+
 Yes. Social media management includes LinkedIn posts that show your products, tests and people.
 
+#### Do you promise a number of inquiries?
+
 No. We plan for qualified inquiries and report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which product series matters most.
 

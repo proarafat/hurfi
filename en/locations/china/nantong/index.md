@@ -160,23 +160,43 @@ Questions
 
 ## Questions from Nantong manufacturers
 
+#### Does Hurfi Global have an office in Nantong?
+
 No. Hurfi Global does not have an office or staff in Nantong. We work with Nantong manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We build ships and offshore equipment. Does SEO matter?
 
 Buyers and engineers research suppliers online before short-listing. A site with approvals and references supports every bid.
 
+#### We are a textile maker. What should the site show?
+
 Collections, fibre content, weights, finishes, test standards, MOQs and real product photos.
+
+#### Can one website serve both equipment and textile buyers?
 
 Yes, if it has separate paths. Otherwise each group meets content it does not need.
 
+#### Can you write accurate technical English?
+
 With your engineers, yes. We draft from your documents and your team approves every statement.
+
+#### We export through Shanghai. Should we say so?
 
 Yes. Name the ports you really use. Buyers care about routes and terms, not just your address.
 
+#### Do you run Google Ads for industrial products?
+
 Yes. We start small, with a few products and countries, after RFQ tracking is in place.
+
+#### Can LinkedIn help us reach buyers?
 
 Often, particularly for equipment. Social media management covers regular posts about projects and products.
 
+#### Can you guarantee first-page rankings?
+
 No. No honest agency can. You see the real numbers in your own Search Console.
+
+#### How do we start?
 
 Book a free consultation and tell us which product and market to start with.
 

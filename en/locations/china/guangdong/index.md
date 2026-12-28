@@ -137,21 +137,39 @@ Questions
 
 ## Questions from Guangdong manufacturers
 
+#### Does Hurfi Global have an office in Guangdong?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Guangdong; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Guangdong cities do you have guides for?
 
 Shenzhen, Guangzhou, Dongguan, Foshan, Zhongshan, Zhuhai and Huizhou, plus a short sourced profile of Jiangmen on this page. We add more as we check their official data.
 
+#### My city is not on this page. Can you still help?
+
 Yes. We work with manufacturers anywhere in Guangdong remotely. Tell us what you make and where you sell.
+
+#### There are so many Guangdong suppliers. How do we stand out online?
 
 With detail competitors leave out: specifications in text, real factory photos, certificates per market, clear MOQs and lead times.
 
+#### Do Guangdong exporters still need SEO if they go to fairs?
+
 Yes. Buyers search before and after fairs, and many never attend. Search brings the buyers you did not meet.
+
+#### Can you work with our team in Chinese?
 
 Yes. We work in Chinese and English.
 
+#### Do you run Google Ads and LinkedIn for Guangdong factories?
+
 Yes, as part of digital marketing and social media management, for chosen products and markets.
 
+#### Can you guarantee rankings or orders?
+
 No. Nobody can. We report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which product and market to start with.
 

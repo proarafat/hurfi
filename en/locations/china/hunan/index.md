@@ -113,21 +113,39 @@ Questions
 
 ## Questions from Hunan manufacturers
 
+#### Does Hurfi Global have an office in Hunan?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Hunan; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Hunan cities do you have guides for?
 
 Changsha, plus a short sourced profile of Zhuzhou on this page.
 
+#### Can you help factories outside the cities listed here?
+
 Yes. Many of the factories we talk to are outside the big cities. We work across Hunan remotely.
+
+#### Our US exports fell. What next?
 
 Pick markets you can serve — ASEAN grew in 2025 — and build pages with the specifications, service and terms buyers there need.
 
+#### We make machinery. What should the site show?
+
 Specifications, applications, service, spare parts and references, per machine family.
+
+#### Can you write about heavy equipment correctly?
 
 With your engineers, yes. Your team approves every technical statement.
 
+#### Do you run Google Ads and LinkedIn?
+
 Yes. We usually start with search ads for one product family and regular LinkedIn posts.
 
+#### Can you guarantee rankings or orders?
+
 No. We show you real results from your own accounts, including what is not working yet.
+
+#### How do we start?
 
 Book a free consultation and send us your website and catalogue beforehand if you can.
 

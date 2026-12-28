@@ -134,21 +134,39 @@ Questions
 
 ## Common questions
 
+#### Is Google Ads useful for B2B manufacturers?
+
 It can be, for products with clear search demand and a landing page that answers buyers. It works best alongside SEO, not instead of it.
+
+#### What should count as a conversion?
 
 Actions that show buying intent: RFQ form submissions, quote request emails, WhatsApp or phone clicks. GA4 recommends a generate_lead event for form and request submissions.
 
+#### Do we need conversion tracking to use Smart Bidding?
+
 Yes. Google Ads Help states that Smart Bidding needs conversion tracking enabled, and some strategies need a minimum amount of conversion data.
+
+#### Which location setting should we use?
 
 Google recommends “Presence or Interest” as a best practice on Search, but explains when “Presence” makes sense. Choose based on where you can actually sell, and check the location report.
 
+#### How much budget do we need?
+
 Enough to collect meaningful data on a few products and markets. We set a test budget with you and judge it by cost per qualified inquiry.
+
+#### Should we send ads to our home page?
 
 No. Send each ad group to the product page that matches the search.
 
+#### How do we stop irrelevant clicks?
+
 Use specific keywords, add negative keywords and review the search terms report weekly.
 
+#### Can you guarantee a number of leads from ads?
+
 No. Results depend on product, market, price and competition. We report honestly from your own account.
+
+#### Can Hurfi Global manage our Google Ads?
 
 Yes, through our digital marketing service. The account stays in your company’s name.
 

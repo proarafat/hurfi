@@ -154,21 +154,39 @@ Questions
 
 ## Questions from Zhengzhou manufacturers
 
+#### Does Hurfi Global have an office in Zhengzhou?
+
 No. Hurfi Global does not have an office or staff in Zhengzhou. We work with Zhengzhou manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We supply components to large manufacturers. Does our website matter?
 
 Yes. Purchasing and quality teams check new suppliers online before audits. Clear specifications and quality information help you pass that first screen.
 
+#### Should we mention air freight on the site?
+
 If you offer it, yes. Buyers with urgent or high-value orders want to know their options.
+
+#### How do we present batteries safely and accurately?
 
 State chemistry, ratings, tests and transport classifications exactly as your documents show, and keep them up to date.
 
+#### Can you add structured data for products?
+
 Yes, where it fits the page. It helps search engines read product information, though it does not guarantee rich results.
+
+#### Do we need a separate site for each product line?
 
 Usually not. Sections on one strong site benefit from shared trust and links.
 
+#### Can you run campaigns for specific countries?
+
 Yes, as part of digital marketing, with RFQ tracking set up first.
 
+#### Can you guarantee rankings?
+
 No. We build and measure honestly and report from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and send us your main product list.
 

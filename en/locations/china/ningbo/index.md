@@ -156,21 +156,39 @@ Questions
 
 ## Questions from Ningbo manufacturers
 
+#### Does Hurfi Global have an office in Ningbo?
+
 No. We have no office or staff in Ningbo. We work with Ningbo manufacturers remotely by WeChat, email and video, from Xi’an and Bogura.
+
+#### We are a single-champion company. Can we say that on our website?
 
 Yes, if you hold the designation. State the product it covers and the year, and link to the official list if one is published. Do not extend it to products it does not cover.
 
+#### Most of our business is with a few large customers. Why invest in a website?
+
 To reduce that dependence. New buyers search by product and specification; a website that ranks for those searches brings inquiries you would not otherwise get.
+
+#### Should we show prices?
 
 For custom parts, usually not. Show what drives the price — material, volume, tolerance, finish — and invite an RFQ with drawings.
 
+#### How do we handle many product variants?
+
 Use one page per product family with a variant table, rather than hundreds of near-identical pages. Thin, repeated pages can hurt more than help.
+
+#### Do you work with mould and tooling makers?
 
 Yes. Tooling buyers want capacity, steel grades, tool life, trial process and lead time. We help you present those clearly.
 
+#### Can you help us reach buyers in specific countries?
+
 Yes, through English pages written for those markets, search targeting and, where it fits, paid campaigns aimed at those countries.
 
+#### Can you guarantee a number of inquiries?
+
 No. We plan for qualified inquiries and report them honestly from your own accounts, but we do not promise a number.
+
+#### What is the first step?
 
 A free consultation: we review your website and products, and suggest which pages and searches to start with.
 

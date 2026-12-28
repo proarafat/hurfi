@@ -75,9 +75,15 @@ Questions
 
 ## Questions from Hefei manufacturers
 
+#### Do you have an office in Hefei?
+
 No. Hurfi Global works with Hefei manufacturers remotely from Xi’an and Bogura.
 
+#### Most of our customers are in China. Is an export website still useful?
+
 If you plan to sell abroad, overseas buyers will look for you online before they reply to an email. A clear English site supports that first check.
+
+#### Where do the facts on this page come from?
 
 From an Anhui Economic News report citing the Hefei Statistics Bureau. The source is listed below with the date we checked it.
 

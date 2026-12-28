@@ -154,21 +154,39 @@ Questions
 
 ## Questions from Chongqing manufacturers
 
+#### Does Hurfi Global have an office in Chongqing?
+
 No. Hurfi Global does not have an office or staff in Chongqing. We work with Chongqing manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We export motorcycles through dealers. What should the website do?
 
 Help dealers check you: models, certifications, parts, training and terms. A dealer page with a short application form works well.
 
+#### Should part numbers be on the website?
+
 Yes, as searchable text where possible. Many buyers search by part number.
+
+#### Can you build pages in other languages for dealer markets?
 
 Yes, with correct language tags so Google shows the right version to the right users.
 
+#### How do we explain rail and sea routes?
+
 Describe the routes you actually use and typical transit ranges, and keep it updated.
+
+#### We are a parts supplier, not a brand. Is SEO still useful?
 
 Yes. Buyers search for part types and specifications; detailed pages can be found for those searches.
 
+#### Do you run Google Ads?
+
 Yes, as part of digital marketing, for chosen models and countries.
 
+#### Can you guarantee results?
+
 No. We plan for qualified inquiries and report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us your main models and markets.
 

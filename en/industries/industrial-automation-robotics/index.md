@@ -109,9 +109,15 @@ Questions
 
 ## Questions factories ask
 
+#### Which buyers does this work target?
+
 System integrators, machine builders, distributors and end-user engineering teams outside China who compare automation suppliers before a project.
 
+#### Do you guarantee leads or rankings?
+
 No. We set up the site, search and content so qualified buyers can find and understand you, and we report what happens in search and inquiries.
+
+#### We sell mostly through distributors. Is a website still worth it?
 
 Yes. Distributors and their customers still check the manufacturer’s own site for specifications, documentation and proof that the factory is real.
 

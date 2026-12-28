@@ -156,23 +156,43 @@ Questions
 
 ## Questions from Taizhou manufacturers
 
+#### Does Hurfi Global have an office in Taizhou?
+
 No. Hurfi Global does not have an office or staff in Taizhou, Zhejiang. We work with Taizhou manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We sell mostly through trading companies. Why a website?
 
 To win direct buyers and to make traders’ customers trust you as the factory. Both need a clear, honest site.
 
+#### We have hundreds of pump models. Where do we start?
+
 With your best-selling series. We build one strong template and add series in batches.
+
+#### Should we show that we are a factory?
 
 Yes. Real factory photos, lines and your team are some of the strongest trust signals.
 
+#### Can you handle pharmaceutical content?
+
 Carefully. We publish only registrations and certifications you hold, approved by your regulatory team.
+
+#### There are thousands of exporters in Taizhou. How do we stand out?
 
 With specifics: models, test data, certifications and real factory proof. Our guide to [standing out in an industrial cluster](https://hurfi.com/en/insights/standing-out-in-an-industrial-cluster/) explains how.
 
+#### Do you run Google Ads for pumps or parts?
+
 Yes, for named series in chosen markets, with tracking set up first.
+
+#### Can social media help?
 
 Yes. Social media management covers posts about products, tests and shipments on the channels buyers use.
 
+#### Can you guarantee first-page rankings?
+
 No. We set realistic goals and show you the results in your own Search Console, good or bad.
+
+#### How do we start?
 
 Book a free consultation and tell us which series and market to start with.
 

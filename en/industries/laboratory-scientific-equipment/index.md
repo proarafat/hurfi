@@ -109,9 +109,15 @@ Questions
 
 ## Questions factories ask
 
+#### Do our application notes need to be original?
+
 Yes. They should come from your own testing. We help turn them into clear pages.
 
+#### Can you target several countries?
+
 Yes, with pages that reflect each market’s standards and distributor structure.
+
+#### How do you report results?
 
 With search and inquiry data from your own accounts. No invented numbers.
 

@@ -250,23 +250,43 @@ Questions
 
 ## Questions about website development in Guangzhou
 
+#### What does a website development agency in Guangzhou provide?
+
 It helps businesses plan, design, develop and maintain websites: corporate websites, B2B websites, e-commerce platforms, product catalogues, landing pages and custom functionality. The right scope depends on your products, customers, technical requirements and objectives.
+
+#### How much does website development cost in Guangzhou?
 
 It depends on the number of pages, design complexity, functionality, integrations and content. An e-commerce platform or custom B2B website needs a different scope from a basic corporate website. Contact us for a project-specific quotation.
 
+#### How long does it take to develop a business website?
+
 It depends on the structure, number of pages, functionality and when approved content is ready. A simple corporate website takes less time than a custom e-commerce or multilingual B2B platform. We agree the scope and schedule before starting.
+
+#### Can Hurfi Global develop websites for Guangzhou manufacturers?
 
 Yes. Our website work focuses on Chinese manufacturers, suppliers and B2B businesses: company profiles, product catalogues, technical specifications, manufacturing capability pages and enquiry forms, planned around the information your international buyers need.
 
+#### Which website platform is suitable for a Guangzhou business?
+
 WordPress suits corporate and content-led B2B websites, Shopify suits e-commerce, and custom development fits specific functionality or integrations. Consider maintenance, scalability and your team’s ability to manage content.
+
+#### Can you build an English website for Chinese exporters?
 
 Yes. We build English B2B websites with product information, company capabilities, technical specifications and RFQ forms. Your technical team should review product details and commercial claims before publication so buyers receive accurate information.
 
+#### Can you integrate a CRM into a business website?
+
 Yes. Depending on the project, website forms can connect to platforms such as HubSpot or Zoho. Fields, data flow, access permissions and CRM configuration are agreed before development begins.
+
+#### Does Hurfi Global provide website redesign and speed optimisation?
 
 Yes. Before recommending a rebuild, we review your current site’s structure, content, technical condition and user journey. Some projects only need targeted improvements.
 
+#### Does Hurfi Global have an office in Guangzhou?
+
 No. We have no office or staff in Guangzhou. We work with Guangzhou businesses remotely over WeChat, email and video calls from our offices in Xi’an, China, and Bogura, Bangladesh.
+
+#### How can I get started with Hurfi Global?
 
 Book a free 30-minute strategy call. Have your current website address, product information, target export markets and the main improvements you want ready, and we will discuss suitable options with no obligation.
 

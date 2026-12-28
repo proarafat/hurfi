@@ -148,17 +148,31 @@ Questions
 
 ## Common questions
 
+#### Where do these figures come from?
+
 From the 2025 statistical bulletins of each province or city, published by their statistics bureaus. Every figure is listed in the sources below.
+
+#### Do these figures predict my sales?
 
 No. They describe whole regions. Use them for context and check your own orders and inquiries.
 
+#### Should we stop selling to the United States?
+
 That is a business decision we cannot make for you. Many exporters are adding markets rather than leaving one.
+
+#### Which markets should we target next?
 
 The ones where you hold the right certifications, can quote the right terms and already have some customers or interest.
 
+#### How many market pages should we build?
+
 Start with two or three strong ones. Thin pages for every country rarely help buyers or search.
 
+#### Do we need translated sites?
+
 Only where buyers prefer another language and you can answer them in it.
+
+#### Can Hurfi Global guarantee results in new markets?
 
 No. Nobody can. We plan carefully and report honestly from your own data.
 

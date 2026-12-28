@@ -16,6 +16,8 @@ China has thousands of factories for every product. US & Western buyers shortlis
 
 Search a city, a province, or an industry. Hurfi Global works with B2B manufacturers in these markets.
 
+#### Main industries
+
 - [Industrial Automation & Robotics](https://hurfi.com/en/industries/industrial-automation-robotics/)
 - [Electronics & Semiconductor](https://hurfi.com/en/industries/electronics-semiconductor/)
 - [EV & E-Mobility](https://hurfi.com/en/industries/ev-e-mobility/)
@@ -28,6 +30,9 @@ Search a city, a province, or an industry. Hurfi Global works with B2B manufactu
 - [Data Centers & Digital Infrastructure](https://hurfi.com/en/industries/data-centers-digital-infrastructure/)
 - [Optics & Photonics](https://hurfi.com/en/industries/optics-photonics/)
 - [Pharma & Bioprocess Manufacturing](https://hurfi.com/en/industries/pharma-bioprocess-manufacturing/)
+
+#### Main locations
+
 - Shenzhen
 - Guangzhou
 - Dongguan
@@ -318,6 +323,8 @@ Open a province to reach its manufacturing cities.
 
 The industry is named beside each city in this list.
 
+#### Anhui 16
+
 [Anhui province guide](https://hurfi.com/en/locations/china/anhui/)
 
 Hurfi Global helps B2B manufacturers and suppliers in Anqing, Anhui with websites, SEO, and digital marketing.
@@ -354,6 +361,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Wuhu, Anhui with websites,
 
 Hurfi Global helps B2B manufacturers and suppliers in Xuancheng, Anhui with websites, SEO, and digital marketing.
 
+#### Fujian 9
+
 [Fujian province guide](https://hurfi.com/en/locations/china/fujian/)
 
 Hurfi Global helps B2B manufacturers and suppliers in Fuzhou, Fujian Coast with websites, SEO, and digital marketing.
@@ -373,6 +382,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Putian, Fujian with websit
 Hurfi Global helps B2B manufacturers and suppliers in Sanming, Fujian with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Zhangzhou, Fujian Coast with websites, SEO, and digital marketing.
+
+#### Gansu 12
 
 Hurfi Global helps B2B manufacturers and suppliers in Baiyin, Gansu with websites, SEO, and digital marketing.
 
@@ -397,6 +408,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Tianshui, Gansu with websi
 Hurfi Global helps B2B manufacturers and suppliers in Wuwei, Gansu with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Zhangye, Gansu with websites, SEO, and digital marketing.
+
+#### Guangdong 21
 
 [Guangdong province guide](https://hurfi.com/en/locations/china/guangdong/)
 
@@ -434,6 +447,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Zhanjiang, Guangdong with 
 
 Hurfi Global helps B2B manufacturers and suppliers in Zhaoqing, Guangdong with websites, SEO, and digital marketing.
 
+#### Guizhou 6
+
 Hurfi Global helps B2B manufacturers and suppliers in Anshun, Guizhou with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Bijie, Guizhou with websites, SEO, and digital marketing.
@@ -446,6 +461,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Tongren, Guizhou with webs
 
 Hurfi Global helps B2B manufacturers and suppliers in Zunyi, Guizhou with websites, SEO, and digital marketing.
 
+#### Hainan 4
+
 Hurfi Global helps B2B manufacturers and suppliers in Danzhou, Hainan with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Haikou, Hainan with websites, SEO, and digital marketing.
@@ -453,6 +470,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Haikou, Hainan with websit
 Hurfi Global helps B2B manufacturers and suppliers in Sanya, Hainan with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Shansha, Hainan with websites, SEO, and digital marketing.
+
+#### Hebei 11
 
 Hurfi Global helps B2B manufacturers and suppliers in Baoding, Hebei with websites, SEO, and digital marketing.
 
@@ -475,6 +494,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Tangshan, Beijing–Tianji
 Hurfi Global helps B2B manufacturers and suppliers in Xingtai, Hebei with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Zhangjiakou, Hebei with websites, SEO, and digital marketing.
+
+#### Heilongjiang 12
 
 Hurfi Global helps B2B manufacturers and suppliers in Daqing, Heilongjiang with websites, SEO, and digital marketing.
 
@@ -499,6 +520,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Shuangyashan, Heilongjiang
 Hurfi Global helps B2B manufacturers and suppliers in Suihua, Heilongjiang with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Yichun, Heilongjiang with websites, SEO, and digital marketing.
+
+#### Henan 17
 
 [Henan province guide](https://hurfi.com/en/locations/china/henan/)
 
@@ -538,6 +561,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Zhoukou, Henan with websit
 
 Hurfi Global helps B2B manufacturers and suppliers in Zhumadian, Henan with websites, SEO, and digital marketing.
 
+#### Hubei 12
+
 [Hubei province guide](https://hurfi.com/en/locations/china/hubei/)
 
 Hurfi Global helps B2B manufacturers and suppliers in Ezhou, Hubei with websites, SEO, and digital marketing.
@@ -565,6 +590,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Xianning, Hubei with websi
 Hurfi Global helps B2B manufacturers and suppliers in Xiaogan, Hubei with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Yichang, Hubei with websites, SEO, and digital marketing.
+
+#### Hunan 13
 
 [Hunan province guide](https://hurfi.com/en/locations/china/hunan/)
 
@@ -594,6 +621,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Zhuzhou, Central China wit
 
 [Zhuzhou in the Hunan guide](https://hurfi.com/en/locations/china/hunan/#hub-zhuzhou)
 
+#### Jiangsu 13
+
 [Jiangsu province guide](https://hurfi.com/en/locations/china/jiangsu/)
 
 Hurfi Global helps B2B manufacturers and suppliers in Huaian, Jiangsu with websites, SEO, and digital marketing.
@@ -622,6 +651,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Yangzhou, Jiangsu with web
 
 Hurfi Global helps B2B manufacturers and suppliers in Zhenjiang, Jiangsu with websites, SEO, and digital marketing.
 
+#### Jiangxi 11
+
 Hurfi Global helps B2B manufacturers and suppliers in Fuzhou (Jiangxi), Jiangxi with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Ganzhou, Jiangxi with websites, SEO, and digital marketing.
@@ -644,6 +675,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Yichun, Jiangxi with websi
 
 Hurfi Global helps B2B manufacturers and suppliers in Yingtan, Jiangxi with websites, SEO, and digital marketing.
 
+#### Jilin 8
+
 Hurfi Global helps B2B manufacturers and suppliers in Baicheng, Jilin with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Baishan, Jilin with websites, SEO, and digital marketing.
@@ -659,6 +692,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Siping, Jilin with website
 Hurfi Global helps B2B manufacturers and suppliers in Songyuan, Jilin with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Tonghua, Jilin with websites, SEO, and digital marketing.
+
+#### Liaoning 14
 
 [Liaoning province guide](https://hurfi.com/en/locations/china/liaoning/)
 
@@ -690,9 +725,13 @@ Hurfi Global helps B2B manufacturers and suppliers in Yingkou, Liaoning with web
 
 [Yingkou in the Liaoning guide](https://hurfi.com/en/locations/china/liaoning/#hub-yingkou)
 
+#### Qinghai 2
+
 Hurfi Global helps B2B manufacturers and suppliers in Haidong, Qinghai with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Xining, Qinghai with websites, SEO, and digital marketing.
+
+#### Shaanxi 10
 
 Hurfi Global helps B2B manufacturers and suppliers in Ankang, Shaanxi with websites, SEO, and digital marketing.
 
@@ -719,6 +758,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Xianyang, Shaanxi with web
 Hurfi Global helps B2B manufacturers and suppliers in Yan'an, Shaanxi with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Yulin, Shaanxi with websites, SEO, and digital marketing.
+
+#### Shandong 16
 
 [Shandong province guide](https://hurfi.com/en/locations/china/shandong/)
 
@@ -750,6 +791,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Zaozhuang, Shandong with w
 
 Hurfi Global helps B2B manufacturers and suppliers in Zibo, Shandong with websites, SEO, and digital marketing.
 
+#### Shanxi 11
+
 Hurfi Global helps B2B manufacturers and suppliers in Changzhi, Shanxi with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Datong, Shanxi with websites, SEO, and digital marketing.
@@ -771,6 +814,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Xinzhou, Shanxi with websi
 Hurfi Global helps B2B manufacturers and suppliers in Yangquan, Shanxi with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Yuncheng, Shanxi with websites, SEO, and digital marketing.
+
+#### Sichuan 18
 
 [Sichuan province guide](https://hurfi.com/en/locations/china/sichuan/)
 
@@ -810,6 +855,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Zigong, Sichuan with websi
 
 Hurfi Global helps B2B manufacturers and suppliers in Ziyang, Sichuan with websites, SEO, and digital marketing.
 
+#### Yunnan 8
+
 Hurfi Global helps B2B manufacturers and suppliers in Baoshan, Yunnan with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Kunming, Yunnan with websites, SEO, and digital marketing.
@@ -825,6 +872,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Qujing, Yunnan with websit
 Hurfi Global helps B2B manufacturers and suppliers in Yuxi, Yunnan with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Zhaotong, Yunnan with websites, SEO, and digital marketing.
+
+#### Zhejiang 11
 
 [Zhejiang province guide](https://hurfi.com/en/locations/china/zhejiang/)
 
@@ -849,6 +898,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Taizhou (Zhejiang), Zhejia
 Hurfi Global helps B2B manufacturers and suppliers in Zhoushan, Zhejiang with websites, SEO, and digital marketing.
 
 ### Autonomous Regions
+
+#### Guangxi 14
 
 Hurfi Global helps B2B manufacturers and suppliers in Baise, Guangxi with websites, SEO, and digital marketing.
 
@@ -878,6 +929,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Wuzhou, Guangxi with websi
 
 Hurfi Global helps B2B manufacturers and suppliers in Yulin, Guangxi with websites, SEO, and digital marketing.
 
+#### Inner Mongolia 9
+
 Hurfi Global helps B2B manufacturers and suppliers in Baotou, Inner Mongolia with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Bayannur, Inner Mongolia with websites, SEO, and digital marketing.
@@ -896,6 +949,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Ulanqab, Inner Mongolia wi
 
 Hurfi Global helps B2B manufacturers and suppliers in Wuhai, Inner Mongolia with websites, SEO, and digital marketing.
 
+#### Ningxia 5
+
 Hurfi Global helps B2B manufacturers and suppliers in Guyuan, Ningxia with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Shizuishan, Ningxia with websites, SEO, and digital marketing.
@@ -905,6 +960,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Wuzhong, Ningxia with webs
 Hurfi Global helps B2B manufacturers and suppliers in Yinchuan, Ningxia with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Zhongwei, Ningxia with websites, SEO, and digital marketing.
+
+#### Tibet (Xizang) 6
 
 Hurfi Global helps B2B manufacturers and suppliers in Chamdo, Tibet (Xizang) with websites, SEO, and digital marketing.
 
@@ -918,6 +975,8 @@ Hurfi Global helps B2B manufacturers and suppliers in Shannan, Tibet (Xizang) wi
 
 Hurfi Global helps B2B manufacturers and suppliers in Shigatse, Tibet (Xizang) with websites, SEO, and digital marketing.
 
+#### Xinjiang 4
+
 Hurfi Global helps B2B manufacturers and suppliers in Hami, Xinjiang with websites, SEO, and digital marketing.
 
 Hurfi Global helps B2B manufacturers and suppliers in Karamay, Xinjiang with websites, SEO, and digital marketing.
@@ -928,17 +987,31 @@ Hurfi Global helps B2B manufacturers and suppliers in Urumqi, Xinjiang with webs
 
 ### Municipalities
 
+#### Beijing 1
+
+#### Chongqing 1
+
+#### Shanghai 1
+
+#### Tianjin 1
+
 ### Special Administrative Regions
 
 Special administrative region. Separate rules apply, and no local office is claimed.
 
+#### Hong Kong 1
+
 Hurfi Global helps B2B manufacturers and suppliers in Hong Kong, Hong Kong with websites, SEO, and digital marketing.
+
+#### Macao 1
 
 Hurfi Global helps B2B manufacturers and suppliers in Macao, Macao with websites, SEO, and digital marketing.
 
 ### Separately administered
 
 Taiwan is listed to clarify the claimed province category. It is independently administered, and it is not represented as Hurfi Global coverage.
+
+#### Taiwan 1
 
 Hurfi Global helps B2B manufacturers and suppliers in Taipei, Taiwan with websites, SEO, and digital marketing.
 
@@ -1054,9 +1127,17 @@ Questions
 
 Open a question. The answer shows here, and the others close.
 
+#### Do you have an office in every city listed?
+
 No. The published China contact address is in Xi'an. The other cities are markets in this directory, not offices.
 
+#### Why is Taiwan listed separately?
+
+#### Can you work with a factory in a city that has no page yet?
+
 Yes. This directory is the map. A city page is added only when there is something specific to say.
+
+#### Is the consultation free?
 
 Yes. You get a clear review of your digital presence and the next steps.
 

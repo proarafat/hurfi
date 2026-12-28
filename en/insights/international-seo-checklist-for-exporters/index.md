@@ -156,21 +156,39 @@ Questions
 
 ## Common questions
 
+#### What is international SEO?
+
 It is the work of making a website findable in search engines in more than one country or language: choosing a URL structure, writing each language version, connecting them with hreflang and measuring results by market.
+
+#### Do we need a separate website for every country?
 
 Usually not. Google documents several options; for most manufacturers, one domain with language subdirectories is the easiest to maintain.
 
+#### Is machine translation good enough?
+
 Rarely for product pages. It often gets technical terms and units wrong and misses the words buyers search for. Translate from a well-written English version and have key pages reviewed.
+
+#### What happens if hreflang is wrong?
 
 Google may ignore it. Each version must list itself and the others, and the links must go both ways.
 
+#### Should we redirect visitors by IP address?
+
 It is better to let visitors choose. Automatic redirects can stop buyers and search engines from reaching the version they need.
+
+#### Does hosting in China hurt international SEO?
 
 It can make pages slow for buyers abroad. Many exporters host the export site outside mainland China for speed.
 
+#### Which language should we start with?
+
 English, for most exporters, because it covers many markets. Add other languages where you have buyers and staff who can reply.
 
+#### How do we know it is working?
+
 Search Console shows impressions and clicks by country and page; analytics shows inquiries by market. Look at both.
+
+#### Can Hurfi Global do this for us?
 
 Yes. Our SEO and website development services cover structure, content, hreflang and measurement for exporters.
 

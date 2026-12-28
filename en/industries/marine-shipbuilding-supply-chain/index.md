@@ -192,19 +192,35 @@ Questions
 
 ## Questions from marine and shipbuilding manufacturers
 
+#### We sell mainly to Chinese yards. Why do we need an English website?
+
 Because owners, ship managers and foreign yards increasingly specify equipment themselves, and they research suppliers in English before they accept a maker on the list.
+
+#### How should we show class approvals?
 
 In a table with society, certificate number, product scope and expiry, linked from each product page and kept up to date.
 
+#### Can we mention the yards and owners we supply?
+
 Only with permission. Where names cannot be used, describe the vessel type, size and year.
+
+#### Should we write about green shipping?
 
 Only where you have products or projects to show. Claims about green technology need evidence, and buyers check.
 
+#### Can you help with trade fair follow-up?
+
 Yes. We build fair landing pages and follow-up content so contacts you meet can find the right product information afterwards.
+
+#### Will you guarantee contracts with shipowners?
 
 No. We improve how you are found and evaluated and report what happens in search and inquiries.
 
+#### Is Hurfi Global located in Dalian or Nantong?
+
 No. Hurfi Global’s offices are in Xi’an and Bogura; we work with marine suppliers in any city remotely.
+
+#### Where should we begin?
 
 With a free consultation: we review your site, approvals and references and suggest the first improvements.
 

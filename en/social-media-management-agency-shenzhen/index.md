@@ -190,23 +190,43 @@ Questions
 
 ## Questions about social media management in Shenzhen
 
+#### What does a social media management agency in Shenzhen do?
+
 It helps businesses plan, create, publish and review social media content. Services may include content calendars, company page management, brand storytelling, LinkedIn content, creative design and performance reporting, built around your products, buyers and objectives.
+
+#### Can Hurfi Global manage social media for Shenzhen businesses remotely?
 
 Yes. We discuss your products, audiences, platforms and content requirements online, then agree the content planning, publishing responsibilities, approvals and reporting.
 
+#### How much does social media management cost in Shenzhen?
+
 It depends on the number of platforms, content volume, design requirements, publishing frequency and reporting. Advertising spend is separate. Contact us for a proposal based on your requirements.
+
+#### Which social media platforms should Shenzhen manufacturers use?
 
 It depends on your audience, industry and markets. LinkedIn suits professional B2B communication; other platforms suit other audiences and formats. Choose platforms by buyer behaviour and business goals rather than trying to maintain every channel.
 
+#### How often should a B2B company publish on social media?
+
 There is no single right frequency. It depends on available content, your audience, the platform and your approval process. Consistent, useful posts about products, capabilities and company news work better than frequent posts without a purpose.
+
+#### Can social media help Shenzhen exporters reach overseas buyers?
 
 It helps exporters present products, explain capabilities and stay professional for international audiences, which supports buyer research and brand awareness. It does not guarantee enquiries or sales; results depend on content, targeting, platform and your wider sales process.
 
+#### What should a Shenzhen manufacturer post on LinkedIn?
+
 Product updates, application examples, manufacturing capabilities, quality-control information, company news, trade show updates and educational content for your industry, using accurate information and genuine company material.
+
+#### Does Hurfi Global create social media graphics and written content?
 
 Yes. Our social media service covers content planning, writing, brand storytelling, LinkedIn management and graphics. The number of posts, graphics, platforms and revisions is confirmed in the project scope before work begins.
 
+#### Does Hurfi Global have an office in Shenzhen?
+
 No. We work with Shenzhen businesses remotely over WeChat, email and video calls. Our offices are in Xi’an, China, and Bogura, Bangladesh.
+
+#### How can I get started with Hurfi Global’s social media management?
 
 Book a free 30-minute strategy call and be ready to explain your products, target buyers, current social profiles and business goals.
 

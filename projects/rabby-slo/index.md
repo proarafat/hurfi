@@ -149,9 +149,15 @@ Rabby Slo 品牌规范。
 
 ## 常见问题
 
+#### Hurfi Global 为 Rabby Slo 做了什么？
+
 搭建英法双语官网 rabbyslo.com，负责全部技术工作，并开发与粉丝持续沟通的互动自动化。
 
+#### 音乐人案例和中国制造企业有什么关系？
+
 问题是相同的：初次关注不会自动变成忠诚或订单。好的官网加上有用的跟进，才能把访客变成联系人。
+
+#### 什么是 AfroTchink？
 
 Rabby Slo 的都市曲风，以贝宁 Tchinkounmè 节奏为基础，随2021年单曲《Ton fantôme continue à saigner》推出。
 

@@ -158,21 +158,39 @@ Questions
 
 ## Questions from Nanjing manufacturers
 
+#### Does Hurfi Global have an office in Nanjing?
+
 No. Hurfi Global does not have an office or staff in Nanjing. We work with Nanjing manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### Our products are highly technical. Can you write about them accurately?
 
 Yes, with your engineers. We draft from your datasheets and test reports, ask questions where something is unclear, and your team approves every technical statement.
 
+#### Should datasheets be PDFs or web pages?
+
 Both. A web page lets Google and buyers read the specifications directly; the PDF is for engineers who need to file it.
+
+#### We sell to regulated markets. How do you handle claims?
 
 We state registrations, certifications and intended use exactly as your documents show, and we avoid health or performance claims your regulatory team has not approved.
 
+#### Can you build a site that serves both distributors and end users?
+
 Yes. We separate pages for distributors (pricing structure, territories, support) from pages for end users (applications and specifications).
+
+#### Which searches should a Nanjing instrument maker target?
 
 Product-type and specification searches — for example a measurement type plus range or standard — usually bring better RFQs than broad terms.
 
+#### Do you run Google Ads for technical products?
+
 Yes, as part of digital marketing, for named products in chosen countries, once conversion tracking is in place.
 
+#### Can you guarantee rankings?
+
 No. Nobody can. We build and measure honestly and report from your own Search Console and analytics.
+
+#### How do we start?
 
 Book a free consultation. We review your current site and one product family, and suggest what to fix first.
 

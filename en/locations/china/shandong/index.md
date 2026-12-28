@@ -113,21 +113,39 @@ Questions
 
 ## Questions from Shandong manufacturers
 
+#### Does Hurfi Global have an office in Shandong?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Shandong; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Shandong cities do you have guides for?
 
 Qingdao, Jinan, Yantai and Weifang.
 
+#### My city is not listed. Can you still help?
+
 Yes. We work with manufacturers anywhere in Shandong remotely.
+
+#### We sell heavy equipment. Does online marketing work?
 
 Yes. Equipment buyers research online long before they request a quote, and they judge suppliers by their technical information.
 
+#### Our buyers are in Korea and Japan. Do we need those languages?
+
 If you sell there, well-translated pages with correct language tags can help. English remains the base.
+
+#### Do you write about chemicals and batteries?
 
 Yes, using only specifications, registrations and claims your technical team approves.
 
+#### Do you run Google Ads?
+
 Yes, for chosen products and countries.
 
+#### Can you guarantee results?
+
 No. We report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which product and market come first.
 

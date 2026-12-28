@@ -189,19 +189,35 @@ Questions
 
 ## Questions from mining and mineral processing manufacturers
 
+#### Which countries should we target?
+
 Those where your equipment suits the minerals and conditions, and where you can provide service.
+
+#### How do we show performance without client names?
 
 Describe mineral, capacity, country and results; name clients only with permission.
 
+#### Are videos useful?
+
 Very. Buyers want to see machines working under load.
+
+#### Do mining buyers search online?
 
 Engineers and procurement teams research suppliers online, especially for parts and specific machines.
 
+#### Can you help with Spanish, Portuguese or French versions?
+
 Yes, with proper translation and local contact details.
+
+#### Will you guarantee contracts?
 
 No. We improve visibility and credibility and report real inquiries.
 
+#### Where is Hurfi Global based?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and markets.
 

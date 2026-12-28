@@ -169,11 +169,19 @@ Questions
 
 Open a question. The answer shows here, and the others close.
 
+#### What do the campaigns cover?
+
 Search marketing, content, paid advertising, and lead generation for Chinese manufacturers and suppliers.
+
+#### Is the Google Business Profile included?
 
 When the brief needs calls, chats, and direction requests, the profile is part of the work.
 
+#### Is this separate from SEO?
+
 Campaigns can run beside SEO. The call is where we say which one should lead.
+
+#### Is the consultation free?
 
 Yes. You get a clear review of your digital presence and the next steps.
 

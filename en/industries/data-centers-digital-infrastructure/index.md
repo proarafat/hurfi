@@ -109,9 +109,15 @@ Questions
 
 ## Questions factories ask
 
+#### Our customers are contractors, not data centre owners. Who should the site speak to?
+
 Mainly the contractors and integrators who specify and buy your equipment, with clear information they can pass to their clients.
 
+#### Can you publish our project list?
+
 Only projects you can document and have permission to name.
+
+#### Do you guarantee leads or rankings?
 
 No. We report what the work produces, from your own analytics and search data.
 

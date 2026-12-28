@@ -16,6 +16,8 @@ url: https://hurfi.com/locations/china/
 
 搜索城市、省份或行业。Hurfi Global 为这些市场里的 B2B 制造商提供服务。
 
+#### 主要行业
+
 - [工业自动化与机器人](https://hurfi.com/industries/industrial-automation-robotics/)
 - [电子与半导体](https://hurfi.com/industries/electronics-semiconductor/)
 - [电动车与出行](https://hurfi.com/industries/ev-e-mobility/)
@@ -28,6 +30,9 @@ url: https://hurfi.com/locations/china/
 - [数据中心与数字基础设施](https://hurfi.com/industries/data-centers-digital-infrastructure/)
 - [光学与光子](https://hurfi.com/industries/optics-photonics/)
 - [制药与生物工艺制造](https://hurfi.com/industries/pharma-bioprocess-manufacturing/)
+
+#### 主要地区
+
 - 深圳
 - 广州
 - 东莞
@@ -318,6 +323,8 @@ Hurfi Global 为浙江金华的 B2B 制造商和供应商提供网站建设、SE
 
 这个列表里，每个城市旁边写着行业。
 
+#### 安徽16
+
 [安徽省指南](https://hurfi.com/locations/china/anhui/)
 
 Hurfi Global 为安徽安庆的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -354,6 +361,8 @@ Hurfi Global 为安徽芜湖的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为安徽宣城的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 福建9
+
 [福建省指南](https://hurfi.com/locations/china/fujian/)
 
 Hurfi Global 为福建沿海福州的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -373,6 +382,8 @@ Hurfi Global 为福建莆田的 B2B 制造商和供应商提供网站建设、SE
 Hurfi Global 为福建三明的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为福建沿海漳州的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 甘肃12
 
 Hurfi Global 为甘肃白银的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
@@ -397,6 +408,8 @@ Hurfi Global 为甘肃天水的 B2B 制造商和供应商提供网站建设、SE
 Hurfi Global 为甘肃武威的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为甘肃张掖的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 广东21
 
 [广东省指南](https://hurfi.com/locations/china/guangdong/)
 
@@ -434,6 +447,8 @@ Hurfi Global 为广东湛江的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为广东肇庆的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 贵州6
+
 Hurfi Global 为贵州安顺的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为贵州毕节的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -446,6 +461,8 @@ Hurfi Global 为贵州铜仁的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为贵州遵义的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 海南4
+
 Hurfi Global 为海南儋州的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为海南海口的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -453,6 +470,8 @@ Hurfi Global 为海南海口的 B2B 制造商和供应商提供网站建设、SE
 Hurfi Global 为海南三亚的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为海南三沙的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 河北11
 
 Hurfi Global 为河北保定的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
@@ -475,6 +494,8 @@ Hurfi Global 为京津冀唐山的 B2B 制造商和供应商提供网站建设�
 Hurfi Global 为河北邢台的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为河北张家口的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 黑龙江12
 
 Hurfi Global 为黑龙江大庆的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
@@ -499,6 +520,8 @@ Hurfi Global 为黑龙江双鸭山的 B2B 制造商和供应商提供网站建�
 Hurfi Global 为黑龙江绥化的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为黑龙江伊春的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 河南17
 
 [河南省指南](https://hurfi.com/locations/china/henan/)
 
@@ -538,6 +561,8 @@ Hurfi Global 为河南周口的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为河南驻马店的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 湖北12
+
 [湖北省指南](https://hurfi.com/locations/china/hubei/)
 
 Hurfi Global 为湖北鄂州的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -565,6 +590,8 @@ Hurfi Global 为湖北咸宁的 B2B 制造商和供应商提供网站建设、SE
 Hurfi Global 为湖北孝感的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为湖北宜昌的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 湖南13
 
 [湖南省指南](https://hurfi.com/locations/china/hunan/)
 
@@ -594,6 +621,8 @@ Hurfi Global 为华中地区株洲的 B2B 制造商和供应商提供网站建�
 
 [湖南指南中的株洲](https://hurfi.com/locations/china/hunan/#hub-zhuzhou)
 
+#### 江苏13
+
 [江苏省指南](https://hurfi.com/locations/china/jiangsu/)
 
 Hurfi Global 为江苏淮安的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -622,6 +651,8 @@ Hurfi Global 为江苏扬州的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为江苏镇江的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 江西11
+
 Hurfi Global 为江西抚州（江西）的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为江西赣州的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -644,6 +675,8 @@ Hurfi Global 为江西宜春的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为江西鹰潭的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 吉林8
+
 Hurfi Global 为吉林白城的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为吉林白山的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -659,6 +692,8 @@ Hurfi Global 为吉林四平的 B2B 制造商和供应商提供网站建设、SE
 Hurfi Global 为吉林松原的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为吉林通化的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 辽宁14
 
 [辽宁省指南](https://hurfi.com/locations/china/liaoning/)
 
@@ -690,9 +725,13 @@ Hurfi Global 为辽宁营口的 B2B 制造商和供应商提供网站建设、SE
 
 [辽宁指南中的营口](https://hurfi.com/locations/china/liaoning/#hub-yingkou)
 
+#### 青海2
+
 Hurfi Global 为青海海东的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为青海西宁的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 陕西10
 
 Hurfi Global 为陕西安康的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
@@ -719,6 +758,8 @@ Hurfi Global 为陕西咸阳的 B2B 制造商和供应商提供网站建设、SE
 Hurfi Global 为陕西延安的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为陕西榆林的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 山东16
 
 [山东省指南](https://hurfi.com/locations/china/shandong/)
 
@@ -750,6 +791,8 @@ Hurfi Global 为山东枣庄的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为山东淄博的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 山西11
+
 Hurfi Global 为山西长治的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为山西大同的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -771,6 +814,8 @@ Hurfi Global 为山西忻州的 B2B 制造商和供应商提供网站建设、SE
 Hurfi Global 为山西阳泉的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为山西运城的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 四川18
 
 [四川省指南](https://hurfi.com/locations/china/sichuan/)
 
@@ -810,6 +855,8 @@ Hurfi Global 为四川自贡的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为四川资阳的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 云南8
+
 Hurfi Global 为云南保山的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为云南昆明的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -825,6 +872,8 @@ Hurfi Global 为云南曲靖的 B2B 制造商和供应商提供网站建设、SE
 Hurfi Global 为云南玉溪的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为云南昭通的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 浙江11
 
 [浙江省指南](https://hurfi.com/locations/china/zhejiang/)
 
@@ -851,6 +900,8 @@ Hurfi Global 为浙江舟山的 B2B 制造商和供应商提供网站建设、SE
 ### 自治区
 
 这个列表里，每个城市旁边写着行业。
+
+#### 广西14
 
 Hurfi Global 为广西百色的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
@@ -880,6 +931,8 @@ Hurfi Global 为广西梧州的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为广西玉林的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 内蒙古9
+
 Hurfi Global 为内蒙古包头的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为内蒙古巴彦淖尔的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -898,6 +951,8 @@ Hurfi Global 为内蒙古乌兰察布的 B2B 制造商和供应商提供网站�
 
 Hurfi Global 为内蒙古乌海的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 宁夏5
+
 Hurfi Global 为宁夏固原的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为宁夏石嘴山的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -907,6 +962,8 @@ Hurfi Global 为宁夏吴忠的 B2B 制造商和供应商提供网站建设、SE
 Hurfi Global 为宁夏银川的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为宁夏中卫的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 西藏6
 
 Hurfi Global 为西藏昌都的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
@@ -920,6 +977,8 @@ Hurfi Global 为西藏山南的 B2B 制造商和供应商提供网站建设、SE
 
 Hurfi Global 为西藏日喀则的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
+#### 新疆4
+
 Hurfi Global 为新疆哈密的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 Hurfi Global 为新疆克拉玛依的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
@@ -932,17 +991,31 @@ Hurfi Global 为新疆乌鲁木齐的 B2B 制造商和供应商提供网站建�
 
 这个列表里，每个城市旁边写着行业。
 
+#### 北京1
+
+#### 重庆1
+
+#### 上海1
+
+#### 天津1
+
 ### 特别行政区
 
 特别行政区。适用单独规则，不声称有本地办公室。
 
+#### 香港1
+
 Hurfi Global 为香港的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
+
+#### 澳门1
 
 Hurfi Global 为澳门的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
 ### 另行管理
 
 列出台湾是为了说明所主张的省份分类。它单独管理，也不代表 Hurfi Global 的服务覆盖。
+
+#### 台湾1
 
 Hurfi Global 为台湾台北的 B2B 制造商和供应商提供网站建设、SEO 和数字营销服务。
 
@@ -1058,9 +1131,17 @@ Hurfi Global 为福建沿海的机械、鞋业和电子企业提供服务，包�
 
 点开一个问题，答案会显示在这里，其他问题会收起。
 
+#### 列出的每个城市都有办公室吗？
+
 没有。已公布的中国联系地址在西安。其他城市是这份目录里的市场，不是办公室。
 
+#### 为什么台湾单独列出？
+
+#### 还没有页面的城市，工厂也可以合作吗？
+
 可以。这份目录就是地图。只有有具体内容可说时，才加城市页。
+
+#### 咨询免费吗？
 
 是的。您会得到一份清楚的数字形象评估和下一步建议。
 

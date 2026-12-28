@@ -154,21 +154,39 @@ Questions
 
 ## Questions from Jinan manufacturers
 
+#### Does Hurfi Global have an office in Jinan?
+
 No. Hurfi Global does not have an office or staff in Jinan. We work with Jinan manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### Our exports to Latin America are growing. Should we add Spanish?
 
 If buyers there are important, yes — a few well-written Spanish pages for main products usually beat a full machine translation.
 
+#### How detailed should machine specifications be?
+
 As detailed as a buyer needs to compare: tables with all main parameters and options.
+
+#### Can we show test videos?
 
 Yes. Short real test videos build trust; we make sure they load fast.
 
+#### We sell trucks through dealers. What should the site do?
+
 Help dealers check you: models, certifications, parts and support, with a dealer-application form.
+
+#### Do you set up Search Console?
 
 Yes. It shows which searches and countries bring visibility.
 
+#### Do you run Google Ads?
+
 Yes, for chosen models and countries, once tracking is in place.
 
+#### Can you guarantee inquiries?
+
 No. We plan for qualified inquiries and report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and send us your main models.
 

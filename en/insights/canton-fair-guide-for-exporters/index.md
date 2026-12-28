@@ -143,21 +143,39 @@ Questions
 
 ## Common questions
 
+#### When is the next Canton Fair?
+
 The 140th session (autumn 2026) runs 15–19 October, 23–27 October and 31 October–4 November 2026 in Guangzhou. The 139th ran 15 April–5 May 2026 in the same three-phase pattern.
+
+#### Is the Canton Fair open to the public?
 
 No. It is a trade fair for registered buyers and exhibitors. Visitors register through the organiser and are issued a buyer badge.
 
+#### How do I register as an overseas buyer?
+
 Through the organiser's buyer platform, with passport and company details. Register well before the session so the badge and any visa paperwork arrive in time.
+
+#### How do I get a Canton Fair invitation letter for a visa?
 
 Request it through the organiser's buyer system after registering. Treat any paid or unsolicited offer of an invitation letter as suspect.
 
+#### Which phase should I attend?
+
 The one that matches what you source: Phase 1 for machinery, electronics, vehicles, hardware and building materials; Phase 2 for houseware, gifts and furniture; Phase 3 for textiles, clothing, shoes, food and health products.
+
+#### How large is the fair?
 
 The organiser lists 1.55 million square metres and more than 32,000 exhibitors. The 138th session reported 310,000 overseas buyers from 223 countries and regions.
 
+#### Do we need a Chinese-speaking team at the fair?
+
 Most export booths work in English. A Mandarin speaker still helps with smaller suppliers, local transport and contracts, but it is not a requirement for buyer meetings.
 
+#### How should an exporter use the fair for SEO?
+
 Publish a fair page with booth details, link it to the exhibited products, tag the QR links, and keep the product pages updated afterwards so the traffic the fair sends can convert.
+
+#### Can Hurfi Global help us prepare?
 
 Yes. We can build or refresh the product pages, write the fair page, set up tracked links and prepare the follow-up templates before the session.
 

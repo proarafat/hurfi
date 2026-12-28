@@ -156,21 +156,39 @@ Questions
 
 ## Questions from Wuhan manufacturers
 
+#### Does Hurfi Global have an office in Wuhan?
+
 No. Hurfi Global does not have an office or staff in Wuhan. We work remotely with Wuhan manufacturers by WeChat, email and video, from Xi’an and Bogura.
+
+#### We make optical components. Will buyers really find us through Google?
 
 Engineers often search by product type and specification. If your pages publish those specifications clearly, they can rank for the searches that matter.
 
+#### Should every product variant have its own page?
+
 Not always. Give a page to each product family or important application, and handle minor variants in a table. Hundreds of near-identical pages rarely help.
+
+#### Do we need structured data?
 
 It helps search engines understand product pages and can make them eligible for richer results. It does not replace good content and does not guarantee any display.
 
+#### Can you write about lasers and fibre without errors?
+
 We work from your datasheets and test reports, and your engineers review every technical statement before it is published.
+
+#### We also sell through distributors. Will a website conflict with them?
 
 It does not have to. Many manufacturers list distributors by region on their site and route inquiries accordingly.
 
+#### Which markets should we target first?
+
 The ones where you already have certification, logistics and someone who can answer. We can help compare markets using search data.
 
+#### Can you promise results?
+
 We promise a clear plan and honest reporting, not rankings or lead numbers. Google itself warns that no one can guarantee a #1 ranking.
+
+#### How do we begin?
 
 Book a free consultation and share your product list. We will suggest which product and application pages to build first.
 

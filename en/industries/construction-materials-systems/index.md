@@ -199,19 +199,35 @@ Questions
 
 ## Questions from construction materials manufacturers
 
+#### Is CE marking needed for our products in Europe?
+
 For many construction products covered by harmonised standards it is. Your notified body or consultant can confirm what applies.
+
+#### Should we publish prices?
 
 Usually not for project products. Publish specifications and invite RFQs with project details.
 
+#### Which export markets should we target?
+
 Those where your approvals, logistics and price fit. Market pages should answer local questions.
+
+#### Can you help with BIM content?
 
 We can host and present BIM and CAD files properly; producing them needs your engineering team or a specialist.
 
+#### Can we name projects we supplied?
+
 Yes, with permission from the client or contractor.
+
+#### Will you guarantee project wins?
 
 No. We improve how you are found and assessed and report actual inquiries.
 
+#### Is Hurfi Global based in Foshan?
+
 No. Hurfi Global’s offices are in Xi’an and Bogura; we work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and product systems.
 

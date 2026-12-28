@@ -127,21 +127,39 @@ Questions
 
 ## Questions from Jiangsu manufacturers
 
+#### Does Hurfi Global have an office in Jiangsu?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Jiangsu; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Jiangsu cities do you have guides for?
 
 Suzhou, Nanjing, Wuxi, Changzhou and Nantong, plus a short sourced profile of Xuzhou on this page.
 
+#### My city is not listed. Can you still help?
+
 Yes. We work with manufacturers anywhere in Jiangsu remotely.
+
+#### Our US orders fell. How can a website help us diversify?
 
 With market pages, certifications and search work aimed at the regions you want to grow in. It will not replace demand on its own, but it helps new buyers find and trust you.
 
+#### Our products are very technical. Can you write about them?
+
 With your engineers, yes. They approve every technical statement.
+
+#### Should datasheets be web pages or PDFs?
 
 Both: web pages for search and reading, PDFs for filing.
 
+#### Do you run Google Ads for equipment makers?
+
 Yes, for chosen products and countries, once tracking is in place.
 
+#### Can you guarantee rankings?
+
 No. We report honestly from your own Search Console.
+
+#### How do we start?
 
 Book a free consultation and tell us which product family to start with.
 

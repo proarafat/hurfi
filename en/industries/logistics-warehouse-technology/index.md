@@ -191,19 +191,35 @@ Questions
 
 ## Questions from logistics and warehouse technology manufacturers
 
+#### Should we sell direct or through integrators?
+
 Many automation suppliers do both. The site should explain your model so the right partners contact you.
+
+#### How do we present safety compliance?
 
 Name the standards, assessments and models covered, with dates. Avoid vague “safe” claims.
 
+#### Can we publish videos of installations?
+
 Yes, with the client’s permission. Video is very persuasive for automation buyers.
+
+#### Do buyers search for specific payloads or models?
 
 Yes. Specific payload, navigation and application searches bring better leads than generic terms.
 
+#### Can you write technical automation content?
+
 Yes, from your engineers’ material; your team approves technical claims.
+
+#### Will you guarantee leads?
 
 No. We set targets with you and report real data from your own accounts.
 
+#### Is Hurfi Global in Shenzhen or Suzhou?
+
 No. Hurfi Global’s offices are in Xi’an and Bogura; we work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and products.
 

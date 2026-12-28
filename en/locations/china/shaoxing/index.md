@@ -155,23 +155,43 @@ Questions
 
 ## Questions from Shaoxing manufacturers
 
+#### Does Hurfi Global have an office in Shaoxing?
+
 No. Hurfi Global does not have an office or staff in Shaoxing. We work with Shaoxing manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We already sell through textile markets and agents. Why do we need a website?
 
 Because many buyers never visit. They search, compare and request samples online — from suppliers whose pages give them the facts.
 
+#### We have thousands of fabric articles. Can the site handle that?
+
 Yes, with a clear template and categories. We start with the families that sell best and add articles in batches.
+
+#### Should we publish prices?
 
 Usually not exact prices, but MOQ, sampling and lead-time information builds confidence.
 
+#### We also make bearings and motors. Same website?
+
 It can be, with a separate path and model tables for those buyers.
+
+#### Our electronics exports are growing. Do they need their own site?
 
 Usually a separate section with its own navigation is enough, unless the buyers and brand are completely different.
 
+#### Do you run Google Ads for textiles?
+
 Yes, for chosen fabric types and markets, once conversion tracking works.
+
+#### Is Instagram or LinkedIn better for fabric makers?
 
 It depends on the buyer. Social media management covers the channel your buyers use, with real product content.
 
+#### Can you guarantee first-page rankings?
+
 No. Rankings depend on Google and on competitors; we report what actually happens, from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which product and market to start with.
 

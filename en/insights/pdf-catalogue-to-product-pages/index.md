@@ -137,17 +137,31 @@ Questions
 
 ## Common questions
 
+#### Can Google index our PDF catalogue?
+
 Yes, Google can index PDFs. But product pages usually serve buyers and search better than one long catalogue.
+
+#### Should we remove the PDF?
 
 No. Keep it as a download, and keep it consistent with the product pages.
 
+#### How many pages do we need?
+
 Usually one per product family or series, with model tables. Start with the families that matter most.
+
+#### Our catalogue is in Chinese. Can you help?
 
 Yes. We work from Chinese documents and write English pages with your team.
 
+#### How long does it take?
+
 It depends on the range. We usually start with a template and the top families, then add the rest in batches.
 
+#### Will this improve our rankings?
+
 It usually helps buyers and search find the right product, but nobody can guarantee rankings.
+
+#### What about prices?
 
 Most B2B product pages do not show prices; MOQs, lead times and an RFQ form work better.
 

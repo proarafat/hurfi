@@ -189,19 +189,35 @@ Questions
 
 ## Questions from solar and renewable power manufacturers
 
+#### Can Hurfi Global help us compete when module prices are falling?
+
 We cannot change prices. We can make your differences visible, so buyers compare more than price per watt.
+
+#### We sell modules and inverters. Should they share one website?
 
 Usually one site with separate sections, each with its own landing pages, datasheets and RFQ fields.
 
+#### Should datasheets be PDFs or web pages?
+
 Both: keep the PDF, but put key specifications on the page as text or tables.
+
+#### How do we present certificates without overstating them?
 
 List each certificate with its scope, model numbers, issuing body and validity date, and link to the certificate or verification page. Do not imply a certificate covers models it does not.
 
+#### Do you write technical content for solar products?
+
 Yes, from your datasheets, test reports and engineers; your team approves every technical statement.
+
+#### Can you guarantee first-page rankings for “solar panel manufacturer”?
 
 No one can guarantee rankings. We focus on specific model, specification and comparison searches where serious buyers are, and report results from your own Search Console.
 
+#### Does Hurfi Global have an office in Changzhou or Wuxi?
+
 No. Hurfi Global’s offices are in Xi’an and Bogura, and we work with manufacturers across China remotely and by video call.
+
+#### What does a first consultation involve?
 
 A free review of your site, range and markets, with the first fixes we would make.
 

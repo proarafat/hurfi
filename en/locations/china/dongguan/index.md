@@ -75,9 +75,15 @@ Questions
 
 ## Questions from Dongguan manufacturers
 
+#### Do you have a team in Dongguan?
+
 No. We work remotely from Xi’an and Bogura, mainly over WeChat and video calls.
 
+#### We cannot name our brand clients. Can the website still show our capability?
+
 Yes. Capability, process, equipment and quality evidence can be shown without naming clients.
+
+#### Where do the facts on this page come from?
 
 From Dongguan Municipal People’s Government publications, listed below with the date we checked them.
 

@@ -157,21 +157,39 @@ Questions
 
 ## Questions from Xi’an manufacturers
 
+#### Does Hurfi Global have an office in Xi’an?
+
 Yes. Hurfi Global’s China office is on Dongxiang Road, Chang’an District, Xi’an, Shaanxi 710129. Our other office is in Bogura, Bangladesh.
+
+#### Can we meet in person?
 
 Possibly. Say so when you book, and we will confirm whether an in-person meeting is possible. Most work happens by WeChat, email and video.
 
+#### We only have a Chinese website. Where do we start?
+
 With an English site written for buyers abroad: your main products, specifications, proof and an inquiry form. We can start small and grow it.
+
+#### Is a translation of our Chinese site good enough?
 
 Usually not. Overseas buyers ask different questions and use different search terms. We plan the English site around them.
 
+#### Which Xi’an industries do you work with?
+
 Any manufacturer that exports. The official figures point to automotive and EVs, solar and batteries, aerospace and drones, and electrical equipment.
+
+#### Do drone or aerospace products need special care online?
 
 Yes. Be precise about approvals and export rules, and do not publish controlled technical data. Your compliance team should approve those pages.
 
+#### Can you help with LinkedIn and digital marketing too?
+
 Yes. We offer website development, SEO, digital marketing and social media management, and can combine them.
 
+#### Can you guarantee rankings?
+
 No one can guarantee Google rankings. We commit to a plan, clear reporting and honest advice.
+
+#### How do we get started?
 
 Book a free consultation online, or contact us to ask about meeting at our Xi’an office.
 

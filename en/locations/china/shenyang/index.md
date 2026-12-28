@@ -153,21 +153,39 @@ Questions
 
 ## Questions from Shenyang manufacturers
 
+#### Does Hurfi Global have an office in Shenyang?
+
 No. Hurfi Global does not have an office or staff in Shenyang. We work with Shenyang manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### Our domestic orders fell. Can export marketing help?
 
 It can help new buyers abroad find and trust you. We start with the machines and markets most likely to respond.
 
+#### We are an established equipment maker. Why do we need a new website?
+
 Because overseas buyers judge you by it. An old site with images instead of specifications makes a strong company look weak.
+
+#### How do we explain after-sales support from Shenyang?
 
 Honestly: what you support remotely, what partners do locally, and how spare parts reach the customer.
 
+#### Can videos help sell machines?
+
 Yes. Real videos of machines working are among the strongest proof for equipment buyers.
+
+#### Can you write technical content in English?
 
 With your engineers, yes. They approve every specification.
 
+#### Do you run Google Ads for machines?
+
 Yes, for chosen machine families and countries, once tracking is in place.
 
+#### Can you guarantee results?
+
 No. We report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which machine family to start with.
 

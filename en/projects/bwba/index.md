@@ -154,9 +154,15 @@ Questions
 
 ## Frequently asked questions
 
+#### What did Hurfi Global do for BWBA?
+
 The complete technical development and all marketing: positioning, the website, program presentation, free-training sign-ups, strategy-call and WhatsApp options, and Stripe checkout for paid programs.
 
+#### Is BWBA a beauty training school?
+
 No. BWBA teaches business skills (marketing, sales, customer acquisition and growth) using the beauty and wellness industry as the setting.
+
+#### How are BWBA's programs structured?
 
 A free four-week introduction, a six-week Starter Program at US$499 and an advanced Builder Program at US$2,999, with full-time and part-time options.
 

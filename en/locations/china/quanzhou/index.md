@@ -157,21 +157,39 @@ Questions
 
 ## Questions from Quanzhou manufacturers
 
+#### Does Hurfi Global have an office in Quanzhou?
+
 No. We have no office or staff in Quanzhou. We work with Quanzhou manufacturers remotely by WeChat, email and video, from Xi’an and Bogura.
+
+#### We make for other brands. Can we show our work online?
 
 Yes, without naming clients: show categories, materials, processes, development steps and anonymised samples. Ask permission before showing any branded product.
 
+#### Should our own brand and our OEM business share a website?
+
 They can, if each has a clear section and message. Some companies use a separate brand site; the right choice depends on who your buyers are.
+
+#### Is Google useful for apparel and footwear sourcing?
 
 Yes, for searches by product, material and capability. Many sourcing managers search for specific constructions, materials or certifications.
 
+#### Do you help with Instagram as well as LinkedIn?
+
 Yes. Social media management covers LinkedIn for B2B buyers and, where it fits your brand, Instagram.
+
+#### How do we present sustainability claims?
 
 Only with evidence: certificates, material documents or test reports. Vague green claims can harm trust.
 
+#### Should we publish MOQ and prices?
+
 Publishing MOQ ranges helps qualify buyers. Prices usually depend on materials and quantity, so explain the drivers instead.
 
+#### Can you promise orders?
+
 No. We work to bring qualified inquiries and report them from your own accounts. Orders depend on your products, prices and follow-up.
+
+#### What is the first step?
 
 A free consultation: we look at your website, your products and the buyers you want, and suggest a starting plan.
 

@@ -142,15 +142,27 @@ Questions
 
 ## Common questions
 
+#### Are Incoterms 2020 mandatory?
+
 No. They apply only when the sales contract incorporates them by reference, naming the edition and a place. Without that reference, the default rules of the applicable law decide delivery and risk.
+
+#### What is the difference between CIF and CIP?
 
 CIF applies only to sea and inland waterway carriage and defaults to Institute Cargo Clauses (C) cover. CIP applies to any mode of transport and requires cover at the Institute Cargo Clauses (A) level, which is broader.
 
+#### Can we quote FOB for a container shipment?
+
 It is not advisable. FOB assumes the goods are handed over on board a vessel; a container is usually handed to a carrier at an inland terminal, so risk and control separate in a way the rule does not describe.
+
+#### Who pays import duty under DAP?
 
 The buyer. Under DAP the seller delivers to the named place ready for unloading, and the buyer clears the goods for import and pays duties and taxes.
 
+#### Does DDP include VAT and import taxes?
+
 Yes. DDP places import clearance, duties and taxes on the seller, which is why a DDP price requires a customs representative or tax registration in the destination country.
+
+#### Do Incoterms decide when the seller gets paid?
 
 No. Payment terms are separate: a letter of credit, an advance payment or open account. An Incoterm only allocates carriage, cost and risk.
 

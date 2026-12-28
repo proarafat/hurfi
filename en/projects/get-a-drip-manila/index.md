@@ -153,9 +153,15 @@ Questions
 
 ## Frequently asked questions
 
+#### What did Hurfi Global build for Get A Drip Manila?
+
 The clinic's website and booking journey: a seven-category catalogue, a free-consultation path, basket-based booking with Stripe payment, a booking recovery page and policy pages, plus the marketing around it.
 
+#### Can visitors book without knowing which service they need?
+
 Yes. They can start with a free consultation and choose the topics they want to discuss with a healthcare professional.
+
+#### Does a payment confirm that a treatment is suitable?
 
 No. The booking terms say payment or a booking confirmation does not establish medical suitability; that decision stays with qualified professionals.
 

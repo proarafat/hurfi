@@ -61,11 +61,19 @@ Questions
 
 ## Questions factories ask
 
+#### Do we need to name our clients on the website?
+
 No. Most OEM agreements forbid it. We build proof around processes, certificates, capacity and anonymised projects instead.
+
+#### Should OEM and ODM be on separate pages?
 
 If you offer both, yes: the buyer, the questions and the proof are different. One page each keeps the message clear.
 
+#### Do you guarantee project inquiries?
+
 No. We make sure brand owners can find and understand your capability, and we report what search and inquiries show.
+
+#### Can you write in our technical language?
 
 We write in plain English for buyers and ask your engineers to review every technical claim before it is published.
 

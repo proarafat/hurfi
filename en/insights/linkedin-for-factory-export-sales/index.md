@@ -148,21 +148,39 @@ Questions
 
 ## Common questions
 
+#### Do B2B buyers really use LinkedIn to check suppliers?
+
 Many procurement and engineering staff do, especially before replying to someone they do not know. A consistent profile reduces doubt.
+
+#### Should we create a company page or only personal profiles?
 
 Both. The company page shows the organisation; personal profiles show who buyers will deal with. Link them.
 
+#### What should we post?
+
 Real production, testing, engineering and team content you own, plus new products with links to your website. Avoid stock images and generic slogans.
+
+#### How often should we post?
 
 Regularly enough to look active — often one genuine post a week is enough for a factory.
 
+#### Can we buy followers or connections?
+
 No. Fake followers do not buy anything and can damage trust if noticed.
+
+#### Can we use LinkedIn in China?
 
 Access depends on your network setup and LinkedIn’s services in your region. Many export teams manage their pages from outside China or through partners.
 
+#### Should we name our customers in posts?
+
 Only with written permission. Otherwise describe the application or industry.
 
+#### How do we measure LinkedIn results?
+
 Count replies, meetings and RFQs that came from LinkedIn, and LinkedIn visits to your site in analytics.
+
+#### Can Hurfi Global manage our LinkedIn?
 
 Yes. Our social media management service plans and publishes LinkedIn content with your team and links it to your website.
 

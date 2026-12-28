@@ -118,21 +118,39 @@ Questions
 
 ## Questions from Anhui manufacturers
 
+#### Does Hurfi Global have an office in Anhui?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Anhui; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Anhui cities do you have guides for?
 
 Hefei and Wuhu, plus a short sourced profile of Chuzhou on this page.
 
+#### We are in a smaller city. Do you work with us?
+
 Yes. Location matters much less than your products; we work with factories across Anhui remotely.
+
+#### We supply car makers. Why a website?
 
 Supply-chain buyers research and qualify suppliers online. Quality systems, testing and capacity should be easy to find.
 
+#### We make batteries. What should the site show?
+
 Chemistry, specifications, test reports and certifications you hold, approved by your engineers.
+
+#### Should we target ASEAN or Europe?
 
 Wherever you can meet the rules and serve buyers. Anhui’s trade with both grew in 2025.
 
+#### Do you run Google Ads and LinkedIn?
+
 Yes. Google Ads sits in our digital marketing service and LinkedIn in social media management.
 
+#### Can you guarantee rankings or orders?
+
 No. We promise careful work and honest reporting, not rankings or orders.
+
+#### How do we start?
 
 Book a free consultation. Tell us what you make and where you want to sell.
 

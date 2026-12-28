@@ -109,9 +109,15 @@ Questions
 
 ## Questions factories ask
 
+#### We make both components and contract assembly. Do we need two websites?
+
 Usually not. One site with separate sections for products and for manufacturing services keeps each buyer on the right path.
 
+#### Can you write technical copy for our parts?
+
 We write from your datasheets and your engineers’ input, and we ask for review before anything technical is published.
+
+#### Do you guarantee leads or rankings?
 
 No. Search results depend on competition and on how buyers search. We report visibility, traffic and inquiries as they happen.
 

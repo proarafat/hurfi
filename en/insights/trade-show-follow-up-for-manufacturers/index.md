@@ -136,21 +136,39 @@ Questions
 
 ## Common questions
 
+#### How soon should we follow up after a trade show?
+
 Within days, while the buyer still remembers your booth. Answer their question and link to the exact product page.
+
+#### What should a follow-up email include?
 
 A reminder of who you are, the answer to the buyer’s question, a link to the matching product page, and one clear next step.
 
+#### Why does our website matter after the fair?
+
 Buyers compare suppliers afterwards and often search your company name. Your site should confirm what they saw at the booth.
+
+#### When is the Canton Fair held?
 
 According to the organiser, every spring and autumn in Guangzhou. It was first held in spring 1957.
 
+#### Should we make a separate page for each fair?
+
 One trade-show page, updated with confirmed fairs and linking to products, is usually enough. Separate thin pages per fair add little.
+
+#### How do we track which fair brought an order?
 
 Tag QR links and fair-specific URLs with campaign parameters, and record each contact in a CRM or sheet through to RFQ.
 
+#### Should we connect with buyers on LinkedIn after the fair?
+
 Yes, with a personal note mentioning the fair and product. Keep your company page consistent with your website.
 
+#### What if buyers do not reply?
+
 Send one or two useful follow-ups with new information, then keep in touch occasionally. Avoid repetitive messages.
+
+#### Can Hurfi Global help us prepare for a fair?
 
 Yes. We can prepare product pages, the trade-show page, tracking links and follow-up templates.
 

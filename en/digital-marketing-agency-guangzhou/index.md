@@ -218,25 +218,47 @@ Questions
 
 ## Questions about digital marketing in Guangzhou
 
+#### What does a digital marketing agency in Guangzhou provide?
+
 It promotes products and services through online channels: Google Ads, social media marketing, SEO, lead generation, email marketing, conversion tracking and retargeting. The right combination depends on your audience, industry and objectives.
+
+#### How much do digital marketing services cost in Guangzhou?
 
 It depends on the services, campaign complexity, ad budget, target markets and management required. Google Ads management, social media and full digital marketing packages have different scopes, and ad spend is separate. We prepare a proposal for your requirements.
 
+#### How can digital marketing help Guangzhou manufacturers?
+
 It promotes products, reaches relevant international audiences and generates enquiries through Google Ads, SEO, product landing pages, social campaigns and conversion tracking, planned around your products, export markets and buyers.
+
+#### Which digital marketing channels suit Chinese exporters?
 
 Google Ads, international SEO, suitable social platforms, email marketing and lead-generation campaigns, chosen by target country and buyer behaviour. Domestic Chinese audiences need a separate strategy with local platforms.
 
+#### Does Hurfi Global provide Google Ads management in Guangzhou?
+
 Yes: keyword research, campaign creation, ad optimisation, targeting and conversion tracking for eligible international markets. Budgets and management are agreed before launch.
+
+#### Can Hurfi Global manage Facebook and Instagram advertising?
 
 Yes, for eligible markets: campaign planning, audience research, creatives, optimisation and conversion tracking. Availability, account eligibility and targeting depend on the market and Meta’s policies.
 
+#### Is digital marketing effective for B2B manufacturing companies?
+
 It can improve product visibility and create opportunities to reach procurement managers, distributors and partners. SEO, Google Ads, technical product pages and enquiry-focused landing pages work together to support customer acquisition.
+
+#### What is included in conversion tracking?
 
 GA4, Google Tag Manager, Google Ads conversion tracking, Meta Pixel and website events such as form submissions, phone clicks, quotation requests and consultation bookings, depending on your site access and platforms.
 
+#### Can Hurfi Global help generate international leads for Guangzhou exporters?
+
 We support international lead generation through advertising strategy, SEO, landing pages, conversion tracking and funnel optimisation, planned around your target countries, products and buyers. Actual enquiry volume and quality depend on demand, competition, execution and budget.
 
+#### Does Hurfi Global have an office in Guangzhou?
+
 No. We serve Guangzhou businesses remotely through online meetings, WeChat and email. Our offices are in Xi’an, China, and Bogura, Bangladesh.
+
+#### How can I start digital marketing with Hurfi Global?
 
 Book a free 30-minute strategy call. Share your website, main products or services, target customers and marketing goals, and we will discuss suitable services before preparing a proposal.
 

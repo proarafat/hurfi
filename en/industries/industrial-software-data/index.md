@@ -109,9 +109,15 @@ Questions
 
 ## Questions factories ask
 
+#### Our buyers are software buyers, not hardware buyers. Does Hurfi Global fit?
+
 Yes, where you sell into manufacturing. The work focuses on how factory teams evaluate software.
 
+#### Can you describe our security features?
+
 Only as documented by your team. We do not make security claims on your behalf.
+
+#### Do you guarantee demo requests?
 
 No. We make the evaluation path clear and report what happens.
 

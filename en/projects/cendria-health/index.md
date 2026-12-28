@@ -149,9 +149,15 @@ Questions
 
 ## Frequently asked questions
 
+#### What did Hurfi Global do for Cendria Health?
+
 Marketing, website development and all technical work: positioning, the Five Pillars and Manila Experience pages, private and corporate enquiry paths, and the supporting trust pages.
 
+#### How does the website explain a complex health membership?
+
 With a simple sequence (Measure, Understand, Optimise, Repair, Reassess), five themed pillars and a day-by-day story of the Manila programme.
+
+#### Does the website give medical advice?
 
 No. The site explains the process and takes enquiries; it states that clinical decisions belong to qualified medical professionals.
 

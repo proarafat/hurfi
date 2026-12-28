@@ -160,23 +160,43 @@ Questions
 
 ## Questions from Jiaxing manufacturers
 
+#### Does Hurfi Global have an office in Jiaxing?
+
 No. Hurfi Global does not have an office or staff in Jiaxing. We work with Jiaxing manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We supply companies near Shanghai. Why target overseas buyers online?
 
 Because the same engineering buyers — and their overseas colleagues — research suppliers online. A strong site helps in both cases.
 
+#### We make chemicals and materials. What should the site show?
+
 Grades, specifications, SDS, packaging and registrations you hold, checked by your technical team.
+
+#### We are a fashion and textile maker. Can you help?
 
 Yes. Collections, composition, compliance, capacity and sampling, with real photos.
 
+#### Should we build an English and a Chinese site?
+
 Often yes, with correct language tags, so each audience gets content written for it.
+
+#### We are a foreign-invested factory. Can you work with our head office?
 
 Yes. We can work with your local team and head office together, in English and Chinese.
 
+#### Do you run Google Ads for industrial products?
+
 Yes. Digital marketing covers Google Ads for your chosen products, with budgets you approve.
+
+#### Can LinkedIn help us?
 
 Yes, for reaching engineers and buyers. Social media management covers regular posts.
 
+#### Can you guarantee first-page rankings?
+
 No. Anyone who guarantees rankings is guessing. We report from your own data instead.
+
+#### How do we start?
 
 Book a free consultation and tell us which product family and market to start with.
 

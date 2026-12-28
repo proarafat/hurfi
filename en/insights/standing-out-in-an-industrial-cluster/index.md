@@ -141,17 +141,31 @@ Questions
 
 ## Common questions
 
+#### Our products are similar to our neighbours’. How can we stand out?
+
 With specifics: the products, materials, tests, certifications and services you offer that others do not, shown with your own data and photos.
+
+#### Should we copy successful competitors’ websites?
 
 No. Copied content does not help buyers or search. Learn from them, then show what is different about you.
 
+#### Is it worth naming our city?
+
 Yes, as context. But your differences, not your location, should lead.
+
+#### How many products should we put online?
 
 Start with the families that bring the best inquiries, and make those pages excellent.
 
+#### Do we need our own photos?
+
 Yes. Stock or supplier photos make you look like a trader.
 
+#### Can marketplaces replace our website?
+
 Marketplaces can bring inquiries, but your own site is where you can show everything that makes you different.
+
+#### Can Hurfi Global guarantee we outrank competitors?
 
 No. Nobody can. We build better pages and report honestly from your own data.
 

@@ -143,21 +143,39 @@ Questions
 
 ## Common questions
 
+#### Can any agency guarantee Google rankings?
+
 No. Google states that no one can guarantee a #1 ranking on Google. Treat guarantees as a warning sign.
+
+#### Who should own our website and accounts?
 
 Your company. The agency should have access, not ownership, so you keep everything if you change agency.
 
+#### What should an agency report each month?
+
 Qualified inquiries by source and market, search impressions and clicks for priority products, and spend and cost per inquiry for paid campaigns.
+
+#### Is it a problem if an agency builds hundreds of pages quickly?
 
 It can be. Pages with little original value can fall under Google’s spam policies on scaled content. Fewer, better pages are usually safer.
 
+#### Should the agency understand our industry?
+
 It should be willing to learn it and to work with your engineers. Ask how they will learn your products and who approves technical claims.
+
+#### How long should the first contract be?
 
 Long enough to do real work, short enough to judge. A defined first scope over a few months is reasonable.
 
+#### Should we choose a Chinese agency or a foreign one?
+
 Choose the one that can write naturally for your buyers and communicate well with your team. Ask to see English content they have written.
 
+#### What are signs of a good agency?
+
 They ask about your goals, admit what they cannot promise, put accounts in your name and show you real reporting.
+
+#### How does Hurfi Global work?
 
 We start with a free consultation, agree a scope, keep accounts in your name and report from them every month. We do not guarantee rankings or lead numbers.
 

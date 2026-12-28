@@ -149,9 +149,15 @@ Questions
 
 ## Frequently asked questions
 
+#### What does Hurfi Global do for ZAIAX?
+
 We maintain the zaiax.com online store, support the point-of-sale (POS) system at the display centre and manage the technical systems the business relies on.
 
+#### Did Hurfi build the ZAIAX website?
+
 This case covers maintenance and support. ZAIAX relies on Hurfi Global as its technical partner for the website, POS and systems.
+
+#### What can a Chinese supplier learn from a retailer like ZAIAX?
 
 Look past the purchase order: clean product data, consistent variants and reliable stock information help the retailer list, promote and reorder your products.
 

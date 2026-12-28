@@ -189,19 +189,35 @@ Questions
 
 ## Questions from commercial cleaning and hygiene equipment manufacturers
 
+#### Should we target dealers or end users?
+
 Usually dealers first, with content that helps end users see the value.
+
+#### How do we present robot safety?
 
 With the standards, tests and safety functions per model, not general claims.
 
+#### Are videos important?
+
 Yes. Buyers want to see machines cleaning real floors.
+
+#### Can we show OEM work for other brands?
 
 With permission, or describe it without naming them.
 
+#### Which markets should we start with?
+
 Those where you have certification and service partners.
+
+#### Will you guarantee orders?
 
 No. We improve visibility and evaluation and report real data.
 
+#### Where is Hurfi Global based?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and machine range.
 

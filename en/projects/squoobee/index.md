@@ -161,9 +161,15 @@ Questions
 
 ## Frequently asked questions
 
+#### What did Hurfi Global build for Squoobee?
+
 The full retail store on WordPress and WooCommerce (catalogue, PayPal checkout, accounts, order tracking and a custom-print request flow) plus Instagram and Facebook management. Squoobee's wholesale business was not part of the project.
 
+#### How does the store deal with US shipping costs after de minimis ended?
+
 It moves shoppers toward bigger baskets: free US shipping from $49, a flat $15 below that, squishy sets, jumbo items and mystery boxes of up to 21 pieces.
+
+#### How was the social content produced?
 
 With AI video tools: product and unboxing videos for 2 Reels a week, plus 3 static posts a day. Reels averaged 2,000–4,000 organic views, and paid promotion raised reach about tenfold.
 

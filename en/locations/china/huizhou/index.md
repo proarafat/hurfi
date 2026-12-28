@@ -161,23 +161,43 @@ Questions
 
 ## Questions from Huizhou manufacturers
 
+#### Does Hurfi Global have an office in Huizhou?
+
 No. Hurfi Global does not have an office or staff in Huizhou. We work with Huizhou manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We are an OEM supplier. Can we still have a strong website?
 
 Yes. Show capabilities, processes, certifications and anonymised examples without naming customers you are not allowed to name.
 
+#### Our products have hundreds of models. Where do we start?
+
 With the families that bring the most valuable inquiries. We build a clear template and add models in batches.
+
+#### Do we need separate pages for each certification?
 
 Usually one certifications page by market, plus the relevant certificates on each product page.
 
+#### Can you write about petrochemical grades correctly?
+
 With your technical team, yes. We draft from your specifications and your team approves every number.
+
+#### We are a small private firm. Can we compete online with bigger suppliers?
 
 Yes. Small and medium-sized private firms handled almost half of Huizhou’s trade in 2025. Specific, honest product pages often matter more to buyers than company size.
 
+#### Do you run Google Ads for electronics?
+
 Yes, for named products in chosen markets, with conversion tracking set up first.
+
+#### Is LinkedIn useful for component suppliers?
 
 Often, for reaching engineers and buyers. Social media management covers regular posts about products, tests and shipments.
 
+#### Can you guarantee first-page rankings?
+
 No. Nobody can. We report honestly from your own Search Console.
+
+#### How do we start?
 
 Book a free consultation and tell us which product family and market to start with.
 

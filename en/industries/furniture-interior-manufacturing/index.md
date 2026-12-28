@@ -191,21 +191,39 @@ Questions
 
 ## Questions from furniture and interiors manufacturers
 
+#### Should we show prices on the website?
+
 Most furniture exporters show MOQs and price bands or invite quotes. What matters is that buyers can tell quickly whether you fit their range and volume.
+
+#### How do we prepare for the EU Deforestation Regulation online?
 
 Make sure your timber sourcing and traceability information is accurate and ready to share, and present it clearly. The legal obligations sit with operators; your role is to supply the information they need.
 
+#### Is FSC certification necessary?
+
 Not always, but some buyers require it. If you hold it, show it properly with scope and certificate code; if not, explain what traceability you can provide.
+
+#### Can we show furniture we make for other brands?
 
 Only with permission, or anonymised. You can describe the type of work and capacity without naming clients.
 
+#### Do contract buyers search online?
+
 Specifiers and procurement teams research suppliers online before inviting them to tender, especially for hotels, offices and public buildings.
+
+#### Can you help with 3D models or configurators?
 
 We can plan and build product pages that host your models or configurators and make sure they load fast enough for overseas visitors.
 
+#### Do you guarantee more orders?
+
 No. We make your range easier to find and judge, and report actual inquiries.
 
+#### Is Hurfi Global in Foshan?
+
 No. Hurfi Global’s offices are in Xi’an and Bogura. We work with furniture makers in Guangdong, Zhejiang and elsewhere remotely.
+
+#### How do we get started?
 
 Book a free consultation; we will review your current site and collections and suggest the first steps.
 

@@ -157,21 +157,39 @@ Questions
 
 ## Common questions
 
+#### Is an OEM manufacturer the same as a contract manufacturer?
+
 Not exactly. Contract manufacturer is the umbrella term for a factory that makes goods for other companies. OEM is one model within it, where the buyer owns the product definition and the factory builds to that specification.
+
+#### Does an OEM manufacturer own the design?
 
 Usually not. In the sourcing sense the buyer owns the design, the drawings and often the tooling; the factory owns its process know-how. The contract should say so explicitly, including what happens to drawings and tools if the relationship ends.
 
+#### What is the difference between OEM and ODM?
+
 In OEM the buyer specifies the product. In ODM the factory develops the design and the buyer brands it. The commercial difference is exclusivity: an ODM platform may be sold to several buyers unless the contract says otherwise.
+
+#### Can one factory be both OEM and ODM?
 
 Yes. Many factories run both models on different lines or product families. Ask which model applies to your product and what that means for drawings, tooling, exclusivity and price, rather than asking what the company “is”.
 
+#### Who owns the tooling in an OEM project?
+
 Whoever the contract says. Buyers should assume nothing: specify ownership, location, maintenance, access and transfer or buy-out terms before the tool is cut. Tooling you cannot move is a switching cost you did not price.
+
+#### Is the OEM factory the legal manufacturer?
 
 In the EU, the party that places the product on the market under its name or trademark is normally treated as the manufacturer, even if another company made it. Responsibility follows the brand and the market, not the factory gate.
 
+#### Does an OEM factory need ISO 9001 or IATF 16949?
+
 ISO 9001 is the baseline quality system many buyers ask for. Automotive supply chains commonly require IATF 16949, checked through the chain. In both cases, read the certificate scope and confirm the certified site.
 
+#### Is OEM the same as aftermarket?
+
 No. OEM parts are supplied to the original equipment maker or under its brand. Aftermarket parts are sold by third parties for replacement or repair. The two are priced and warranted differently.
+
+#### How do buyers find a reliable OEM manufacturer?
 
 Start with capability fit and certificate scope, then samples, references under NDA and a small first order. A website that documents process, equipment and quality shortens that work before the first call.
 

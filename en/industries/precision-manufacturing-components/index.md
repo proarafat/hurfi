@@ -200,19 +200,35 @@ Questions
 
 ## Questions from precision manufacturing manufacturers
 
+#### Should we list our machines?
+
 Yes. Machine lists and work envelopes help engineers decide quickly.
+
+#### Can we show customer parts?
 
 With permission, or with identifying features removed.
 
+#### How do we handle drawing uploads safely?
+
 Use a secure form, state your NDA policy and limit who can access files.
+
+#### Is Google Ads worth it for machining?
 
 For specific processes and markets, often yes. Generic terms tend to waste budget.
 
+#### Should we publish prices?
+
 Usually not; parts are quoted. Publish lead times and MOQs.
+
+#### Will you guarantee RFQs?
 
 No. We set targets with you and report real data.
 
+#### Where is Hurfi Global based?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and capabilities.
 

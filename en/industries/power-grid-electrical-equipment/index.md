@@ -115,9 +115,15 @@ Questions
 
 ## Questions factories ask
 
+#### We mostly win business through tenders. Can a website help?
+
 Yes. Evaluators often check the manufacturer’s site to confirm type tests, references and capacity before they shortlist.
 
+#### Can you list our project references?
+
 Only those you can document and have permission to publish.
+
+#### Can you guarantee tender wins or rankings?
 
 No. A clearer website supports a tender; it does not decide it.
 

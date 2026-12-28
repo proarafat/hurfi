@@ -122,21 +122,39 @@ Questions
 
 ## Questions from Henan manufacturers
 
+#### Does Hurfi Global have an office in Henan?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Henan; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Henan cities do you have guides for?
 
 Zhengzhou, plus short sourced profiles of Luoyang and Xuchang on this page.
 
+#### We are in a county-level city. Can you still work with us?
+
 Yes. We work with manufacturers anywhere in Henan; tell us what you make and where you sell.
+
+#### We make wigs and hair products. Can you help?
 
 Yes. Categories, materials, real photos, OEM terms and shipping, plus social channels where your buyers are.
 
+#### We make heavy equipment. What should the site show?
+
 Specifications, applications, service and references, per machine family.
+
+#### We are far from the coast. Does that matter?
 
 Not if logistics are explained. Buyers mainly need routes, terms and transit times.
 
+#### Do you run Google Ads and social media?
+
 Yes — small, measured campaigns first, and LinkedIn content built from your own photos and projects.
 
+#### Can you guarantee rankings or orders?
+
 No. Anyone who guarantees rankings or orders is guessing.
+
+#### How do we start?
 
 Book a free consultation. We will look at your site and suggest where to begin.
 

@@ -118,21 +118,39 @@ Questions
 
 ## Questions from Sichuan manufacturers
 
+#### Does Hurfi Global have an office in Sichuan?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Sichuan; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Sichuan cities do you have guides for?
 
 Chengdu, plus a short sourced profile of Deyang on this page.
 
+#### Do you only work with the cities on this page?
+
 No. We work with manufacturers anywhere in Sichuan remotely.
+
+#### We make power equipment. What should the site show?
 
 Ratings, standards, type tests, delivered projects and service, approved by your engineers.
 
+#### We are a contract manufacturer. Can we show our work?
+
 Yes — capabilities, processes, certifications and anonymised examples, without naming customers you cannot name.
+
+#### Does an inland location hurt?
 
 Not if you explain logistics clearly. Buyers need routes, terms and transit times.
 
+#### Do you run Google Ads and LinkedIn?
+
 Yes, once tracking is in place, so you can see which channel brings RFQs.
 
+#### Can you guarantee rankings or orders?
+
 No. Google decides rankings and buyers decide orders. We report honestly on both.
+
+#### How do we start?
 
 Book a free consultation and tell us which buyers you most want to reach.
 

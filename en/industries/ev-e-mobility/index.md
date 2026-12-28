@@ -107,9 +107,15 @@ Questions
 
 ## Questions factories ask
 
+#### Our buyers are mostly distributors. What should the website do for them?
+
 Give them the documents, specifications and partner terms they need to choose you and to sell your product to their own customers.
 
+#### Can the site serve several markets with different standards?
+
 Yes. Market-specific pages or filters can show which models and certificates apply in each region.
+
+#### Will you promise a number of inquiries?
 
 No. We can promise clear work and honest reporting, not a number of inquiries.
 

@@ -86,9 +86,15 @@ Questions
 
 ## Common questions
 
+#### Should we stop using B2B marketplaces?
+
 Not necessarily. Many factories use both. Your own website gives buyers a place to verify you and gives you inquiries that do not depend on one platform.
 
+#### How long does it take for search to bring inquiries?
+
 It depends on your market, competition and the state of your current site. Nobody can honestly promise a timeline; regular reporting shows whether it is working.
+
+#### Can Hurfi Global help with this?
 
 Yes — with [websites](https://hurfi.com/en/services/website-development/), [SEO](https://hurfi.com/en/services/seo/), [digital marketing](https://hurfi.com/en/services/digital-marketing/) and [LinkedIn](https://hurfi.com/en/services/social-media-management/). A [consultation](https://hurfi.com/en/book-consultation/#book-form) is the place to start.
 

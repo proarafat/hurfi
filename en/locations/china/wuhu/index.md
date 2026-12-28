@@ -159,23 +159,43 @@ Questions
 
 ## Questions from Wuhu manufacturers
 
+#### Does Hurfi Global have an office in Wuhu?
+
 No. Hurfi Global does not have an office or staff in Wuhu. We work with Wuhu manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We supply car makers. Why do we need a website?
 
 Supply-chain buyers research and qualify suppliers online. A clear site with quality systems and testing supports every approach.
 
+#### Can we show customers?
+
 Only those you are allowed to name. Otherwise describe vehicle types and applications.
+
+#### We make robots. What should the site show?
 
 Specifications, applications, integration support and service, per model.
 
+#### We make compressors and air conditioners. Can you help?
+
 Yes. Model tables with capacities, refrigerants, efficiency and certifications per market.
+
+#### We make EV batteries or components. What should we show?
 
 Specifications, test reports, certifications and quality systems, approved by your engineers.
 
+#### Do you run Google Ads for industrial products?
+
 Yes, when tracking is set up so every inquiry can be traced to its campaign.
+
+#### Can LinkedIn help us reach engineers?
 
 Yes. Social media management covers regular posts about products and testing.
 
+#### Can you guarantee first-page rankings?
+
 No. Search results are Google’s decision. Our job is better pages and honest reports.
+
+#### How do we start?
 
 Book a free consultation and tell us which product family and market to start with.
 

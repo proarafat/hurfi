@@ -144,17 +144,31 @@ Questions
 
 ## Common questions
 
+#### Should we build a page for every country?
+
 No. Build strong pages for the markets you really serve. Thin, repeated country pages can count as doorway abuse under Google’s spam policies.
+
+#### Is English enough for the Middle East and Africa?
 
 Often for B2B, but Arabic or French pages can help in some markets — if you can answer inquiries in those languages.
 
+#### What is hreflang?
+
 An annotation that tells Google which pages are language or regional versions of each other, so it can show the right one.
+
+#### Do we need local certifications?
 
 Many markets have their own rules. Check with the authority in each market and list only certificates you hold.
 
+#### Should we show prices for these markets?
+
 Usually not exact prices, but MOQs, terms and lead times help buyers decide.
 
+#### Can Hurfi Global translate our pages?
+
 We plan and build language versions with proper translation and correct tags, and we review them with you.
+
+#### Can you guarantee rankings in these markets?
 
 No. Nobody can. We report honestly from your own Search Console.
 

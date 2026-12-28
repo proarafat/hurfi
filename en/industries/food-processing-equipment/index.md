@@ -189,21 +189,39 @@ Questions
 
 ## Questions from food processing equipment manufacturers
 
+#### Should we show prices?
+
 Usually not for lines. Show capacities and options, and invite RFQs.
+
+#### How important are videos?
 
 Very. Buyers want to see machines running real products.
 
+#### Can we show customers’ products?
+
 With permission. Otherwise use generic products.
+
+#### How do we present food-contact compliance?
 
 Materials, declarations and the regulations they refer to, per model.
 
+#### Do you write technical food-equipment content?
+
 Yes, from your engineers’ input; your team approves it.
+
+#### Should we sell single machines or complete lines?
 
 Show both if you offer both. Many buyers start with one machine and return for a line if the first one performs; line pages should explain how you integrate other suppliers’ equipment.
 
+#### Will you guarantee orders?
+
 No. We improve visibility and evaluation and report real data.
 
+#### Where is Hurfi Global based?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and machine range.
 

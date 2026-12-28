@@ -157,21 +157,39 @@ Questions
 
 ## Questions from Changzhou manufacturers
 
+#### Does Hurfi Global have an office in Changzhou?
+
 No. Hurfi Global has no office or staff in Changzhou. We work with Changzhou manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### Battery buyers ask for many documents. Should we publish them?
 
 Publish the documents that help buyers shortlist you — test standards, certificates, transport documents — and offer full reports on request.
 
+#### We sell to several countries. Do we need several languages?
+
 Only where you can answer buyers in that language. English first, then other languages with proper hreflang.
+
+#### How do we show capacity without exaggerating?
 
 Give ranges, explain the lines and shifts, and avoid claims like “unlimited capacity”. Buyers check.
 
+#### Can you write about transformers and power equipment?
+
 Yes, from your ratings, type-test reports and standards, reviewed by your engineers.
+
+#### Do you handle solar product pages?
 
 Yes: efficiency, warranty, certifications and documents per market, presented clearly.
 
+#### Can you help with LinkedIn?
+
 Yes. LinkedIn helps buyers check the company and the people who contact them. We plan posts about real production and testing.
 
+#### Will you promise a number of leads?
+
 No. We aim for qualified inquiries and report them from your own accounts.
+
+#### How do we start?
 
 Book a free consultation. We review your site and suggest a first set of pages.
 

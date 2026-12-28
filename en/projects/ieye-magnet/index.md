@@ -151,9 +151,15 @@ Questions
 
 ## Frequently asked questions
 
+#### What did Hurfi Global do for iEye Magnet?
+
 Website development, the technical work behind the store and marketing. The store presents the brand story, the Definition Tee with full specs, and clear US shipping and return terms.
 
+#### Why does the store list only one product?
+
 The first drop carries the brand. One signature tee keeps the journey short and gives every campaign the same destination.
+
+#### How does the page justify a US$70 tee?
 
 With specifics: 240 GSM combed ring-spun cotton, a relaxed fit, three print placements shown close up, five sizes with measurements, and care instructions.
 

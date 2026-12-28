@@ -156,23 +156,43 @@ Questions
 
 ## Questions from Fuzhou manufacturers
 
+#### Does Hurfi Global have an office in Fuzhou?
+
 No. Hurfi Global does not have an office or staff in Fuzhou. We work with Fuzhou manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### Our exports fell in 2025. Is a website worth it now?
 
 A website does not fix demand by itself, but it helps you reach new buyers and markets directly. We are honest about what it can and cannot do.
 
+#### We make textiles and fibre. What should the site show?
+
 Composition, deniers, weights, finishes, test standards, MOQs and real photos.
+
+#### We are a steel or metal maker. Can you help?
 
 Yes. Grades, standards, dimensions, certificates and packing, approved by your technical team.
 
+#### Should we target new markets?
+
 If you can serve them. We plan market pages only where you have the certifications and terms buyers need.
+
+#### Should we target Europe or Japan next?
 
 Where you can meet the rules and serve buyers. Exports to the EU fell much less than exports to the US or ASEAN in 2025.
 
+#### Do you run Google Ads?
+
 Yes. We start small, with a few products and countries, after RFQ tracking is in place.
+
+#### Can social media help?
 
 Yes. Social media management covers posts about products, production and shipments.
 
+#### Can you guarantee first-page rankings?
+
 No. We measure progress in your own Search Console and tell you plainly what is and is not working.
+
+#### How do we start?
 
 Book a free consultation and tell us which product and market to start with.
 

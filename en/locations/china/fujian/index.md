@@ -115,21 +115,39 @@ Questions
 
 ## Questions from Fujian manufacturers
 
+#### Does Hurfi Global have an office in Fujian?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Fujian; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Fujian cities do you have guides for?
 
 Xiamen, Quanzhou and Fuzhou, plus a short sourced profile of Ningde on this page.
 
+#### My city is not listed. Can you still help?
+
 Yes. We work with manufacturers anywhere in Fujian remotely.
+
+#### Our US orders fell. Where should we look?
 
 Fujian’s EU exports grew in 2025. Choose markets where you can meet the rules and serve buyers, then build pages for them.
 
+#### We make shoes and apparel. Can you help?
+
 Yes. Collections, materials, compliance, capacity and OEM terms, with real photos.
+
+#### We are a battery supplier. What should the site show?
 
 Chemistry, specifications, test reports and certifications you hold, approved by your engineers.
 
+#### Do you run Google Ads and LinkedIn for Fujian factories?
+
 Yes, as part of digital marketing and social media management, for chosen products and markets.
 
+#### Can you guarantee rankings or orders?
+
 No. Nobody can. We report honestly from your own Search Console and analytics.
+
+#### How do we start?
 
 Book a free consultation and tell us which product family and market matter most.
 

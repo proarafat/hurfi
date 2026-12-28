@@ -156,21 +156,39 @@ Questions
 
 ## Questions from Hangzhou manufacturers
 
+#### Does Hurfi Global have an office in Hangzhou?
+
 No. We do not have an office or staff in Hangzhou. We work remotely with Hangzhou companies by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We sell hardware with software. How should the website handle that?
 
 Give each its own clear pages — what the device does, what the software adds, how they connect — and link between them. Buyers search for each part separately.
 
+#### Do overseas buyers care about our digital features?
+
 Often yes, but they need specifics: what data is collected, where it is stored, how updates work and what happens offline. Unclear answers slow down procurement.
+
+#### Our product changes quickly. How do we keep the site current?
 
 Use a product structure that lets you update specifications in one place, mark discontinued models clearly and keep old URLs redirecting to the replacement.
 
+#### Is a Chinese website enough if we use a translation plugin?
+
 No. Machine-translated pages often get terms wrong and miss the searches buyers make. Write the English pages properly and, if you keep a Chinese version, connect them with hreflang.
+
+#### Can you guarantee rankings for “robot” or “EV” keywords?
 
 No one can guarantee rankings. Broad terms are also rarely the best target. We focus on specific product and application searches where a qualified buyer is likely.
 
+#### Do you handle LinkedIn and trade content?
+
 Yes. We plan and publish LinkedIn posts about real installations, engineering and team, in English, and link them to the relevant website pages.
 
+#### How do you measure results?
+
 Search Console and analytics in your own accounts: impressions, clicks, demo requests and RFQs by page. We do not report vanity reach as success.
+
+#### What should we prepare before the first call?
 
 Your current website, product list, the markets you want and any existing English material. If you do not have these, we start from what you have.
 

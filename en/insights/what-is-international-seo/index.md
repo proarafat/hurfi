@@ -134,19 +134,35 @@ Questions
 
 ## Common questions
 
+#### What is international SEO in simple terms?
+
 Making a website rank and convert in more than one language or country: translated pages, technical signals that tell search engines which version is for whom, and local proof that makes the page worth choosing.
+
+#### Is international SEO just translation?
 
 No. Translation is one input. The rest is URL and hreflang structure, language tags, local units and certifications, and measurement per market.
 
+#### Do I need hreflang if I only have one translation?
+
 Yes, between the original and the translated version, with a self-reference and a return link. Without it, engines may treat the pages as duplicates or serve the wrong one.
+
+#### Should we use a country domain or a subfolder?
 
 Subfolders are the cheapest way to start and inherit the main site's authority; country domains give a stronger local signal but each needs its own investment. Most manufacturers should start with subfolders.
 
+#### Can we machine translate product pages?
+
 Not for specifications, certificates or terms. Machine output can be used as a draft for marketing copy at most, and every technical page needs a sector translator plus a review by your engineers.
+
+#### Does international SEO work for Baidu or Yandex?
 
 Partly. Each engine has its own behaviour and some favour locally hosted or registered sites. Check which engine your buyers use in that market before investing in content.
 
+#### How long until a translated page ranks?
+
 It depends on competition, site authority and how much local proof the page carries. We do not promise timelines; we report impressions and enquiries per market from your own accounts.
+
+#### Can we start with one market?
 
 Yes, and we usually recommend it. One market done properly teaches you what the second needs, and costs far less than five half-finished versions.
 

@@ -2978,34 +2978,6 @@ body[data-page="services"]{background: #07090d;
   color: #e8edf5;}
 body[data-page="services"] .about-hero h1{max-width: 16ch;
   font-size: clamp(2.8rem, 6.2vw, 5rem);}
-.svc-list,
-.svc-process,
-.svc-help{width: min(1120px, calc(100% - 2.5rem));
-  margin: 0 auto;}
-.svc-list{display: grid;
-  gap: 1rem;
-  padding-bottom: 0.5rem;}
-.svc-panel{position: relative;
-  display: grid;
-  grid-template-columns: minmax(240px, 0.86fr) minmax(0, 1.14fr);
-  gap: 1.15rem 1.4rem;
-  align-items: center;
-  padding: 0.85rem;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 22px;
-  background: #10141c;}
-.svc-panel:nth-child(even) figure{order: 2;}
-.svc-panel figure{margin: 0;
-  overflow: hidden;
-  border-radius: 16px;
-  background: #0b1020;}
-.svc-panel img{width: 100%;
-  height: 280px;
-  object-fit: cover;
-  object-position: center;}
-.svc-panel:first-child img{object-position: top center;}
-.svc-copy{padding: 0.7rem 0.85rem 0.85rem 0.35rem;}
-.svc-panel:nth-child(even) .svc-copy{padding: 0.7rem 0.35rem 0.85rem 0.85rem;}
 .svc-kicker{display: flex;
   align-items: center;
   gap: 0.55rem;
@@ -3021,54 +2993,6 @@ body[data-page="services"] .about-hero h1{max-width: 16ch;
   color: #fff;
   letter-spacing: 0.08em;
   font-size: 0.68rem;}
-.svc-copy h2{margin: 0;
-  font-size: clamp(1.6rem, 3vw, 2.15rem);
-  letter-spacing: -0.04em;}
-.svc-copy h2 a{color: #f7f8fb;
-  text-decoration: none;}
-.svc-copy h2 a::after{content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  border-radius: inherit;}
-.svc-copy h2 a span{color: #7dbaff;}
-.svc-copy h2 a:hover{color: #9cc8ff;}
-.svc-copy > p{margin: 0.65rem 0 0;
-  color: rgba(232, 237, 245, 0.78);
-  line-height: 1.6;}
-.svc-process,
-.svc-help{padding: 2.4rem 0 0.4rem;
-  text-align: center;}
-.svc-process h2,
-.svc-help h2{margin: 0;
-  color: #f7f8fb;
-  font-size: clamp(2rem, 4vw, 3rem);
-  letter-spacing: -0.045em;}
-.svc-process > p,
-.svc-help > p{max-width: 40rem;
-  margin: 0.8rem auto 0;
-  color: rgba(232, 237, 245, 0.78);
-  line-height: 1.6;}
-.svc-steps{display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.75rem;
-  margin: 1.3rem 0 0;
-  padding: 0;
-  list-style: none;}
-.svc-steps li{padding: 1.15rem 0.9rem 1.2rem;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 16px;
-  background: #10141c;
-  color: #f7f8fb;
-  font-size: 1.15rem;
-  font-weight: 800;
-  letter-spacing: -0.03em;}
-.svc-steps span{display: block;
-  margin-bottom: 0.35rem;
-  color: #7dbaff;
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.14em;}
 .svc-cta{display: inline-flex;
   align-items: center;
   margin-top: 1.2rem;
@@ -3080,16 +3004,6 @@ body[data-page="services"] .about-hero h1{max-width: 16ch;
   text-decoration: none;}
 .svc-cta:hover{background: #1a86ff;
   text-decoration: none;}
-.svc-help .about-card{max-width: 760px;
-  margin: 1.2rem auto 0;
-  text-align: left;}
-@media (max-width: 800px){.svc-panel,
-  .svc-panel:nth-child(even){grid-template-columns: 1fr;}
-.svc-panel:nth-child(even) figure{order: 0;}
-.svc-copy,
-  .svc-panel:nth-child(even) .svc-copy{padding: 0.2rem 0.45rem 0.7rem;}
-.svc-panel img{height: 200px;}
-.svc-steps{grid-template-columns: 1fr 1fr;}}
 body[data-page="about"]{background: #07090d;
   color: #e8edf5;}
 .about-hero{padding: 3.2rem 0 2.4rem;

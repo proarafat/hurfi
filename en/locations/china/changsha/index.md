@@ -154,21 +154,39 @@ Questions
 
 ## Questions from Changsha manufacturers
 
+#### Does Hurfi Global have an office in Changsha?
+
 No. Hurfi Global does not have an office or staff in Changsha. We work with Changsha manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We export to Africa. What should our website show?
 
 Clear English, working-condition limits, parts and service arrangements, payment terms and real contact people. Buyers need to see how support works after delivery.
 
+#### Is the China-Africa Expo worth following up online?
+
 Yes. Visitors often search your company name after the fair. A page that matches what you showed makes the follow-up much easier.
+
+#### Should we write in French or Portuguese too?
 
 If you sell to French- or Portuguese-speaking markets, language versions can help. We set them up properly so Google shows each one to the right users.
 
+#### How do we show machine quality without client names?
+
 With test procedures, component brands, certifications, factory video and, where permitted, anonymised project facts.
+
+#### Can you write spare-parts catalogues for the web?
 
 Yes. We turn parts lists into searchable pages so buyers and mechanics can find part numbers.
 
+#### Do you run Google Ads for machinery?
+
 Yes, for named machines in chosen countries, with RFQ tracking in place first.
 
+#### Can you guarantee inquiries?
+
 No. We plan for qualified inquiries and report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which machines and markets matter most.
 

@@ -184,21 +184,39 @@ A quote can cover:
 
 ## Frequently asked questions
 
+#### Will this make our products meet CBAM rules?
+
 No. CBAM obligations sit with the EU importer, and the emission data it uses has to be verified under EU rules. We make your existing certificates and verified data easy for buyers to find and request. We do not verify data and do not give legal advice.
+
+#### How much does Green Export Marketing cost?
 
 Projects start from ¥7,999, one-time. The final price depends on the number of certificates, data sets, product pages and languages, and we confirm it in writing before any work starts. The EU Buyer Green Check is free.
 
+#### Do you calculate our carbon footprint?
+
 No. We work with data that you or your verifier provide, such as a product carbon footprint report or a verification statement. If you do not have this data yet, we tell you which documents your buyers ask for, and you choose who produces them.
+
+#### Do you need our certificates?
 
 Yes. We publish only what a document supports: the certificate or report, its number, the issuing body, the scope and the validity date. Expired certificates are left off the page.
 
+#### Which buyers ask for this?
+
 EU importers of CBAM goods need emission data from their suppliers for their declarations. Other buyers may ask for ISO 14001 or energy data during supplier checks. The free EU Buyer Green Check shows what your buyers can find on your website today.
+
+#### Which industries is this for?
 
 Steel and aluminium products, and the downstream products the European Commission has proposed adding, are closest to CBAM. We also work with battery, solar, machinery, components, construction materials, electrical equipment, packaging and textile exporters; see the industry links above.
 
+#### How long does it take?
+
 It depends on how many documents you have and how quickly they are ready. We agree a timeline in writing after the audit.
 
+#### Can you write that our products are green or eco-friendly?
+
 Not as a general claim. EU rules in force since 27 September 2026 ban generic environmental claims in consumer marketing without recognised proof, and China's Advertising Law bans misleading claims and unverifiable data. We write specific, sourced statements instead, such as the standard you are certified to and its scope.
+
+#### What is the Free EU Buyer Green Check?
 
 A short written review of your website from an EU buyer's point of view: whether your certificates are on the site, whether buyers can request carbon data, and whether any claim on the site is risky. It is not a CBAM assessment, a verification or legal advice.
 

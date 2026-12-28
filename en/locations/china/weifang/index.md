@@ -159,23 +159,43 @@ Questions
 
 ## Questions from Weifang manufacturers
 
+#### Does Hurfi Global have an office in Weifang?
+
 No. Hurfi Global does not have an office or staff in Weifang. We work with Weifang manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### Most of our buyers are in Belt and Road countries. Does Google matter there?
 
 In many of those markets Google is widely used, and buyers check suppliers online. Check search use in each market before you invest.
 
+#### We make engines and generators. What should the site show?
+
 Ratings, emissions standards, certificates, applications and service support, per model family.
+
+#### We are a chemical maker. Can you help?
 
 Yes. Grades, specifications, SDS, packaging and registrations, approved by your technical team.
 
+#### Should we build sites in other languages?
+
 Only where you have customers and can answer inquiries. We tag language versions correctly.
+
+#### We make food or agricultural products. Can you help?
 
 Yes. Specifications, certifications, packaging and capacity, with real photos of production.
 
+#### Do you run Google Ads for machinery?
+
 Yes, for named products in chosen markets, once conversion tracking works.
+
+#### Can social media help us?
 
 Yes. Social media management covers posts about machines at work, testing and shipments.
 
+#### Can you guarantee first-page rankings?
+
 No. We can promise careful work and honest reporting, not positions in Google.
+
+#### How do we start?
 
 Book a free consultation and tell us which product family and market to start with.
 

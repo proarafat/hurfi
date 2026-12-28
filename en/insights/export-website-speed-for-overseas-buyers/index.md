@@ -140,21 +140,39 @@ Questions
 
 ## Common questions
 
+#### Does website speed affect Google rankings?
+
 Google uses page experience signals, including Core Web Vitals, alongside relevance. Speed alone will not rank a page, but slow pages lose buyers.
+
+#### What are good Core Web Vitals values?
 
 web.dev gives LCP of 2.5 seconds or less, INP of 200 milliseconds or less and CLS of 0.1 or less as good.
 
+#### Our site is fast in China. Why is it slow abroad?
+
 Often because of server location, international connections, or scripts and fonts that load slowly outside China. Test from your target countries.
+
+#### Should we host our export site outside China?
 
 For most exporters, yes, or use a CDN with servers near your markets.
 
+#### What is the quickest fix?
+
 Usually images: compress them, convert to WebP and size them correctly.
+
+#### Do chat widgets slow sites down?
 
 They can. Keep only the tools you actually use.
 
+#### How do we measure real-user speed?
+
 Search Console’s Core Web Vitals report shows field data when enough visits are recorded.
 
+#### Does speed matter for B2B buyers?
+
 Yes. Buyers often research on phones and between meetings, and they have many other suppliers to check.
+
+#### Can Hurfi Global fix our site speed?
 
 Yes. Our website development work includes hosting advice, image optimisation and script clean-up, with before-and-after measurements.
 

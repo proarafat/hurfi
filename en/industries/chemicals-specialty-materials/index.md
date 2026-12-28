@@ -186,19 +186,35 @@ Questions
 
 ## Questions from chemicals and specialty materials manufacturers
 
+#### Should we publish SDS and TDS openly?
+
 Many producers publish TDS openly and supply SDS on request. Either way, buyers should see that the documents exist.
+
+#### Can we target searches by CAS number?
 
 Yes. CAS numbers and grade names are among the most specific searches serious buyers use.
 
+#### How do we present REACH status?
+
 Exactly: substance, registration status and the role you play (manufacturer, importer via representative). Do not claim registration you lack.
+
+#### Can you write chemical content accurately?
 
 Yes, from your technical documents; your chemists approve every claim before publication.
 
+#### Is Google Ads useful for chemicals?
+
 For specific grades and applications in selected markets, often yes. Broad terms tend to waste budget.
+
+#### Will you guarantee rankings?
 
 No. We target specific searches and report results from your own Search Console.
 
+#### Is Hurfi Global located in Shandong?
+
 No. Hurfi Global’s offices are in Xi’an and Bogura. We work with producers in any province remotely.
+
+#### How do we start?
 
 Book a free consultation and we will review your site and product range.
 

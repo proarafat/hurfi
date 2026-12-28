@@ -1,146 +1,149 @@
 ---
-title: "Services | Hurfi Global — Digital Growth for Chinese B2B Companies"
-description: "Website development, SEO, digital marketing, and social media management for Chinese manufacturers, suppliers, and B2B companies."
+title: "Website, SEO & Marketing for Chinese Manufacturers | Hurfi Global"
+description: "Five export marketing services for Chinese manufacturers: B2B websites from ¥7,999, Google SEO from ¥3,800/month, Google Ads, social media and green export pages."
 url: https://hurfi.com/en/services/
 ---
 
-Services
-
 # Built to get you found, trusted, and contacted.
 
-Five services, built as one system for Chinese manufacturers. Not a generic agency menu.
+Five services, built as one system for Chinese manufacturers. Start with one, and add the next when you need it.
 
 Five services, one team that has worked with 150+ US & Western clients: pick the one that removes your biggest gap with overseas buyers.
 
-What We Build
+## Where do you lose the buyer?
 
-## [Website Development](https://hurfi.com/en/services/website-development/)
+Choose the problem you recognise. We will take you to the service that fixes it.
 
-Professional B2B websites that help Chinese manufacturers and suppliers showcase products, capabilities, and build buyer trust.
+- Buyers visit your website and leave without writing.Website development
+- Buyers search on Google and find your competitors.SEO
+- You need inquiries sooner than SEO can bring them.Digital marketing
+- Buyers look you up on LinkedIn and find an empty page.Social media management
+- EU buyers ask for carbon data and certificates.Green Export Marketing
 
-- B2B Website Design
-- Corporate Websites for Chinese companies
-- Product Showcase Websites
-- Landing Pages
-- Conversion Optimization
-SEO Focus Areas
+## What we do, and what it looks like
 
-## [SEO](https://hurfi.com/en/services/seo/)
+Get A Drip Manila, a booking website we built
 
-Search visibility strategies that help Chinese manufacturers, suppliers, and exporters get found by global buyers.
+### Website development
 
-- Technical SEO
-- On-page SEO
-- Local SEO
+from ¥7,999 one-time
+
+A B2B website that shows your products, your capabilities and your proof, with a clear way to ask for a quote.
+
+- B2B and corporate websites
+- Product showcase pages
+- Landing pages
+- Built for phones as well as desktops
+Used for [Squoobee](https://hurfi.com/en/projects/squoobee/), [Get A Drip Manila](https://hurfi.com/en/projects/get-a-drip-manila/), [Cendria Health](https://hurfi.com/en/projects/cendria-health/)
+
+Google Search Console and AI citation reports from our SEO work
+
+### SEO
+
+from ¥3,800/month
+
+Search work that helps global buyers find you by specification, application and product type, on Google and in AI search tools.
+
+- Technical and on-page SEO
 - International SEO
-- Industry-based SEO for Chinese B2B markets
-What We Offer
+- Local SEO
+- Industry-based SEO for B2B
+Ad account reports from past campaigns, not a promise for a new one
 
-## [Digital Marketing](https://hurfi.com/en/services/digital-marketing/)
+### Digital marketing
 
-Campaigns that help Chinese B2B companies build awareness, attract buyers, and create real business opportunities.
+from ¥3,000/month + ad spend
 
-- Search Marketing
-- Content Strategy
-- Paid Advertising
-- Lead Generation for Chinese manufacturers & suppliers
-Highlighted Capabilities Hot
+Search, content and paid campaigns aimed at inquiries. Spend and results are shown from your own ad accounts.
 
-## [Social Media Management](https://hurfi.com/en/services/social-media-management/)
+- Search marketing
+- Paid advertising
+- Content strategy
+- Lead generation for manufacturers
+Used for [iEye Magnet](https://hurfi.com/en/projects/ieye-magnet/), [BWBA](https://hurfi.com/en/projects/bwba/)
 
-Strategic social presence for Chinese manufacturers, suppliers, and B2B brands — content that builds trust and visibility.
+Posts from Hurfi Global’s own feed
 
-- Content Planning
-- Industry Content Creation for Chinese B2B markets
-- Brand Storytelling
-- LinkedIn Management
-- Social Media Growth
-New service
+### Social media management
 
-## [Green Export Marketing](https://hurfi.com/en/services/green-export-marketing/)
+from ¥2,800/month
 
-Sustainability pages and green SEO that show EU buyers the certificates and verified carbon data your factory already holds.
+Planned posts that show real production, engineering and people. Your team approves every post before it goes out.
 
-- Sustainability Page
-- Certificate Library (ISO 14001, ISO 50001)
-- Carbon and Energy Data Blocks
-- ESG Data Sheet for Buyers
-- Green SEO
+- Content planning
+- LinkedIn management
+- Industry content for B2B
+- Brand storytelling
+Used for [Squoobee](https://hurfi.com/en/projects/squoobee/)
 
-## How Hurfi Global grows a B2B company
+Example layouts by Hurfi Global, no client data
 
-We help B2B manufacturers grow through a connected system: build a strong website, improve search visibility, attract the right audience, and convert them into inquiries.
+### Green Export Marketing
 
-- 01Build
-- 02Optimize
-- 03Rank
-- 04Convert
+from ¥7,999 one-time
 
-## Who We Help
+Sustainability pages that show EU buyers the certificates and verified data your factory already holds. We present the proof; we do not verify carbon data.
 
-We help manufacturers grow through websites, SEO, campaigns, and content that turn visibility into inquiries.
-
-- Chinese Manufacturers
-- Chinese Suppliers
-- Chinese Exporters
-- Chinese B2B Companies
-Our services
-
-## Built to get you found, trusted, and contacted.
-
-Service 01
-
-### [B2B Website](https://hurfi.com/en/services/website-development/)
-
-We create high-converting B2B websites that clearly present your products, capabilities, and trust signals so international buyers can understand your value quickly.
-
-- Conversion-focused structure
-- Trust-building pages
-- Mobile responsive
-Service 02
-
-### [SEO](https://hurfi.com/en/services/seo/)
-
-We make your business search-friendly so buyers can find you on Google when they search for products, suppliers, or manufacturing solutions.
-
-- Technical SEO
-- On-page optimization
-- Search visibility growth
-Service 03
-
-### [Digital Marketing](https://hurfi.com/en/services/digital-marketing/)
-
-We run focused campaigns that bring the right traffic to your business and turn attention into serious business opportunities.
-
-- Campaign strategy
-- Lead generation
-- Performance tracking
-Service 04
-
-### [Social & Content](https://hurfi.com/en/services/social-media-management/)
-
-We strengthen your brand presence with strategic content and social communication that builds authority and keeps your business visible.
-
-- Brand content
-- Social presence
-- Audience trust
-Service 05
-
-### [Green Export Marketing](https://hurfi.com/en/services/green-export-marketing/)
-
-We present the environmental proof you already hold, so EU buyers working under CBAM can find, check and request it. We do not verify carbon data.
-
+- Sustainability page
 - Certificate library
-- Carbon data
+- Carbon and energy data blocks
 - Green SEO
-Growth process
 
-### How Hurfi Global grows a B2B company
+## Eight clients, eight different jobs
 
-- Build
-- Optimize
-- Rank
-- Convert
+Filter by the kind of work you need. Open a project to see the problem, what we built and what was delivered.
+
+- [SquoobeeA US online store and daily social content for a squishy-toy brand from Zhangzhou, Fujian.Online storeSocial media](https://hurfi.com/en/projects/squoobee/)
+- [Get A Drip ManilaA booking website with catalogue, consultations and online payment for a Makati clinic.WebsiteBookingMarketing](https://hurfi.com/en/projects/get-a-drip-manila/)
+- [Cendria HealthWebsite, marketing and technical work for a private health membership in Manila.WebsiteMarketing](https://hurfi.com/en/projects/cendria-health/)
+- [iEye MagnetA focused D2C store for a US streetwear label, built around one signature tee.Online storeMarketing](https://hurfi.com/en/projects/ieye-magnet/)
+- [BWBAWebsite, lead generation and marketing for an online business academy in Manila.WebsiteLead generationMarketing](https://hurfi.com/en/projects/bwba/)
+- [ZAIAXWebsite maintenance, POS support and technical systems for a Bangladeshi fashion brand.Website maintenancePOS support](https://hurfi.com/en/projects/zaiax/)
+- [Rabby SloA bilingual artist website with fan-engagement automations for a Beninese musician.WebsiteAutomation](https://hurfi.com/en/projects/rabby-slo/)
+- [Real SignE-commerce software for a panjabi and menswear brand with online and showroom sales.E-commerce softwareIn progress](https://hurfi.com/en/projects/real-sign/)
+
+## How the services work together
+
+Each step gives the next one something to work with. You can enter at any step.
+
+### Build
+
+A website that explains your factory and makes it easy to ask for a quote.
+
+### Optimize
+
+Pages, speed and wording set up for the way buyers search.
+
+### Rank
+
+SEO, content and campaigns bring the right visitors.
+
+### Convert
+
+Visits become inquiries, and reports show where each one came from.
+
+**Websites built**
+- 300+
+
+**US & Western clients**
+- 150+
+
+**Years of experience**
+- 5+
+
+**Team members**
+- 17+
+Every number here can be verified — ask us in a free call.
+
+## Read before you spend
+
+One free guide for each service, written for factory owners who sell abroad.
+
+- [Why overseas buyers hesitate on factory websitesWebsite development](https://hurfi.com/en/insights/factory-website-trust-signals/)
+- [An international SEO checklist for exportersSEO](https://hurfi.com/en/insights/international-seo-checklist-for-exporters/)
+- [Google Ads for exporters: a setup guideDigital marketing](https://hurfi.com/en/insights/google-ads-for-exporters/)
+- [LinkedIn for factory export salesSocial media management](https://hurfi.com/en/insights/linkedin-for-factory-export-sales/)
+- [CBAM: what EU buyers will ask for in 2027Green Export Marketing](https://hurfi.com/en/insights/cbam-for-chinese-exporters/)
 
 ## Pricing in RMB
 
@@ -184,15 +187,69 @@ Questions
 
 Open a question. The answer shows here, and the others close.
 
-Yes. You get a clear review of your digital presence and the next steps.
+### Choosing a service
 
-Buyer-ready websites, international SEO, digital campaigns, and social for Chinese manufacturers, suppliers, and exporters.
+#### What services does Hurfi Global offer?
 
-Capability does not create visibility. Buyers have to find you, understand the factory, and see a clear way to inquire.
+Hurfi Global offers five services for Chinese manufacturers, suppliers and exporters: [B2B website development](https://hurfi.com/en/services/website-development/), [Google SEO](https://hurfi.com/en/services/seo/), [digital marketing and Google Ads](https://hurfi.com/en/services/digital-marketing/), [social media management](https://hurfi.com/en/services/social-media-management/) and [Green Export Marketing](https://hurfi.com/en/services/green-export-marketing/). Each can be bought alone, or they can work together as one system.
 
-Yes. The work is built around how global B2B buyers evaluate a Chinese supplier, not a generic local shop.
+#### Which service should a factory start with?
 
-Hurfi Global stays on manufacturer positioning, search, and the path from a visit to an inquiry. Not one-off creative.
+Start where you lose the buyer. If buyers visit but do not write, start with the website. If they cannot find you on Google, start with SEO. If you need inquiries sooner, start with ads. If your LinkedIn page is empty, start with social media. If EU buyers ask for carbon data or certificates, start with Green Export Marketing.
+
+#### Do I need a new website before SEO or Google Ads?
+
+Not always. SEO and ads both send buyers to your website, so the site has to show your products, your proof and a clear way to ask for a quote. We review the site you have and tell you whether to improve it or build a new one.
+
+#### What is the difference between SEO and Google Ads for exporters?
+
+SEO improves your pages so buyers find them in unpaid Google results. It takes sustained work, and the pages stay useful afterwards. Google Ads places you in paid results while you pay for clicks, so it can bring visits sooner and stops when the budget stops. Many exporters run both.
+
+#### Is an independent website better than an Alibaba.com store?
+
+They do different jobs. A marketplace store reaches buyers who are already on that platform. Your own website can be found on Google, shows your factory in your own way, and sends inquiries straight to you. Many manufacturers keep both.
+
+### Price and terms
+
+#### How much do Hurfi Global's services cost?
+
+Starting prices are ¥7,999 one-time for an export website, ¥3,800 a month for Google SEO, ¥3,000 a month plus ad spend for Google Ads management, ¥2,800 a month for social media management, and ¥7,999 one-time for Green Export Marketing. The final quote depends on scope and is confirmed in writing before work starts.
+
+#### Is there a long-term contract?
+
+No. Monthly services can be paid monthly, quarterly or annually, with no long-term commitment, and you can cancel anytime.
+
+#### Is the consultation free?
+
+Yes. It includes a Free US Buyer Audit: we review your website and your Alibaba or Made-in-China listing the way a US buyer would, and give you three fixes you can make yourself. [Book a free consultation](https://hurfi.com/en/book-consultation/).
+
+### Results
+
+#### How long does it take to get overseas inquiries?
+
+It depends on your product, market, competition and the state of your website. Ads can bring visits soon after launch, while SEO needs sustained work before competitive searches move. We do not promise a date. We report what the data shows.
+
+#### Do you guarantee Google rankings or inquiries?
+
+No. Rankings and inquiry numbers depend on competition, Google's changes, your prices and how quickly your team replies. We agree the work in writing and report on it openly.
+
+#### Can you help buyers find us in ChatGPT and other AI search tools?
+
+Yes, as part of SEO. We write clear answers, specifications and structured data that AI search tools can read and cite. No agency controls what those tools say, so we do not guarantee a mention.
+
+### Working with us
+
+#### Who is Hurfi Global for?
+
+Chinese manufacturers, suppliers, exporters and B2B companies that sell to overseas buyers. The work is built around how those buyers check a supplier before they send an inquiry. See the [industries we cover](https://hurfi.com/en/industries/).
+
+#### Can we work with you in Chinese?
+
+Yes. The team is based in China, in Xi'an, and works in Chinese and English. Prices are in RMB, and the content for your buyers is written in English.
+
+#### Do you offer Baidu SEO?
+
+No. Our SEO service is for Google and overseas buyers. If your customers are in mainland China and search on Baidu, you need a separate Baidu plan.
 
 Free US Buyer Audit
 

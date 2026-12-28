@@ -97,13 +97,23 @@ Hurfi Global is a forward-driven digital agency built on speed, innovation, and 
 
 ## Questions
 
+#### Where can I download the Hurfi Global logo?
+
 On this page. Each logo has its own download, and Download all logos saves every file in one zip.
+
+#### Which file should I use on a dark background?
 
 Use the white wordmark, Logo on dark backgrounds, or the white lockup.
 
+#### What color is Hurfi Global blue?
+
 The website uses #0076F7. The app icon file uses #007AFF.
 
+#### What font does Hurfi Global use?
+
 The brand typeface is PolySans Neutral. The website uses Plus Jakarta Sans and Instrument Serif, both on Google Fonts.
+
+#### Can I change the logo?
 
 No. Use the files on this page as they are.
 

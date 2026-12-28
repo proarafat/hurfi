@@ -159,21 +159,39 @@ Questions
 
 ## Questions from Jinhua manufacturers
 
+#### Does Hurfi Global have an office in Jinhua or Yiwu?
+
 No. Hurfi Global does not have an office or staff in Jinhua or Yiwu. We work with suppliers there remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We have a market stall and a marketplace store. Why do we need a website?
 
 Because buyers who search your company name should find you directly, with your full range and terms, not only a marketplace listing.
 
+#### Our range has thousands of items. Can a website handle that?
+
 Yes, with clear categories and item templates. We start with the categories that matter most and grow from there.
+
+#### Should we show prices?
 
 For wholesale, price ranges or price tiers can help. We follow what suits your business and market.
 
+#### We make some items and source others. Is that a problem?
+
 No, if you are honest about it. Buyers value a supplier that says clearly what it makes and what it sources.
+
+#### Can you build pages in Spanish, Arabic or Russian?
 
 Yes, for markets you sell to, with proper language tags and translation.
 
+#### Can social media help a Yiwu supplier?
+
 Yes. Social media management includes posts that show new products, packing and shipments.
 
+#### Can you guarantee orders?
+
 No. We plan for qualified inquiries and report honestly.
+
+#### How do we start?
 
 Book a free consultation and tell us which categories and markets matter most.
 

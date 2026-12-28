@@ -158,23 +158,43 @@ Questions
 
 ## Questions from Suzhou manufacturers
 
+#### Does Hurfi Global have an office in Suzhou?
+
 No. Hurfi Global has no office or staff in Suzhou. We work with Suzhou manufacturers remotely by WeChat, email and video, from Xi’an and Bogura.
+
+#### Many Suzhou factories make similar products. How do we stand out online?
 
 By being specific: exact tolerances, materials, equipment, certifications with scope, and application pages that show where your parts are used. Generic claims like “high quality” do not separate you from the next supplier.
 
+#### We supply multinationals already. Do we still need SEO?
+
 If you want new customers abroad, yes. Engineers starting a new project search for capable suppliers, and existing customers’ new sites check you online too. SEO helps them find a site that answers their questions.
+
+#### Should we publish our datasheets openly?
 
 Publish what helps a buyer shortlist you: key specifications, standards and options. Keep confidential drawings and customer-specific data behind an inquiry.
 
+#### Can you handle technical English for our products?
+
 Yes. We write from your source documents and engineer interviews, keep units and standard names exact, and ask your team to approve every technical statement.
+
+#### Do we need a separate site for each market?
 
 Usually not at first. One strong English site often works for several markets. If you add languages later, give each version its own URL and connect them with hreflang.
 
+#### What does an RFQ-ready page look like?
+
 It states what you make and to what tolerance, shows proof, and ends with a form that asks for drawing, material, quantity and date. Our RFQ checklist lists the details.
+
+#### Will you promise a number of leads?
 
 No. Lead numbers depend on your market, products and price. We set goals with you, then report inquiries and search data from your own accounts.
 
+#### Can you help us appear in AI search results?
+
 Google says there are no additional requirements to appear in AI Overviews or AI Mode beyond normal SEO best practice. Clear, accurate product pages are the best preparation.
+
+#### How do we start?
 
 Book a free consultation. We review your current site and the buyers you want, then suggest the first pages to build or fix.
 

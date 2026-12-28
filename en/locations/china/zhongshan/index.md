@@ -156,21 +156,39 @@ Questions
 
 ## Questions from Zhongshan manufacturers
 
+#### Does Hurfi Global have an office in Zhongshan?
+
 No. Hurfi Global does not have an office or staff in Zhongshan. We work with Zhongshan manufacturers remotely by WeChat, email and video, from Xi’an and Bogura.
+
+#### Lighting is very competitive online. Is SEO still worth it?
 
 Broad terms are hard to win, but specific searches — product type plus specification or application — are much more achievable, and they bring better-qualified buyers.
 
+#### We have hundreds of models. Do they all need pages?
+
 No. Give each family a page with a variant table. Hundreds of thin, near-identical pages are hard to maintain and rarely rank.
+
+#### Should we show certificates on the website?
 
 Yes, per model and market, with the certificate holder’s name. Only show certificates you actually hold.
 
+#### Can you help us sell our own brand, not only OEM?
+
 Yes. We help you present the brand separately from OEM supply, so retailers and brand buyers each see the right offer.
+
+#### Do you work with appliance and furniture factories too?
 
 Yes. The same principles apply: clear product families, specifications, compliance and packaging information.
 
+#### Does a slow website hurt us?
+
 It can. Buyers abroad leave slow pages, and product images are often the cause. We compress images and check speed from outside China.
 
+#### Will you guarantee rankings?
+
 No. Nobody can guarantee Google rankings. We commit to a clear plan and honest reporting.
+
+#### How do we start?
 
 Book a free consultation. We review your site and catalogue and suggest the first product families to improve.
 

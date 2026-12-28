@@ -147,15 +147,27 @@ Questions
 
 ## Common questions
 
+#### What is the difference between ISO 2768 and GD&T?
+
 ISO 2768-1 sets general tolerances for dimensions without individual tolerance indications. GD&T, as defined in ASME Y14.5, communicates design intent through datums, symbols and geometric controls.
+
+#### Should I send a STEP file or a PDF drawing?
 
 Send both. The STEP file defines geometry; the PDF drawing defines tolerances, notes, material, finish and revision. The drawing controls acceptance.
 
+#### Why do CNC machining quotes vary so much?
+
 Suppliers make different assumptions about material, tolerance, finish, inspection, quantity, lead time and delivery terms. Compare the scope before comparing the price.
+
+#### What is a fair MOQ for CNC machining?
 
 There is no universal MOQ. Setup and programming dominate small lots, so ask for the quantity break where the unit price stabilises and check whether material has a minimum order.
 
+#### How do I check a supplier’s tolerance capability?
+
 Ask for a capability study or a sample part measured on the critical features, and confirm the machine, fixture and inspection method used. A certificate alone does not prove capability.
+
+#### What should a CNC machining quote include?
 
 It should include the drawing revision, material and certificate, operations, tolerance and inspection, finish, quantity, unit price, setup or tooling, lead-time basis, packaging, Incoterm and payment terms.
 

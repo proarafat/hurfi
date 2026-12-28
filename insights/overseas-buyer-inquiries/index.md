@@ -86,9 +86,15 @@ B2B 平台是有用的：它们带来流量，也提供了买家熟悉的询价�
 
 ## 常见问题
 
+#### 我们应该停用 B2B 平台吗？
+
 不一定。很多工厂两者都用。自己的网站给买家一个核查你的地方，也让你拿到不完全依赖某个平台的询盘。
 
+#### 搜索要多久才能带来询盘？
+
 取决于你的市场、竞争情况以及现有网站的状态。没有人能诚实承诺时间表；定期汇报能看出是否在起作用。
+
+#### Hurfi Global 能帮上忙吗？
 
 可以——从[网站](https://hurfi.com/services/website-development/), [SEO](https://hurfi.com/services/seo/), [数字营销](https://hurfi.com/services/digital-marketing/)和[LinkedIn](https://hurfi.com/services/social-media-management/). A [咨询](https://hurfi.com/book-consultation/#book-form)开始。
 

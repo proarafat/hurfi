@@ -75,9 +75,15 @@ Questions
 
 ## Questions from Shenzhen manufacturers
 
+#### Do you have an office in Shenzhen?
+
 No. Hurfi Global’s offices are in Xi’an, China and Bogura, Bangladesh. We work with Shenzhen manufacturers remotely.
 
+#### Can we meet in person?
+
 Most work happens over WeChat and video calls. If an in-person meeting is needed, we agree it case by case.
+
+#### Where do the facts on this page come from?
 
 From the Shenzhen Statistics Bureau and the Shenzhen Industry and Information Technology Bureau. Sources are listed below with the date we checked them.
 

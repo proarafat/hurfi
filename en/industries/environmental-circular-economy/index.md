@@ -197,19 +197,35 @@ Questions
 
 ## Questions from environmental and circular economy manufacturers
 
+#### Should we write about EU environmental rules?
+
 Yes, factually and with links to official sources, without giving legal advice.
+
+#### How do we present performance data?
 
 With conditions, test methods and dates, not best-case figures alone.
 
+#### Can we name reference plants?
+
 With the operator’s permission.
+
+#### Do municipal buyers search online?
 
 Consultants and engineers who advise them do, and tenders often follow their research.
 
+#### Can you write technical environmental content?
+
 Yes, from your engineers’ material; they approve all claims.
+
+#### Will you guarantee contracts?
 
 No. We improve visibility and credibility and report real data.
 
+#### Where is Hurfi Global based?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and technology.
 

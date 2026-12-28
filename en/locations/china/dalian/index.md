@@ -159,21 +159,39 @@ Questions
 
 ## Questions from Dalian manufacturers
 
+#### Does Hurfi Global have an office in Dalian?
+
 No. Hurfi Global does not have an office or staff in Dalian. We work with Dalian manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### Our sales cycles are long. Does a website matter?
 
 Yes. Buyers revisit your site many times during evaluation; it needs to answer technical questions consistently.
 
+#### Can we show projects without breaking confidentiality?
+
 Yes. We describe projects by type, size and scope, and only name clients with permission.
+
+#### Should we have Japanese or Korean pages?
 
 If those buyers matter to you, yes — translated professionally and tagged so Google shows the right version.
 
+#### How do we present classification approvals?
+
 As a table: product, society, certificate number, scope and validity.
+
+#### Can you help with trade-fair follow-up?
 
 Yes. We build pages for fair visitors and help plan follow-up content.
 
+#### Do you run Google Ads?
+
 Yes, as part of digital marketing, for specific products and markets.
 
+#### Can you guarantee orders?
+
 No. We plan for qualified inquiries and report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which products and markets matter most.
 

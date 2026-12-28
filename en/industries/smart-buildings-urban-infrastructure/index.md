@@ -191,19 +191,35 @@ Questions
 
 ## Questions from smart buildings and urban infrastructure manufacturers
 
+#### Should we target integrators or developers?
+
 Usually integrators first, with content that helps developers and consultants specify you.
+
+#### How do we present cybersecurity?
 
 Factually: measures, update policy and certifications held. Avoid absolute claims.
 
+#### Can we name projects?
+
 With permission from the client or integrator.
+
+#### Do we need local-language sites?
 
 For key markets, yes, with proper translation and local contacts.
 
+#### Can you write technical smart-building content?
+
 Yes, from your engineers’ input; they approve all claims.
+
+#### Will you guarantee projects?
 
 No. We improve visibility and credibility and report real data.
 
+#### Where is Hurfi Global based?
+
 Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and systems.
 

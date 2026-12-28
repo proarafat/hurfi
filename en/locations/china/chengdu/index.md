@@ -159,21 +159,39 @@ Questions
 
 ## Questions from Chengdu manufacturers
 
+#### Does Hurfi Global have an office in Chengdu?
+
 No. Hurfi Global does not have an office or staff in Chengdu. We work with Chengdu manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### Buyers worry that Chengdu is far from the coast. How do we answer that?
 
 With a clear logistics page: the rail, air and sea-rail routes you use, typical transit times and the terms you quote.
 
+#### We make aerospace parts. Can we market them online?
+
 Yes, within your customers’ confidentiality rules. We describe capabilities, materials and approvals without naming programmes you cannot name.
+
+#### Should datasheets be web pages or PDFs?
 
 Both: web pages for search and quick reading, PDFs for engineers to file.
 
+#### Can you handle medical-device wording?
+
 We write only what your registrations and regulatory team support, and we avoid unapproved claims.
+
+#### Do you work in Chinese with our team?
 
 Yes. We work in Chinese and English, and Hurfi Global’s China office is in Xi’an.
 
+#### Can you run Google Ads for us?
+
 Yes, for chosen products and countries, once conversion tracking is in place.
 
+#### Can you guarantee rankings?
+
 No. Nobody can. We report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us what you make and where you sell.
 

@@ -283,19 +283,35 @@ Photo: [钉钉](https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_2.jpg)
 
 ## Frequently Asked Questions About B2B SEO
 
+#### What does a B2B SEO agency do?
+
 A **B2B SEO Agency** improves website visibility for searches made by business buyers. Its work may include keyword research, technical SEO, page optimization, content planning, and reporting. For manufacturers, the focus often includes product specifications, applications, sourcing requirements, and information procurement teams need before contacting suppliers.
+
+#### How much do B2B SEO services cost?
 
 Hurfi Global's Google SEO services start from ¥3,800 per month. Pricing depends on website complexity, target markets, competition, and the amount of optimization required. A small manufacturer and a business with hundreds of product pages may need different levels of work. Final project costs are confirmed in writing.
 
+#### How long does B2B SEO take to show results?
+
 SEO results vary according to website condition, competition, technical problems, and existing search visibility. Some changes may be reflected sooner, while competitive keywords and new content can require sustained work. Hurfi Global monitors available performance data rather than promising results within an unsupported timeline.
+
+#### How can SEO help Chinese manufacturers find overseas buyers?
 
 SEO helps manufacturers make relevant product and company pages discoverable through Google searches. Buyers may search using materials, applications, specifications, or supplier requirements. Optimizing pages around these needs can improve opportunities for qualified discovery, although traffic and enquiries depend on several additional business factors.
 
+#### Does Hurfi Global provide international SEO?
+
 Yes. Hurfi Global provides **International SEO** for Chinese manufacturers and exporters targeting overseas markets. Work can involve market-specific keyword research, language planning, page structure, technical optimization, and performance monitoring. The objective is to make the website more relevant and accessible to buyers in the countries the business serves.
+
+#### Can B2B SEO help generate RFQ enquiries?
 
 SEO can help potential buyers discover relevant product pages and reach quotation forms. Strong specifications, clear company information, and accessible contact options support the enquiry process. However, enquiry volume also depends on product demand, pricing, competition, website usability, and sales follow-up.
 
+#### Does Hurfi Global provide Baidu SEO?
+
 No. Hurfi Global's published SEO service focuses on Google and overseas buyer searches rather than domestic Baidu SEO. This approach is intended for Chinese manufacturers, exporters, and suppliers seeking visibility outside China. Businesses targeting domestic Chinese search users may require a separate Baidu-focused strategy.
+
+#### Does Hurfi Global guarantee Google rankings?
 
 No. Hurfi Global does not guarantee specific Google rankings, traffic volumes, or enquiry numbers. Search results depend on competition, website quality, algorithm changes, and other factors outside an agency's control. Hurfi Global focuses on relevant SEO work, transparent reporting, and identifying practical improvements.
 

@@ -177,11 +177,19 @@ Questions
 
 Open a question. The answer shows here, and the others close.
 
+#### What does social management include?
+
 Content planning, industry content for Chinese B2B markets, brand storytelling, LinkedIn, and growth.
+
+#### Is this only LinkedIn?
 
 LinkedIn is the core. The plan follows where the buyers already are.
 
+#### Who writes the posts?
+
 Hurfi Global writes and plans them from the real capability of the factory. You approve the direction.
+
+#### Is the consultation free?
 
 Yes. You get a clear review of your digital presence and the next steps.
 

@@ -190,19 +190,35 @@ Questions
 
 ## Questions from water and wastewater manufacturers
 
+#### Should we organise the site by product or by application?
+
 Both, cross-linked. Engineers often start from the application; purchasing teams often start from the product family.
+
+#### Do we need NSF or EU approvals before we market abroad?
 
 It depends on the product and market, and only you or your certification body can confirm what applies. The site should state clearly what you hold and for which models.
 
+#### How much technical detail should be public?
+
 Enough for an engineer to shortlist you: duty ranges, materials, performance data and dimensions. Detailed designs can stay behind an RFQ.
+
+#### Can you write about water treatment processes accurately?
 
 We write from your engineers’ material and recognised sources, and your team approves every technical claim before publication.
 
+#### We supply OEM pumps to other brands. Can that be on the website?
+
 Yes, as an OEM or ODM section that explains what you make for others and how, without naming customers who have not agreed.
+
+#### Do you promise a number of RFQs per month?
 
 No. We set targets with you and report actual searches, visits and inquiries from your own analytics.
 
+#### Is Hurfi Global based in Taizhou or Wenzhou?
+
 No. Hurfi Global’s offices are in Xi’an and Bogura. We work with manufacturers in any Chinese city remotely.
+
+#### How do we start?
 
 Book a free consultation. We review your site and product range and suggest the first pages to build or fix.
 

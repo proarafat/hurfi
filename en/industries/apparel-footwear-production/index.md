@@ -190,19 +190,35 @@ Questions
 
 ## Questions from apparel and footwear manufacturers
 
+#### Can we show the brands we produce for?
+
 Only with written permission. Otherwise describe the category, market and volume.
+
+#### Should we publish MOQs?
 
 Yes, as ranges. It filters out unsuitable requests and saves time for both sides.
 
+#### How do we compete with factories in Vietnam or Bangladesh?
+
 By showing what you do better, such as speed, technical capability, materials or flexibility, with evidence.
+
+#### Do sourcing managers use Google?
 
 Many do, alongside LinkedIn, trade fairs and agents. They also check a factory online after meeting it.
 
+#### Can you help after trade fairs?
+
 Yes: fair landing pages and follow-up content so new contacts find the right information.
+
+#### Will you guarantee orders?
 
 No. We make your factory easier to find and evaluate, and report actual inquiries.
 
+#### Is Hurfi Global located in Fujian or Zhejiang?
+
 No. Hurfi Global’s offices are in Xi’an and Bogura; we work with factories anywhere in China remotely.
+
+#### What is the first step?
 
 A free consultation where we review your site and categories.
 

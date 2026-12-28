@@ -119,13 +119,23 @@ Questions
 
 ## Common questions
 
+#### Does EmpCo apply to B2B websites?
+
 It applies to business-to-consumer practices. Claims reused in EU consumer marketing are caught, and Member States may extend the rules to business-to-business sales.
+
+#### Can we still say our factory is ISO 14001 certified?
 
 Yes, if it is true. Name the standard, the certificate number, the issuer, the scope and the validity, and link to the certificate.
 
+#### Can we say “low carbon”?
+
 Only with verified data that shows what it means: the figure, the period, the scope and the verifier. Without that, leave it out.
 
+#### What does China’s Advertising Law say about such claims?
+
 It bans false or misleading content (Article 4), absolute terms (Article 9) and unverifiable research results or statistics used as proof (Article 28).
+
+#### Can Hurfi Global tell us whether a claim is legal?
 
 No. Hurfi Global does not give legal advice. We flag claims that look risky from a marketing point of view and rewrite them to match your evidence; for legal questions, ask a qualified adviser.
 

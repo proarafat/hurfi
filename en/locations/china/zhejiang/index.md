@@ -117,21 +117,39 @@ Questions
 
 ## Questions from Zhejiang manufacturers
 
+#### Does Hurfi Global have an office in Zhejiang?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Zhejiang; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Zhejiang cities do you have guides for?
 
 Hangzhou, Ningbo, Wenzhou, Jinhua (including Yiwu), Shaoxing, Taizhou and Jiaxing.
 
+#### My city is not listed. Can you still help?
+
 Yes. We work with manufacturers anywhere in Zhejiang remotely.
+
+#### We are a family-owned factory. Is a professional website worth it?
 
 Usually yes. For a private exporter, the website is often the main way new buyers check you.
 
+#### Should we sell on marketplaces or our own website?
+
 Both can work. Your own site gives you the full range, your terms and your brand, and it is what buyers find when they search your name.
+
+#### Can you build Spanish or Arabic pages?
 
 Yes, for markets you sell to, with proper language tags and translation.
 
+#### Do you run Google Ads for Zhejiang exporters?
+
 Yes, for chosen products and countries, once tracking is in place.
 
+#### Can you guarantee orders?
+
 No. We plan for qualified inquiries and report honestly.
+
+#### How do we start?
 
 Book a free consultation and tell us which product family matters most.
 

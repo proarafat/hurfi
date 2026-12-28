@@ -211,13 +211,23 @@ Questions
 
 Open a question. The answer shows here, and the others close.
 
+#### Do you only work with manufacturers in China?
+
 The focus is Chinese manufacturers, suppliers, and exporters. The buyer can be anywhere those factories sell.
+
+#### Can one company sit in more than one industry?
 
 Yes. A machinery exporter can use both pages. The call decides which brief leads.
 
+#### Will you promise rankings for our product keywords?
+
 No. Search work starts from the site you have. The screenshots on this site are reports, not a guarantee.
 
+#### How does the China-side contact work?
+
 Shahruk Karim Simanto is the China-side contact, on WeChat and by phone. Yasir leads the strategy call.
+
+#### Is the consultation free?
 
 Yes. You get a clear review of your digital presence and the next steps.
 

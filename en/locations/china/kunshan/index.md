@@ -158,15 +158,27 @@ Questions
 
 ## Questions from Kunshan manufacturers
 
+#### Does Hurfi Global have an office in Kunshan?
+
 No. Hurfi Global does not have an office or staff in Kunshan. We work with Kunshan manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We mostly do processing trade for foreign brands. Do we need a website?
 
 Yes, but a different one. Your buyers are brand owners and their sourcing teams, so the site should show process capability, quality systems, audit readiness and capacity — not retail-style product listings.
 
+#### We make displays and IT hardware. What should the site show?
+
 Panel and module specifications, interfaces, certifications, test data and production capacity, with part numbers in the page text so buyers and search engines can match them.
+
+#### Can you write for OEM and ODM work without exposing our customers?
 
 Yes. We describe capability and process, never client names or drawings unless you approve them in writing.
 
+#### How long does a site take?
+
 Most projects run six to ten weeks from kickoff, depending on how much technical material your engineers can review.
+
+#### Do you work in Chinese as well?
 
 Yes. We build English sites for export and can add Chinese pages, with correct hreflang between them.
 

@@ -144,17 +144,31 @@ Questions
 
 ## Common questions
 
+#### What are Incoterms?
+
 The ICC describes them as eleven three-letter trade terms that clarify the tasks, costs and risks in delivering goods from seller to buyer.
+
+#### Should we publish freight prices?
 
 Usually not. Rates change. Publish ports, terms, packing and lead-time ranges, and quote freight on request.
 
+#### We are an inland supplier. What should we say?
+
 Explain how goods reach the port or travel by rail, and give realistic transit times.
+
+#### Should the shipping page list every Incoterm?
 
 No. List the terms you usually offer and name the version.
 
+#### Do buyers care about packing?
+
 Yes, especially for machinery, fragile goods and long routes. Photos of real packing help.
 
+#### Where should the page appear?
+
 In the navigation or footer, linked from every product page, and in your sitemap.
+
+#### Can Hurfi Global write this page for us?
 
 Yes. We draft it from your team’s information and your logistics staff approve every detail.
 

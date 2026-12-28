@@ -158,21 +158,39 @@ Questions
 
 ## Questions from Zhuhai manufacturers
 
+#### Does Hurfi Global have an office in Zhuhai?
+
 No. Hurfi Global does not have an office or staff in Zhuhai. We work with Zhuhai manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We supply both brands and our own products. How should the site handle that?
 
 With separate sections: OEM/ODM capabilities for brands, and product pages for distributors and end users.
 
+#### Our products are technical. Can you write accurately?
+
 With your engineers, yes. They approve every specification and claim.
+
+#### Should we list certification marks on the website?
 
 Yes, the ones you hold, on the product pages they cover, with the market each applies to.
 
+#### Can you help with medical or optical products?
+
 Yes, using only wording your registrations and regulatory team support.
+
+#### Do you add other languages?
 
 For markets you sell to, yes, with correct language tags and proper translation.
 
+#### Do you run Google Ads?
+
 Yes, for chosen models and countries, once conversion tracking works.
 
+#### Can you guarantee rankings?
+
 No. Nobody can. We report honestly from your own Search Console.
+
+#### How do we start?
 
 Book a free consultation and tell us which product line matters most.
 

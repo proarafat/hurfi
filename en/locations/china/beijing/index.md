@@ -154,21 +154,39 @@ Questions
 
 ## Questions from Beijing manufacturers
 
+#### Does Hurfi Global have an office in Beijing?
+
 No. Hurfi Global does not have an office or staff in Beijing. We work with Beijing companies remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We are a research-led company. Is marketing language a problem?
 
 Often, yes. Engineers distrust hype. We write plainly and support claims with data and standards.
 
+#### Should we publish technical documentation openly?
+
 Publish what helps buyers evaluate you; keep sensitive details behind a request. A balance usually brings more qualified inquiries.
+
+#### How do we market medical or lab equipment abroad?
 
 Carefully: state registrations and intended use exactly, and let your regulatory team approve every page.
 
+#### Do AI search tools change what we should write?
+
 Not fundamentally. Clear, accurate, well-structured pages work for both normal and AI search.
+
+#### Can you help with LinkedIn for a B2B tech company?
 
 Yes. Social media management includes LinkedIn content that shows your engineers, products and results you are allowed to share.
 
+#### Do you run Google Ads for technical products?
+
 Yes, for specific products and markets, once tracking is set up.
 
+#### Can you guarantee rankings?
+
 No. We build and measure honestly and report from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which product and market to start with.
 

@@ -161,23 +161,43 @@ Questions
 
 ## Questions from Guangzhou manufacturers
 
+#### Does Hurfi Global have an office in Guangzhou?
+
 No. Hurfi Global does not have an office or staff in Guangzhou. We work with Guangzhou manufacturers remotely by WeChat, email and video call, from our offices in Xi’an and Bogura.
+
+#### We already meet buyers at the Canton Fair. Why do we need a website and SEO?
 
 The fair is held every spring and autumn in Guangzhou. Between sessions, buyers who did not visit your booth search online, and buyers who did visit check you before they reply. A clear website and search visibility cover both groups.
 
+#### Which Guangzhou industries do you work with?
+
 Any manufacturer that sells abroad. Guangzhou’s official figures point to automotive and EV parts, batteries and chargers, electronics and displays, electrical equipment and appliances, and medical instruments, and we have sector pages for each.
+
+#### Can you guarantee first-page rankings on Google?
 
 No, and you should be careful of anyone who does. Google’s own guidance on hiring an SEO says that no one can guarantee a #1 ranking on Google. We agree targets with you and report progress from your own Search Console.
 
+#### Should our site be English only, or multilingual?
+
 Start with English for your main export markets. Add another language only when you have someone who can answer buyers in it, and give each language its own URL with hreflang annotations so search engines show the right version.
+
+#### How do we prove we are a factory and not a trader?
 
 Show the factory address, real photos and video of your lines, the processes you do in-house, your equipment list and the people buyers will deal with. Do not use stock photos of other factories.
 
+#### Do you write the technical content, or do we?
+
 We draft it from your specifications, datasheets and interviews with your engineers. Your team checks and approves every technical statement before publishing.
+
+#### How soon will search bring inquiries?
 
 It depends on your current site, the products and the competition, so we do not promise a date. We set a plan, then report impressions, clicks and inquiries from your own accounts every month.
 
+#### Can you help with LinkedIn as well?
+
 Yes. Our social media management service covers LinkedIn company pages and posts that show real production and engineering work. See our guide to LinkedIn for factory export sales.
+
+#### What happens in the first consultation?
 
 We look at your current website, the markets you sell to and the products you want to grow, and suggest where to start. The consultation is free and there is no obligation.
 

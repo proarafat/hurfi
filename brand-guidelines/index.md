@@ -97,13 +97,23 @@ Hurfi Global 是一家以速度、创新和战略增长为导向的数字机构�
 
 ## 问题
 
+#### 在哪里可以下载 Hurfi Global 标志？
+
 就在这一页。每个标志可以单独下载，下载全部标志会把所有文件放进一个压缩包。
+
+#### 深色背景该用哪个文件？
 
 使用白色字标，也就是深色背景用标志，或白色组合标志。
 
+#### Hurfi Global 蓝是什么颜色？
+
 网站使用 #0076F7。应用图标文件使用 #007AFF。
 
+#### Hurfi Global 用什么字体？
+
 品牌字体是 PolySans Neutral。网站使用 Plus Jakarta Sans 和 Instrument Serif，这两款都在 Google Fonts 上。
+
+#### 可以改标志吗？
 
 不可以。请按本页提供的文件原样使用。
 

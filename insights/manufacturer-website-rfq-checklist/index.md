@@ -99,9 +99,15 @@ Hurfi Global 团队 · 2026年10月16日
 
 ## 常见问题
 
+#### 网站上需要标价吗？
+
 定制品或工业品通常不需要。但写清起订量、交期和样品信息，能帮买家下决心发询价。
 
+#### 询价表单应该允许上传文件吗？
+
 以图纸为主的工作，需要。写明接受哪些格式，以及你如何保护这些文件。
+
+#### Hurfi Global 能帮我们做这些吗？
 
 可以——请见[网站建设](https://hurfi.com/services/website-development/)或[预约免费咨询](https://hurfi.com/book-consultation/#book-form).
 

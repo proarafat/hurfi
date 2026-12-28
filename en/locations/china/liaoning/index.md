@@ -121,21 +121,39 @@ Questions
 
 ## Questions from Liaoning manufacturers
 
+#### Does Hurfi Global have an office in Liaoning?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Liaoning; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Liaoning cities do you have guides for?
 
 Dalian and Shenyang, plus short sourced profiles of Anshan and Yingkou on this page.
 
+#### My city is not listed. Can you still help?
+
 Yes. We work with manufacturers anywhere in Liaoning remotely.
+
+#### We are a state-owned or long-established company. Do we need a new site?
 
 If the current site does not show specifications, approvals and contacts clearly in English, yes — buyers judge you by it.
 
+#### We sell steel and materials. What should the site show?
+
 Grades, compositions, standards, sizes, packing and the test certificates you provide.
+
+#### Our buyers are in Russia and Central Asia. Can you help?
 
 Yes, with Russian-language pages where you sell, properly translated and tagged.
 
+#### Do you run Google Ads?
+
 Yes, for chosen products and countries.
 
+#### Can you guarantee results?
+
 No. We report honestly from your own accounts.
+
+#### How do we start?
 
 Book a free consultation and tell us which product and market come first.
 

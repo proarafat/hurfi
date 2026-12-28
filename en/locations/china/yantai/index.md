@@ -158,21 +158,39 @@ Questions
 
 ## Questions from Yantai manufacturers
 
+#### Does Hurfi Global have an office in Yantai?
+
 No. Hurfi Global does not have an office or staff in Yantai. We work with Yantai manufacturers remotely by WeChat, email and video, from our offices in Xi’an and Bogura.
+
+#### We sell chemicals and metals by grade. How should the site be organised?
 
 By grade or product, with a specification table and downloads on each page, and application pages that link to the right grades.
 
+#### Our buyers are large companies. Do they really use search?
+
 Yes. Engineers and purchasers search for grades, standards and alternative suppliers, and check the factory website before they reply.
+
+#### Can you write accurate technical content?
 
 With your technical team, yes. They approve every specification and claim.
 
+#### Can we publish prices?
+
 Usually not exact prices for commodities, but pack sizes, MOQs and payment terms help buyers decide.
+
+#### Do you set up Korean or Japanese pages?
 
 If you sell there, yes, with proper language tags and real translation.
 
+#### Do you run Google Ads?
+
 Yes, for chosen products and countries, once conversion tracking works.
 
+#### Can you guarantee inquiries?
+
 No. We plan for qualified inquiries and report honestly.
+
+#### How do we start?
 
 Book a free consultation and tell us which product and market come first.
 

@@ -122,13 +122,23 @@ Questions
 
 Open a question. The answer shows here, and the others close.
 
+#### Which number should I call?
+
 Use +86 17792239260 for the China desk. The Bogura number is +8801925026696.
+
+#### Can I write in Chinese?
 
 Yes. Chinese or English. Shahruk is the China-side contact on WeChat and by phone.
 
+#### Is this the same as booking a call?
+
 A message is for a direct note. A strategy call is booked on the consultation page, and it is free.
 
+#### Where are the offices?
+
 Bogura, Bangladesh, and Xi'an, Shaanxi. The address cards on this page list both.
+
+#### Is the consultation free?
 
 Yes. You get a clear review of your digital presence and the next steps.
 

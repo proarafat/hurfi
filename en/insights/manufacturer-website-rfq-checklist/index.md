@@ -99,9 +99,15 @@ Questions
 
 ## Common questions
 
+#### Do we need prices on the website?
+
 Not usually for custom or industrial products. But clear MOQ, lead-time and sample information helps buyers decide to send an RFQ.
 
+#### Should the RFQ form allow file uploads?
+
 For drawing-based work, yes. State what file types you accept and how you protect them.
+
+#### Can Hurfi Global build this for us?
 
 Yes — see [website development](https://hurfi.com/en/services/website-development/) or [Book a free consultation](https://hurfi.com/en/book-consultation/#book-form).
 

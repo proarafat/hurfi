@@ -115,9 +115,15 @@ Questions
 
 ## Questions factories ask
 
+#### Do you write the technical specifications?
+
 We structure and edit them from your engineering data and send everything back for technical review before publishing.
 
+#### Can the site handle OEM and own-brand business together?
+
 Yes, with separate sections so each buyer type sees the right offer.
+
+#### Is there a guaranteed result?
 
 No. We report search visibility and inquiries honestly, including when something is not working.
 

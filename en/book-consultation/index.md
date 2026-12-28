@@ -123,13 +123,23 @@ Questions
 
 Open a question. The answer shows here, and the others close.
 
+#### Is the consultation free?
+
 Yes. You get a clear review of your digital presence and the next steps.
+
+#### What should I prepare?
 
 Your site address, the product you want buyers to find, and the market you sell into. A rough budget helps, and Not Sure Yet is a real answer.
 
+#### Do I have to be in China?
+
 No. The call is remote. The China desk is in Xi'an if you want WeChat or the +86 number.
 
+#### What happens after I send the form?
+
 We only show a success message after the form is received. If this page cannot confirm it, email yasir@hurfi.com.
+
+#### What does Hurfi Global actually do?
 
 Buyer-ready websites, international SEO, digital campaigns, and social for Chinese manufacturers, suppliers, and exporters.
 

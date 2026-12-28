@@ -160,21 +160,39 @@ Questions
 
 ## Questions from Tianjin manufacturers
 
+#### Does Hurfi Global have an office in Tianjin?
+
 No. Hurfi Global has no office or staff in Tianjin. We work with Tianjin manufacturers remotely by WeChat, email and video, from Xi’an and Bogura.
+
+#### We are a tier-2 supplier. Do overseas buyers search for companies like us?
 
 Yes, especially engineers looking for specific components or materials. Clear specification pages make you findable for those searches.
 
+#### How do we present aerospace or pharma approvals?
+
 Exactly as issued: the standard, scope, certifying body and dates. Never imply approvals you do not hold.
+
+#### Should we publish material data sheets?
 
 Publish the properties that help buyers shortlist you, with test methods. Keep customer-specific data for after an NDA.
 
+#### Can you help with English for regulatory pages?
+
 Yes, we write clear English from your documents, and your regulatory team approves the text.
+
+#### Is Search Console really necessary?
 
 Yes. It shows which searches bring impressions and clicks to your site, and it is free. We set it up in your own account.
 
+#### Do you run campaigns for specific countries?
+
 Yes, where the product and market justify it, measured by inquiries in your own accounts.
 
+#### Can you promise a timeline for results?
+
 No. We set milestones and report monthly, and we change the plan when the data shows we should.
+
+#### What is the first step?
 
 Book a free consultation. We will review your site and suggest the first pages to build or fix.
 

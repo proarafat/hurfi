@@ -281,13 +281,23 @@ Questions
 
 Open a question. The answer shows here, and the others close.
 
+#### Is the consultation free?
+
 Yes. You get a clear review of your digital presence and the next steps.
+
+#### What does Hurfi Global actually do?
 
 Buyer-ready websites, international SEO, digital campaigns, and social for Chinese manufacturers, suppliers, and exporters.
 
+#### Why do strong factories still miss international leads?
+
 Capability does not create visibility. Buyers have to find you, understand the factory, and see a clear way to inquire.
 
+#### Do you work with suppliers and exporters?
+
 Yes. The work is built around how global B2B buyers evaluate a Chinese supplier, not a generic local shop.
+
+#### How is this different from a general agency?
 
 Hurfi Global stays on manufacturer positioning, search, and the path from a visit to an inquiry. Not one-off creative.
 

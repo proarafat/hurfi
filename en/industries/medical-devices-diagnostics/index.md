@@ -109,9 +109,15 @@ Questions
 
 ## Questions factories ask
 
+#### Can you help with regulatory content?
+
 We help structure and present it. The wording of regulatory and clinical claims must come from, and be approved by, your regulatory team.
 
+#### Will the site make medical claims?
+
 No claims beyond what your approved documents support.
+
+#### Do you guarantee leads or rankings?
 
 No. In a regulated sector especially, we avoid promises the work cannot keep.
 

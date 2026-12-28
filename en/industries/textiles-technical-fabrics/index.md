@@ -202,19 +202,35 @@ Questions
 
 ## Questions from textiles and technical fabrics manufacturers
 
+#### How do we stand out when our city has hundreds of mills?
+
 By publishing what is specific to you: your strongest articles, test results, finishes, sampling speed and certificates. Generic “high quality fabric” pages do not separate you from neighbours.
+
+#### Should every fabric article have its own page?
 
 Your main articles should. Smaller variants can sit on a range page with a table, as long as the key data is in text.
 
+#### Can we show prices online?
+
 Many mills show price bands or MOQ tiers rather than fixed prices. The important thing is that buyers know whether you fit their volume.
+
+#### How should we present OEKO-TEX or other certificates?
 
 Name the standard, product class, covered articles, certificate number and validity, and link to the official label check where one exists.
 
+#### Do technical-textile buyers search differently from fashion buyers?
+
 Yes. They search by application and performance (filtration efficiency, flame resistance, tensile strength), so those pages need data rather than mood photos.
+
+#### Will you guarantee orders from Europe?
 
 No. We make your mill easier to find and evaluate and report results honestly. Orders depend on your products, prices and service.
 
+#### Is Hurfi Global located in Shaoxing?
+
 No. Hurfi Global works from Xi’an and Bogura and supports mills anywhere in China remotely.
+
+#### What is the first step?
 
 A free consultation where we review your current site, best articles and target buyers, and suggest what to fix first.
 

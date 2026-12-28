@@ -158,9 +158,15 @@ Questions
 
 ## Frequently asked questions
 
+#### What is Hurfi Global building for Real Sign?
+
 E-commerce software: catalogue structure, shopping pages, a cash-on-delivery checkout, order tracking and returns, planned for both online and showroom sales.
 
+#### Is the project finished?
+
 No. Work started in December 2026 and is in progress. We will publish measured results only after launch.
+
+#### Why does product data matter for a brand that sources from China?
 
 Consistent names, variants, prices and availability turn supplier items into a catalogue local shoppers understand, and keep the website and showroom in step.
 

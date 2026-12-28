@@ -140,21 +140,39 @@ Questions
 
 ## Common questions
 
+#### Do we need special optimisation for Google’s AI Overviews?
+
 Google says there are no additional requirements to appear in AI Overviews or AI Mode beyond normal SEO best practices.
+
+#### Do we need special structured data for AI search?
 
 No. Google states that no special schema.org structured data is needed. Use structured data to describe your pages accurately.
 
+#### Will AI search reduce our website traffic?
+
 It may change how buyers reach you. Pages that answer specific technical questions remain valuable, and buyers still visit suppliers’ sites before sending an RFQ.
+
+#### Should we write content for AI systems instead of people?
 
 No. Write for buyers. Google’s guidance focuses on helpful, people-first content.
 
+#### Can an agency guarantee we appear in AI answers?
+
 No one can guarantee that. Be wary of anyone who does.
+
+#### What content works best for manufacturers?
 
 Specific product, specification, application and FAQ pages that answer real buyer questions with numbers and conditions.
 
+#### How do we see AI traffic?
+
 It is included in Search Console performance reports. Track inquiries by landing page in analytics.
 
+#### Does consistency across platforms matter?
+
 Yes. Use the same company name, address and product names on your website, LinkedIn and listings.
+
+#### Can Hurfi Global help?
 
 Yes. Our SEO work covers the content, technical and structured-data basics that both classic and AI search rely on.
 

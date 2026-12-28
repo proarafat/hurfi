@@ -116,21 +116,39 @@ Questions
 
 ## Questions from Hubei manufacturers
 
+#### Does Hurfi Global have an office in Hubei?
+
 No. Hurfi Global’s offices are in Xi’an (Shaanxi) and Bogura (Bangladesh). We do not have an office or staff in Hubei; we work with manufacturers there remotely by WeChat, email and video calls.
+
+#### Which Hubei cities do you have guides for?
 
 Wuhan, plus short sourced profiles of Xiangyang and Shiyan on this page.
 
+#### Our city has no guide yet. Is that a problem?
+
 Not at all. We work with manufacturers anywhere in Hubei, by WeChat, email and video.
+
+#### We are inland. Does that hurt us online?
 
 Not if you explain logistics clearly. Buyers mainly need routes, terms and transit times.
 
+#### Our EU sales are growing. What should we add?
+
 Certifications and documents for EU rules, specifications in text and clear contact paths.
+
+#### We make vehicle parts. What should the site show?
 
 Quality systems, testing, vehicle types served and capacity.
 
+#### Do you run Google Ads and LinkedIn?
+
 Yes, for the products and countries you choose, with results reported from your own accounts.
 
+#### Can you guarantee rankings or orders?
+
 No. Orders depend on your products, prices and service; we make it easier for buyers to find and trust you.
+
+#### How do we start?
 
 Start with a free consultation: one product family, one or two markets, and your current website.
 

@@ -366,23 +366,43 @@ Hurfi Global reviews the existing website before recommending a direction.
 
 ## Frequently Asked Questions About B2B Website Development
 
+#### What does a B2B website development agency do?
+
 A **B2B Website Development Agency** designs and builds websites for companies that sell products or services to other businesses. This may include corporate pages, product catalogues, technical documentation, and enquiry forms. For manufacturers, the goal is to help potential buyers understand capabilities, assess products, and contact the right sales team.
+
+#### How much does B2B website development cost in China?
 
 Hurfi Global's export-oriented B2B websites start from ¥7,999 as a one-time development price. The final quotation depends on the number of pages, product information, design requirements, integrations, and other project details. Custom features and ongoing services may carry additional costs. Hurfi Global confirms the scope and quotation before starting work.
 
+#### How long does it take to develop a manufacturing website?
+
 The development timeline depends on project complexity, content readiness, feedback, and required features. A small corporate website generally involves less work than a large product catalogue with custom integrations. Hurfi Global discusses the scope before work begins and confirms the expected delivery schedule as part of the project agreement.
+
+#### What should a manufacturing company website include?
 
 A manufacturing website should explain what the company makes, its capabilities, product specifications, quality procedures, and how buyers can request information. Useful additions include real factory photographs, relevant certifications, downloadable technical documents, and clear quotation forms. The exact structure depends on the products, target markets, and customer requirements.
 
+#### Can a B2B website generate quotation enquiries from overseas buyers?
+
 A B2B website can support quotation enquiries by making products, specifications, and contact options easy to find. Clear product pages and relevant RFQ forms help visitors submit useful information to the sales team. Results also depend on traffic quality, market demand, pricing, competitiveness, and how the business responds to enquiries.
+
+#### Is WordPress suitable for B2B manufacturing websites?
 
 WordPress can be suitable for manufacturers that need corporate pages, product catalogues, technical resources, and regular content updates. It supports different website structures and integrations. However, businesses with extensive product data or advanced ordering requirements should assess whether WordPress, Shopify, or a custom system better fits their needs.
 
+#### Do Chinese exporters need an English-language website?
+
 An English-language website can help Chinese exporters communicate with international buyers who use English during supplier research. It allows manufacturers to present product information, company capabilities, and enquiry options in a consistent format. Companies targeting specific non-English-speaking markets may also benefit from additional language versions where commercially justified.
+
+#### What is the difference between a B2B website and an ecommerce website?
 
 A B2B website often supports longer buying decisions involving product specifications, quotations, samples, and negotiated terms. An ecommerce website commonly allows visitors to place orders through an online checkout. Some businesses need both. For custom manufacturers or bulk suppliers, an enquiry-focused website may fit the sales process better than direct online purchasing.
 
+#### Can Hurfi Global improve our existing manufacturing website?
+
 Yes. Hurfi Global's website service includes reviewing existing websites and identifying whether improvements or a new build would be more appropriate. Depending on the site's condition, work may focus on product organization, mobile usability, technical health, English content, or enquiry paths. Recommendations follow an assessment of the website and business requirements.
+
+#### Does Hurfi Global provide website development outside Shenzhen and Guangzhou?
 
 Yes. Hurfi Global supports Chinese manufacturers and B2B businesses remotely, including companies in other manufacturing and export hubs. Its China contact operation is based in Xi'an, with services available beyond that city. Businesses can discuss their website requirements through Hurfi Global's online consultation process, email, or China contact number.
 

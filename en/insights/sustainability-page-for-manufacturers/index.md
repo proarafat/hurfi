@@ -128,13 +128,23 @@ Questions
 
 ## Common questions
 
+#### Do we need a sustainability page if we already show the ISO 14001 logo?
+
 A logo shows that you hold a certificate. A sustainability page shows what it covers, who issued it and how to check it, together with your data.
+
+#### Can we publish figures that have not been verified?
 
 If you do, label them clearly as your own calculation, with the method and the year. Never present them as verified.
 
+#### Which languages should the page be in?
+
 The languages your buyers use. A Chinese version also helps your own team and Chinese-speaking buyers.
 
+#### How often should we update it?
+
 Every quarter, and whenever a certificate is issued, renewed or expires, or a new data period is verified.
+
+#### Does Hurfi Global calculate our carbon footprint?
 
 No. Hurfi Global works with data that you or your verifier provide and presents it on your website.
 

@@ -160,17 +160,31 @@ Questions
 
 ## Common questions
 
+#### Should we show certificate logos?
+
 You can, but always with the details: number, issuer, scope and validity. Logos alone do not answer buyers’ questions.
+
+#### Who is responsible for CE marking?
 
 The European Commission explains that the manufacturer carries out the conformity assessment, prepares the technical file, issues the declaration of conformity and affixes the CE marking.
 
+#### Can we publish test reports?
+
 You can publish them or offer them on request. Make clear which products and models they cover.
+
+#### We hold ISO 9001. Is that a product certificate?
 
 No. It certifies a quality-management system. Present it as that, separately from product certifications.
 
+#### Do we need a page per certificate?
+
 Usually one certifications page grouped by market is enough, plus the relevant certificates on each product page.
 
+#### How often should we update it?
+
 At least every quarter, and whenever a certificate is issued, renewed or expires.
+
+#### Can Hurfi Global tell us which certificates we need?
 
 No. That is for your compliance team, test laboratories or authorities. We help you present what you hold clearly and accurately.
 

@@ -123,15 +123,27 @@ Questions
 
 ## Common questions
 
+#### Does CBAM apply to Chinese exporters directly?
+
 No. The obligations sit with the EU importer and its declarant. Exporters are affected because their buyers need emission data from them.
+
+#### When are CBAM certificates sold?
 
 From February 2027, according to the Environmental Protection Agency of Ireland.
 
+#### When is the first annual CBAM declaration due?
+
 By 30 September 2027, for goods imported in 2026.
+
+#### Is there an exemption for small importers?
 
 Yes. Importers below 50 tonnes a year of CBAM goods, counted together, are exempt from the obligations and only indicate code Y137 in the customs declaration.
 
+#### Will machinery and parts be covered?
+
 The European Commission has proposed adding about 180 steel- and aluminium-heavy downstream products from 2028. The proposal is still being negotiated.
+
+#### Can Hurfi Global make our products meet CBAM rules?
 
 No. Hurfi Global does not verify data or give legal advice. We help you present the certificates and verified data you already hold, so buyers can find and request them.
 

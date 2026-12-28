@@ -189,19 +189,35 @@ Questions
 
 ## Questions from agritech and agricultural equipment manufacturers
 
+#### Should we target farmers or dealers?
+
 Usually dealers first, with content that also helps farmers. Dealers need proof that farmers will want the machines.
+
+#### Which languages do we need?
 
 The languages of your target markets, translated properly, with local contact details.
 
+#### Can we show machines working abroad?
+
 Yes, with permission. Field videos are very persuasive for this sector.
+
+#### How do we handle homologation questions online?
 
 State approvals per model and market, and say what is in progress.
 
+#### Is Google Ads useful for agricultural machinery?
+
 In selected markets and seasons, for specific machine types, often yes.
+
+#### Will you guarantee dealers?
 
 No. We make you easier to find and evaluate, and report actual inquiries.
 
+#### Does Hurfi Global have an office in Shandong?
+
 No. Hurfi Global’s offices are in Xi’an and Bogura; we work with manufacturers anywhere in China remotely.
+
+#### How do we start?
 
 Book a free consultation to review your site and target markets.
 

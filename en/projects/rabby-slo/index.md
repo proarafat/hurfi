@@ -149,9 +149,15 @@ Questions
 
 ## Frequently asked questions
 
+#### What did Hurfi Global build for Rabby Slo?
+
 The bilingual (English and French) website at rabbyslo.com, all technical work behind it, and fan-engagement automations for ongoing communication with fans.
 
+#### Why is a music case relevant to Chinese manufacturers?
+
 The relationship problem is the same: first attention does not become loyalty or a sale by itself. A good website plus useful follow-up turns visitors into contacts.
+
+#### What is AfroTchink?
 
 Rabby Slo's urban sound, built on Tchinkounmè rhythms from Benin, introduced with his 2021 single "Ton fantôme continue à saigner".
 
