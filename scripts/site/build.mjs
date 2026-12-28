@@ -28,6 +28,7 @@ import { CASES, GROUPS as CASE_GROUPS } from "../hurfi-pages/content/case-studie
 import { hostingerize } from "./hostinger.mjs";
 import { homeBlocks } from "./home-blocks.mjs";
 import { servicesBlocks, SERVICES } from "./services-blocks.mjs";
+import { aboutBlocks, aboutLd } from "./about-blocks.mjs";
 import { servicesFaq, servicesLd } from "./services-faq.mjs";
 import { BRAND } from "../hurfi-pages/content/case-brand.mjs";
 
@@ -602,6 +603,8 @@ const MEDIA = JSON.parse(rd("scripts/hurfi-pages/content/case-media.json"));
 const HOME = homeBlocks({ E, T, hrefOf, CASES, BRAND, MEDIA, CTA: C.OFFER.button });
 // services hub: replaces <div data-services-page></div> in services/index.html
 const SERVICES_PAGE = servicesBlocks({ E, T, hrefOf, CASES, MEDIA, STATS: C.STATS, STATS_NOTE: C.STATS_NOTE, PRICING: C.PRICING, CTA: C.OFFER.button });
+// about page: replaces <div data-about-top></div> and <div data-about-end></div> in about/index.html
+const ABOUT = aboutBlocks({ E, T, hrefOf, CASES, STATS: C.STATS, STATS_NOTE: C.STATS_NOTE, ADDRESS: C.ADDRESS, CTA: C.OFFER.button, readFile: (p) => fs.readFileSync(path.join(ROOT, p)) }), ABOUT_LD = aboutLd({ SITE, hrefOf });
 const SERVICES_FAQ = servicesFaq({ E, hrefOf }), SERVICES_LD = servicesLd({ SERVICES, PRICING: C.PRICING, SITE, hrefOf });
 
 /* ------------------------------------------------------------ page transform */
@@ -657,12 +660,14 @@ function transform(html, url, L, enHtml, zhHtml) {
 
   // home: its own spacing and scroll animations
   if (url === "/") h = h.replace("</head>", '  <link rel="stylesheet" href="/assets/css/home.css?v=1">\n</head>');
+  if (url === "/about/") h = h.replace("</head>", () => `  <link rel="stylesheet" href="/assets/css/about.css?v=1">\n  <script type="application/ld+json">${JSON.stringify(ABOUT_LD(L)).replace(/<\//g, "<\\/")}</script>\n</head>`);
   if (url === "/services/") h = h.replace("</head>", () => '  <link rel="stylesheet" href="/assets/css/services.css?v=1">\n' + SERVICES_LD(L).map((o) => `  <script type="application/ld+json">${JSON.stringify(o).replace(/<\//g, "<\\/")}</script>\n`).join("") + "</head>");
   // /projects/: the case cards use the case-study styles and script (hover previews)
   if (url === "/projects/" && !h.includes("case-study.css")) h = h.replace("</head>", '  <link rel="stylesheet" href="/assets/css/case-study.css?v=1">\n</head>');
   let b = bodyPart;
   if (url === "/projects/" && !b.includes("case-study.js")) b = b.replace(/<\/body>/, '  <script src="/assets/js/case-study.js?v=1" defer></script>\n</body>');
   if (url === "/") b = b.replace(/<\/body>/, '  <script src="/assets/js/home-motion.js?v=1" defer></script>\n</body>');
+  if (url === "/about/") b = b.replace(/<\/body>/, '  <script src="/assets/js/about-motion.js?v=1" defer></script>\n</body>');
   if (url === "/services/") b = b.replace(/<\/body>/, '  <script src="/assets/js/services-motion.js?v=1" defer></script>\n</body>');
   // links
   b = b.replace(/(\shref=")([^"]+)(")/g, (m, a, u, z) => a + (u.startsWith(SITE) || u.startsWith("/") ? mapUrl(u, L) : u) + z);
@@ -719,6 +724,10 @@ function transform(html, url, L, enHtml, zhHtml) {
       m = m.replace(/[ \t]*<div data-services-page><\/div>\n?/, () => SERVICES_PAGE(L));
       if (!m.includes("data-services-faq")) throw new Error("services/index.html lost its <div data-services-faq></div>");
       m = m.replace("<div data-services-faq></div>", () => SERVICES_FAQ(L));
+    }
+    if (url === "/about/") for (const k of ["top", "end"]) {
+      if (!m.includes(`data-about-${k}`)) throw new Error(`about/index.html lost its <div data-about-${k}></div>`);
+      m = m.replace(new RegExp(`[ \\t]*<div data-about-${k}></div>\\n?`), () => ABOUT[k](L));
     }
     if (url === "/services/website-development/") m = m.replace(/(<section class="proof-band")/, (x) => caseBlock(L, true) + x);
     // pricing: services hub, each service page, summary on home
