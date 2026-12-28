@@ -77,7 +77,7 @@ body[data-page="zh-home"]{background: #07090d;
 @media (min-width: 1000px){.hx-article{grid-template-columns: 15rem minmax(0, 68ch) 15rem; justify-content: center;}
 .hx-toc, .hx-related{position: sticky; top: 6rem;}}
 .hx-faq .rk-faq-grid{grid-template-columns: minmax(0, 1fr); max-width: 52rem; margin-inline: auto;}
-.rk-hero h1 .rk-hero-eyebrow{display: block;
+.rk-hero-copy .rk-hero-eyebrow{max-width: none;
   margin: 0 0 0.6rem;
   color: #7dbaff;
   font-family: var(--font-sans);

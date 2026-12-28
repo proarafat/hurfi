@@ -4,9 +4,11 @@ description: "Hurfi Global helps Chinese manufacturers and B2B exporters reach o
 url: https://hurfi.com/en/
 ---
 
-# Export marketing for Chinese manufacturers Your factory builds great products.
+Export Marketing Agency for Chinese Manufacturers
 
-We build your global presence — websites, search, and campaigns so buyers can find, trust, and contact you.
+# Get Global Buyers for Your Chinese Factory
+
+Hurfi Global is an export marketing agency that helps Chinese manufacturers and exporters get found by overseas buyers. We build B2B websites and run international SEO that turns Google searches into qualified buyer inquiries.
 
 ## Brands we've worked with across the US & Western markets
 
