@@ -5680,7 +5680,7 @@ body[data-page="home"] .site-offer-bar {
 .rk-hero h1 {
   margin: 0;
   color: #fff;
-  font-size: clamp(3.1rem, 6.6vw, 5.7rem);
+  font-size: clamp(3.1rem, 5.6vw, 5.2rem);
   font-weight: 600;
   letter-spacing: -0.045em;
   line-height: 0.98;
@@ -5699,6 +5699,7 @@ body[data-page="home"] .site-offer-bar {
 }
 
 .rk-hero-copy p {
+  text-wrap: pretty;
   max-width: 34rem;
   margin: 1.15rem auto 0;
   color: rgba(255, 255, 255, 0.82);

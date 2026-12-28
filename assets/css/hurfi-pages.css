@@ -109,9 +109,9 @@ body[data-page="zh-home"] .site-offer-bar {
 /* FAQ without the video column */
 .hx-faq .rk-faq-grid { grid-template-columns: minmax(0, 1fr); max-width: 52rem; margin-inline: auto; }
 
-/* Homepage H1 keyword line above the brand line */
-.rk-hero h1 .rk-hero-eyebrow {
-  display: block;
+/* Homepage keyword line above the H1 */
+.rk-hero-copy .rk-hero-eyebrow {
+  max-width: none;
   margin: 0 0 0.6rem;
   color: #7dbaff;
   font-family: var(--font-sans);
