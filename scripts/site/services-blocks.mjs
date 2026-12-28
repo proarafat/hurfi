@@ -187,8 +187,8 @@ ${SERVICES.map((s) => `          <li><a href="#${s.id}"><strong>${E(s[L.key].pro
             <div class="svx-ch-text">
               <div><h3 id="${s.id}-title">${E(c.name)}</h3><p class="svx-price">${priceOf(s, L)}</p></div>
               <div><p>${E(c.text)}</p>
-              <ul>${c.points.map((p) => `<li>${E(p)}</li>`).join("")}</ul>${proof}
-              <a class="svx-btn" href="${hrefOf(`/services/${s.key}/`, L)}">${E(c.more)}</a></div>
+              <ul>${c.points.map((p) => `<li>${E(p)}</li>`).join("")}</ul>${proof}</div>
+              <a class="svx-btn" href="${hrefOf(`/services/${s.key}/`, L)}">${E(c.more)}</a>
             </div>
           </article>
 `;
