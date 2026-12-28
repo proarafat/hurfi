@@ -27,6 +27,8 @@ languages as static HTML (header language links, footer, consultation form, stat
 pricing, comparison, case study, client feedback), plus canonical, hreflang (zh-CN, en,
 x-default → zh-CN), Open Graph, JSON-LD, `sitemap.xml` and `llms.txt`.
 
+- **Services hub:** `/services/` and `/en/services/` get their hero, services, projects, process and guides from
+  `services-blocks.mjs` (text in both languages). Questions and answers, and the matching structured data: `services-faq.mjs`. Feedback stays in `services/index.html`.
 - **Baidu Tongji:** set `BAIDU_TONGJI_ID` in `config.mjs`. Empty means the script is not loaded.
 - **Client feedback:** put screenshots in `assets/testimonials/` and captions in
   `assets/testimonials/captions.json` as `{ "file.webp": { "en": "…", "zh": "…" } }`. The section

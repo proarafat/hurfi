@@ -159,7 +159,7 @@ function toMarkdown(html) {
     .replace(/<(script|style|svg|noscript|template|form|select|button|iframe|video|picture|nav)\b[\s\S]*?<\/\1>/gi, "")
     .replace(/<[^>]+\baria-hidden="true"[^>]*>[\s\S]*?<\/(span|div|i)>/gi, "");
   const out = [];
-  const re = /<(h[1-6]|p|li|dt|dd|blockquote|figcaption|td|th)\b[^>]*>([\s\S]*?)<\/\1>/gi;
+  const re = /<(h[1-6]|summary|p|li|dt|dd|blockquote|figcaption|td|th)\b[^>]*>([\s\S]*?)<\/\1>/gi;
   let m;
   while ((m = re.exec(main))) {
     const tag = m[1].toLowerCase();
@@ -167,7 +167,8 @@ function toMarkdown(html) {
     if (/<(h[1-6]|p|li)\b/i.test(m[2]) && !/^h/.test(tag)) { re.lastIndex = m.index + m[0].indexOf(">") + 1; continue; }
     const t = inline(m[2]);
     if (!t) continue;
-    if (tag[0] === "h") out.push(`\n${"#".repeat(+tag[1])} ${t}\n`);
+    if (tag === "summary") out.push(`\n#### ${t}\n`); // FAQ question
+    else if (tag[0] === "h") out.push(`\n${"#".repeat(+tag[1])} ${t}\n`);
     else if (tag === "li" || tag === "dd") out.push(`- ${t}`);
     else if (tag === "dt") out.push(`\n**${t}**`);
     else if (tag === "blockquote") out.push(`> ${t}\n`);

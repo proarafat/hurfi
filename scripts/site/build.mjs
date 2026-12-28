@@ -27,6 +27,8 @@ import * as CSS from "./css.mjs";
 import { CASES, GROUPS as CASE_GROUPS } from "../hurfi-pages/content/case-studies.mjs";
 import { hostingerize } from "./hostinger.mjs";
 import { homeBlocks } from "./home-blocks.mjs";
+import { servicesBlocks, SERVICES } from "./services-blocks.mjs";
+import { servicesFaq, servicesLd } from "./services-faq.mjs";
 import { BRAND } from "../hurfi-pages/content/case-brand.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -562,7 +564,7 @@ function images(body) {
     }
     const inHero = off > heroStart && off < heroEnd, inMain = mainStart >= 0 && off > mainStart;
     if (!/\sloading=/.test(t) && inMain && !inHero) t = t.replace(/^<img/, '<img loading="lazy"');
-    if (inHero) t = t.replace(/\sloading="lazy"/, ""); // first-screen images load straight away
+    if (inHero && !/data-keep-lazy/.test(t)) t = t.replace(/\sloading="lazy"/, ""); // first-screen images load straight away
     if (!/\sdecoding=/.test(t)) t = t.replace(/^<img/, '<img decoding="async"');
     if (!hasHigh && inHero && !/client-logo|partners|hostinger|\.svg$/.test(src) && !/loading="lazy"/.test(t)) { t = t.replace(/^<img/, '<img fetchpriority="high"'); hasHigh = true; }
     return t;
@@ -596,8 +598,11 @@ function baiduTime(head, selfUrl, title) {
 }
 
 /* ------------------------------------------------------------ home page (scroll-animated blocks) */
-const HOME = homeBlocks({ E, T, hrefOf, CASES, BRAND, CTA: C.OFFER.button,
-  MEDIA: JSON.parse(rd("scripts/hurfi-pages/content/case-media.json")) });
+const MEDIA = JSON.parse(rd("scripts/hurfi-pages/content/case-media.json"));
+const HOME = homeBlocks({ E, T, hrefOf, CASES, BRAND, MEDIA, CTA: C.OFFER.button });
+// services hub: replaces <div data-services-page></div> in services/index.html
+const SERVICES_PAGE = servicesBlocks({ E, T, hrefOf, CASES, MEDIA, STATS: C.STATS, STATS_NOTE: C.STATS_NOTE, PRICING: C.PRICING, CTA: C.OFFER.button });
+const SERVICES_FAQ = servicesFaq({ E, hrefOf }), SERVICES_LD = servicesLd({ SERVICES, PRICING: C.PRICING, SITE, hrefOf });
 
 /* ------------------------------------------------------------ page transform */
 const BANNED = /最|第一|唯一|顶级|首选|国家级|极致|100%/;
@@ -652,11 +657,13 @@ function transform(html, url, L, enHtml, zhHtml) {
 
   // home: its own spacing and scroll animations
   if (url === "/") h = h.replace("</head>", '  <link rel="stylesheet" href="/assets/css/home.css?v=1">\n</head>');
+  if (url === "/services/") h = h.replace("</head>", () => '  <link rel="stylesheet" href="/assets/css/services.css?v=1">\n' + SERVICES_LD(L).map((o) => `  <script type="application/ld+json">${JSON.stringify(o).replace(/<\//g, "<\\/")}</script>\n`).join("") + "</head>");
   // /projects/: the case cards use the case-study styles and script (hover previews)
   if (url === "/projects/" && !h.includes("case-study.css")) h = h.replace("</head>", '  <link rel="stylesheet" href="/assets/css/case-study.css?v=1">\n</head>');
   let b = bodyPart;
   if (url === "/projects/" && !b.includes("case-study.js")) b = b.replace(/<\/body>/, '  <script src="/assets/js/case-study.js?v=1" defer></script>\n</body>');
   if (url === "/") b = b.replace(/<\/body>/, '  <script src="/assets/js/home-motion.js?v=1" defer></script>\n</body>');
+  if (url === "/services/") b = b.replace(/<\/body>/, '  <script src="/assets/js/services-motion.js?v=1" defer></script>\n</body>');
   // links
   b = b.replace(/(\shref=")([^"]+)(")/g, (m, a, u, z) => a + (u.startsWith(SITE) || u.startsWith("/") ? mapUrl(u, L) : u) + z);
   // header: 中文 / EN links that keep the visitor on the same page
@@ -706,6 +713,12 @@ function transform(html, url, L, enHtml, zhHtml) {
       // film card: client phone screens above the text
       const fr = blockRange(m, /<div class="rk-film-copy"[^>]*>/, "div");
       if (fr) { const f = m.slice(...fr); m = m.slice(0, fr[0]) + f.replace(/^<div class="rk-film-copy"[^>]*>/, (x) => x + HOME.phonesBlock() + '<div class="hm-film-text">').replace(/<\/div>$/, "</div></div>") + m.slice(fr[1]); }
+    }
+    if (url === "/services/") {
+      if (!m.includes("data-services-page")) throw new Error("services/index.html lost its <div data-services-page></div>");
+      m = m.replace(/[ \t]*<div data-services-page><\/div>\n?/, () => SERVICES_PAGE(L));
+      if (!m.includes("data-services-faq")) throw new Error("services/index.html lost its <div data-services-faq></div>");
+      m = m.replace("<div data-services-faq></div>", () => SERVICES_FAQ(L));
     }
     if (url === "/services/website-development/") m = m.replace(/(<section class="proof-band")/, (x) => caseBlock(L, true) + x);
     // pricing: services hub, each service page, summary on home
