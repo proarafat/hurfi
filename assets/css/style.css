@@ -3057,17 +3057,12 @@ body[data-page="about"]{background: #07090d;
 .about-team,
 .about-reach{width: min(1120px, calc(100% - 2.5rem));
   margin: 0 auto;}
-.about-story{display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-  padding-bottom: 1rem;}
 .about-card,
 .about-place,
 .about-depts{border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 18px;
   background: #10141c;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);}
-.about-card{padding: 1.3rem 1.35rem 1.4rem;}
 .about-card h2,
 .about-place h3,
 .about-depts h3{margin: 0 0 0.7rem;
@@ -3091,20 +3086,6 @@ body[data-page="about"]{background: #07090d;
   color: #d6e6ff;
   font-size: 0.9rem;
   font-weight: 700;}
-.about-points{display: grid;
-  gap: 0.55rem;}
-.about-points li{position: relative;
-  padding-left: 0.95rem;
-  color: rgba(232, 237, 245, 0.78);
-  line-height: 1.5;}
-.about-points li::before{content: "";
-  position: absolute;
-  left: 0;
-  top: 0.55em;
-  width: 0.4rem;
-  height: 0.4rem;
-  border-radius: 50%;
-  background: #0076f7;}
 .about-team,
 .about-reach{padding: 2.4rem 0 0.6rem;
   text-align: center;}
@@ -3112,59 +3093,6 @@ body[data-page="about"]{background: #07090d;
 .about-feed h2,
 .about-reach h2{font-size: clamp(2rem, 4vw, 3rem);}
 .about-team-lead{margin-inline: auto;}
-.about-cards{display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.85rem;
-  width: min(1120px, 100%);
-  margin: 1.5rem auto 0;
-  text-align: left;}
-.about-member{display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
-  gap: 1rem;
-  align-items: center;
-  margin: 0;
-  padding: 0.9rem;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 18px;
-  background: #10141c;}
-.about-member--lead{grid-column: 1 / -1;
-  grid-template-columns: 148px minmax(0, 1fr);}
-.about-member img{width: 112px;
-  height: 112px;
-  max-width: none;
-  aspect-ratio: 1;
-  object-fit: cover;
-  object-position: center 20%;
-  border-radius: 14px;}
-.about-member--lead img{width: 148px;
-  height: 148px;
-  object-position: center 28%;}
-.about-member--shahruk img{object-position: center 24%;}
-.about-member h3{margin: 0;
-  color: #f7f8fb;
-  font-size: 1.12rem;
-  letter-spacing: -0.03em;}
-.about-role{margin: 0.2rem 0 0;
-  color: #7dbaff;
-  font-size: 0.86rem;
-  font-weight: 700;}
-.about-member p:last-child{margin: 0.4rem 0 0;
-  color: rgba(232, 237, 245, 0.74);
-  line-height: 1.5;}
-.about-depts{grid-column: 1 / -1;
-  width: 100%;
-  margin-top: 0.2rem;
-  padding: 1.15rem 1.2rem 1.25rem;
-  background: #171c28;
-  text-align: center;}
-.about-depts h3{margin-bottom: 0.4rem;
-  font-size: 1.2rem;}
-.about-depts p{display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.35rem 0.55rem;
-  margin: 0;
-  color: rgba(232, 237, 245, 0.78);}
 .about-places{display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
@@ -3250,12 +3178,7 @@ body[data-page="about"]{background: #07090d;
 @media (min-width: 1281px){.about-hero{padding-top: 7.25rem;}}
 @media (max-width: 800px){.about-story,
   .about-places,
-  .about-cards{grid-template-columns: 1fr;}
-.about-member,
-  .about-member--lead{grid-template-columns: 88px minmax(0, 1fr);}
-.about-member img,
-  .about-member--lead img{width: 88px;
-    height: 88px;}}
+  .about-cards{grid-template-columns: 1fr;}}
 .legal-hero{padding: clamp(3.2rem, 7vw, 5rem) 0 2.6rem;
   background:
     radial-gradient(ellipse 50% 70% at 82% 18%, rgba(196, 181, 255, 0.28), transparent 62%),

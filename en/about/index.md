@@ -4,35 +4,101 @@ description: "Hurfi Global is a digital growth partner helping Chinese manufactu
 url: https://hurfi.com/en/about/
 ---
 
-Studio
+# The team between your factory and your buyer.
 
-# A factory-side team.
+Hurfi Global builds websites, search visibility, ads and social media for Chinese manufacturers who sell abroad. These are the people who do it.
 
-From Bogura and Xi'an, Hurfi Global turns a manufacturer's capability into a site, a search presence, and a clear way for a buyer to write.
+## Yasir Arafat
+
+Head of Strategy & Consulting
+
+Sets the brief, the scope and the direction before the work starts.
+
+## Nur Mohammad Maruf
+
+Head of Digital Marketing
+
+Plans the campaigns that put the factory in front of buyers.
+
+## Shahriar Shawon
+
+Creative Director
+
+Directs the look of the site, the posts and the brand.
+
+## Siam Shekh
+
+Head of SEO & Organic Growth
+
+Builds the search path so buyers can find the factory.
+
+## Sadman Sadat Siam
+
+Lead Software Developer
+
+Leads the websites and the software behind them.
+
+## Ahnaf Afrid
+
+Head of AI & Innovation
+
+Brings AI and new technical ideas into the work.
+
+## Shahruk Karim Simanto
+
+China Client Relations Coordinator
+
+The China-side contact for clients, on WeChat and by phone.
+
+With them: designers, marketers, developers, SEO specialists, and AI and technical support.
 
 A China-based team with hands-on experience serving 150+ US & Western clients. We stand between your factory and your overseas buyer.
 
-## Who We Are
+## Why we do this
 
-Hurfi Global is a digital growth partner helping Chinese B2B businesses create strong online identities through websites, SEO, digital marketing, and social media management.
+A good factory can lose an order it never heard about. The buyer searched, did not find it, and wrote to someone else. That is the part we fix: the website, the search result, the post, the way to ask for a quote. The product was already good.
 
-## Our Mission
+**Websites built**
+- 300+
 
-Helping great products from Chinese manufacturers and suppliers become recognized global brands.
+**US & Western clients**
+- 150+
 
-## Who We Help
+**Years of experience**
+- 5+
 
-- Chinese Manufacturers
-- Chinese Suppliers
-- Chinese Exporters
-- Chinese B2B Companies
+**Team members**
+- 17+
+Every number here can be verified — ask us in a free call.
 
-## Why Choose Hurfi Global
+## What you can hold us to
 
-- B2B & Chinese industry understanding
-- Strategic approach (not one-off campaigns)
-- Long-term partnership mindset
-- Global market focus for Chinese companies
+Six things that stay true whichever service you choose.
+
+### A written price before we start
+
+We confirm the scope and the quote in writing, in RMB.
+
+### No long lock-in
+
+Pay monthly, quarterly or annually, and cancel anytime.
+
+### Nothing is posted without you
+
+Your team approves every post before it goes out.
+
+### Results from your own accounts
+
+Ad spend and results are shown from your ad accounts, not from a slide we made.
+
+### No ranking promises
+
+Nobody outside Google controls Google. We agree the work and report what the data shows.
+
+### Numbers you can check
+
+Ask us about any number on this page in a free call.
+
 Credentials
 
 Official Hostinger® Agency Partner
@@ -41,76 +107,50 @@ Hurfi Global is a verified member of the Hostinger® Partner Program, with prior
 
 [See Hostinger's partner page for Hurfi Global](https://www.hostinger.com/?REFERRALCODE=DSZYASIRA579) Referral link
 
-The team
+## What the team has made
 
-## Who leads the work
+Eight client projects, from online stores to business systems.
 
-The people behind Hurfi Global.
+- [SquoobeeOnline store, Social media](https://hurfi.com/en/projects/squoobee/)
+- [iEye MagnetOnline store, Marketing](https://hurfi.com/en/projects/ieye-magnet/)
+- [Real SignE-commerce software, In progress](https://hurfi.com/en/projects/real-sign/)
+- [ZAIAXWebsite maintenance, POS support](https://hurfi.com/en/projects/zaiax/)
+- [Cendria HealthWebsite, Marketing](https://hurfi.com/en/projects/cendria-health/)
+- [Get A Drip ManilaWebsite, Booking, Marketing](https://hurfi.com/en/projects/get-a-drip-manila/)
+- [BWBAWebsite, Lead generation, Marketing](https://hurfi.com/en/projects/bwba/)
+- [Rabby SloWebsite, Automation](https://hurfi.com/en/projects/rabby-slo/)
 
-### Yasir Arafat
+## We post for ourselves, too
 
-Head of Strategy & Consulting
+Everything below was made by the team for Hurfi Global’s own channels.
 
-Sets the brief, the scope, and the direction before the work starts.
+- [LinkedIn](https://www.linkedin.com/company/hurfiglobal/)
+- [Instagram](https://www.instagram.com/hurfi_global/)
+- [RedNote](https://www.rednote.com/user/profile/6a630d59000000000e03b801)
+- [Zhihu](https://www.zhihu.com/people/hurfi_global)
 
-### Nur Mohammad Maruf
+## Two offices, one team
 
-Head of Digital Marketing
+Call or message either office, in Chinese or English.
 
-Plans the campaigns that put the factory in front of buyers.
+### Xi’an, China
 
-### Shahriar Shawon
+Dongxiang Road, Chang'an District, Xi'an, Shaanxi 710129, China
 
-Creative Director
+[+86 17792239260](tel:+8617792239260)[yasir@hurfi.com](mailto:yasir@hurfi.com)
 
-Directs the look of the site, the posts, and the brand.
-
-### Siam Shekh
-
-Head of SEO & Organic Growth
-
-Builds the search path so buyers can find the factory.
-
-### Sadman Sadat Siam
-
-Lead Software Developer
-
-Leads the websites and the software behind them.
-
-### Ahnaf Afrid
-
-Head of AI & Innovation
-
-Brings AI and new technical ideas into the work.
-
-### Shahruk Karim Simanto
-
-China Client Relations Coordinator
-
-The China-side contact for clients, on WeChat and by phone.
-
-### Department Teams
-
-Designers Marketers Developers SEO Specialists AI & Technical Support
-
-From the feed
-
-## Posts we put in public.
-
-Contact
-
-## Find Hurfi Global
-
-Offices, WeChat, and social.
-
-### Bangladesh
+### Bogura, Bangladesh
 
 Colony Chokforid Road, Bogura, Bangladesh
 
-### China
+[+880 1925 026696](tel:+8801925026696)[WhatsApp](https://wa.me/8801859890002)[yasir@hurfi.com](mailto:yasir@hurfi.com)
 
-Dongxiang Road, Chang'an District, Xi'an, Shaanxi 710129
+Meanwhile, where your buyers are
 
+- New York
+- Los Angeles
+- London
+- Berlin
 Free US Buyer Audit
 
 ## Your Business Deserves What's Next.
