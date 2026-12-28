@@ -28,13 +28,13 @@
    "source": "github-actions"
   },
   "https://hurfi.com/digital-marketing-agency-guangzhou/": {
-   "hash": "18b564649f3eaa996c1763fe9013503cc03742b3",
-   "at": "2026-12-10",
+   "hash": "a2c9c7fa681d8c10ced4a1cfe978c7e61b580c72",
+   "at": "2026-12-28",
    "source": "github-actions"
   },
   "https://hurfi.com/digital-marketing-agency-shenzhen/": {
-   "hash": "fa6079a7c7ebb291b659e5db099d49abbc38e1c2",
-   "at": "2026-12-10",
+   "hash": "1dce0dd31054b44f041886fd3c81c4c8bcc603e8",
+   "at": "2026-12-28",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/": {
@@ -43,13 +43,13 @@
    "source": "github-actions"
   },
   "https://hurfi.com/industries/aerospace-aviation-supply-chain/": {
-   "hash": "31990e782c8f5e4f880881709ebc6b2b07221688",
-   "at": "2026-12-10",
+   "hash": "3110a30bec353b345f1cac438f88e9e271721ee8",
+   "at": "2026-12-28",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/agritech-agricultural-equipment/": {
-   "hash": "b328a99fca93a29a2bb6b13f27847c6ce2a87958",
-   "at": "2026-12-10",
+   "hash": "bdb467a4e46322ca51a030da907d8c72ad6152ee",
+   "at": "2026-12-28",
    "source": "github-actions"
   },
   "https://hurfi.com/industries/apparel-footwear-production/": {
@@ -218,13 +218,13 @@
    "source": "github-actions"
   },
   "https://hurfi.com/insights/ai-search-for-manufacturers/": {
-   "hash": "b218aa19276636ebc775d9af59cefe5607143721",
-   "at": "2026-12-16",
+   "hash": "80e49d23d98e6643568d3822d7b26889f9f1cf74",
+   "at": "2026-12-28",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/canton-fair-guide-for-exporters/": {
-   "hash": "9ba389200b09f38ced021f65051e4331d713ff80",
-   "at": "2026-12-16",
+   "hash": "8bb39651ac487ae26872fee95eef06e605ba16d5",
+   "at": "2026-12-28",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/": {
@@ -721,59 +721,29 @@
    "hash": "f8742df133a943e90d5e224fce129702e24300b9",
    "at": "2026-12-23",
    "source": "github-actions"
+  },
+  "https://hurfi.com/insights/cbam-for-chinese-exporters/": {
+   "hash": "33b940990e9d03c95369c8a0479ba7dbe873327b",
+   "at": "2026-12-28",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/green-claims-for-exporters/": {
+   "hash": "cde20c60deb01943daa8c1b7aa427085b80e31cb",
+   "at": "2026-12-28",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/sustainability-page-for-manufacturers/": {
+   "hash": "a03b4d0959a1b1b98554b4ef5637dd0cf500c04d",
+   "at": "2026-12-28",
+   "source": "github-actions"
+  },
+  "https://hurfi.com/insights/what-if-china-never-became-worlds-factory/": {
+   "hash": "ad37bc12fede08b867130977adc29c29e01deb4e",
+   "at": "2026-12-28",
+   "source": "github-actions"
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/digital-marketing-agency-guangzhou/",
-   "reason": "changed",
-   "since": "2026-12-12"
-  },
-  {
-   "url": "https://hurfi.com/digital-marketing-agency-shenzhen/",
-   "reason": "changed",
-   "since": "2026-12-12"
-  },
-  {
-   "url": "https://hurfi.com/industries/aerospace-aviation-supply-chain/",
-   "reason": "changed",
-   "since": "2026-12-12"
-  },
-  {
-   "url": "https://hurfi.com/industries/agritech-agricultural-equipment/",
-   "reason": "changed",
-   "since": "2026-12-12"
-  },
-  {
-   "url": "https://hurfi.com/insights/cbam-for-chinese-exporters/",
-   "reason": "new",
-   "since": "2026-12-12"
-  },
-  {
-   "url": "https://hurfi.com/insights/green-claims-for-exporters/",
-   "reason": "new",
-   "since": "2026-12-12"
-  },
-  {
-   "url": "https://hurfi.com/insights/sustainability-page-for-manufacturers/",
-   "reason": "new",
-   "since": "2026-12-12"
-  },
-  {
-   "url": "https://hurfi.com/insights/what-if-china-never-became-worlds-factory/",
-   "reason": "new",
-   "since": "2026-12-12"
-  },
-  {
-   "url": "https://hurfi.com/insights/ai-search-for-manufacturers/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/canton-fair-guide-for-exporters/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
   {
    "url": "https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/",
    "reason": "resend",
@@ -1167,7 +1137,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-27",
+ "quotaUsedUpOn": "2026-12-28",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1478,17 +1448,27 @@
    "remain": 0,
    "stillQueued": 88,
    "calls": 1
+  },
+  {
+   "date": "2026-12-28",
+   "queued": 88,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 78,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-27T07:27:10.037Z",
-  "date": "2026-12-27",
-  "queued": 98,
+  "at": "2026-12-28T08:23:51.918Z",
+  "date": "2026-12-28",
+  "queued": 88,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 88,
+  "stillQueued": 78,
   "calls": 1
  }
 }
