@@ -24,10 +24,11 @@ import { ZH_KEYWORDS } from "./zh-keywords.mjs";
 import { baiduTitle, titleWidth, MAX_WIDTH } from "./zh-titles.mjs";
 import { pageKey } from "./page-key.mjs";
 import * as CSS from "./css.mjs";
-import { CASES, GROUPS as CASE_GROUPS } from "../hurfi-pages/content/case-studies.mjs";
+import { CASES } from "../hurfi-pages/content/case-studies.mjs";
 import { hostingerize } from "./hostinger.mjs";
 import { homeBlocks } from "./home-blocks.mjs";
 import { servicesBlocks, SERVICES } from "./services-blocks.mjs";
+import { projectsBlocks, projectsLd } from "./projects-blocks.mjs";
 import { aboutBlocks, aboutLd } from "./about-blocks.mjs";
 import { servicesFaq, servicesLd } from "./services-faq.mjs";
 import { BRAND } from "../hurfi-pages/content/case-brand.mjs";
@@ -187,32 +188,6 @@ function caseBlock(L, card) {
         </div>
       </div>
     </section>
-`;
-}
-
-// Case studies on /projects/: two groups of cards from scripts/hurfi-pages/content/case-studies.mjs
-// (each card links to its page, written by scripts/hurfi-pages/case_studies.mjs)
-const CASE_HUB = {
-  kicker: { en: "Case studies", zh: "项目案例" },
-  title: { en: "Case studies: the work in detail", zh: "项目案例详解" },
-  lead: { en: "Each case explains the client's problem, what we did, what was delivered and what a Chinese manufacturer can take from it. Results are shown only where the client's own numbers back them.",
-    zh: "每个案例都说明客户遇到的问题、我们做了什么、交付了什么，以及中国制造企业可以借鉴的经验。只有客户自己的数据能支撑时，才展示结果数字。" },
-};
-function caseHub(L) {
-  const k = L.key;
-  // the cover plays a 6 s muted preview while the pointer is over the card (assets/js/case-study.js; files from the case asset script)
-  const prev = (c) => fs.existsSync(path.join(ROOT, `assets/videos/cases/preview/${c.slug}.mp4`)) ? ` data-preview="/assets/videos/cases/preview/${c.slug}"` : "";
-  const card = (c) => `<li class="cs-card"><a href="${hrefOf(`/projects/${c.slug}/`, L)}"><span class="cx-card-media"${prev(c)}><img src="/assets/img/cases/${c.slug}/cover-640.webp" width="640" height="360" alt="${E(c[k].h1)}" loading="lazy" decoding="async"></span><span class="cs-card-body"><span class="cs-card-kicker">${E(c[k].tags.join(" · "))}</span><strong>${E(c.name)}</strong><span>${E(c[k].card)}</span></span></a></li>`;
-  return `    <section class="brief cs-hub" aria-labelledby="cs-hub-title">
-      <p class="hx-case-kicker">${E(T(CASE_HUB.kicker, L))}</p>
-      <h2 id="cs-hub-title">${E(T(CASE_HUB.title, L))}</h2>
-      <p>${E(T(CASE_HUB.lead, L))}</p>
-${CASE_GROUPS.map((g) => `      <div class="cs-group">
-        <h3>${E(g[k])}</h3>
-        <p>${E(g.lead[k])}</p>
-        <ul class="cs-cards">${CASES.filter((c) => c.group === g.id).map(card).join("")}</ul>
-      </div>
-`).join("")}    </section>
 `;
 }
 
@@ -603,6 +578,8 @@ const MEDIA = JSON.parse(rd("scripts/hurfi-pages/content/case-media.json"));
 const HOME = homeBlocks({ E, T, hrefOf, CASES, BRAND, MEDIA, CTA: C.OFFER.button });
 // services hub: replaces <div data-services-page></div> in services/index.html
 const SERVICES_PAGE = servicesBlocks({ E, T, hrefOf, CASES, MEDIA, STATS: C.STATS, STATS_NOTE: C.STATS_NOTE, PRICING: C.PRICING, CTA: C.OFFER.button });
+// projects page: replaces <div data-projects-top></div> and <div data-projects-end></div> in projects/index.html
+const PROJECTS = projectsBlocks({ E, T, hrefOf, CASES, CTA: C.OFFER.button, imgSize: (p) => imgSize(path.join(ROOT, p)) }), PROJECTS_LD = projectsLd({ SITE, hrefOf, CASES });
 // about page: replaces <div data-about-top></div> and <div data-about-end></div> in about/index.html
 const ABOUT = aboutBlocks({ E, T, hrefOf, CASES, STATS: C.STATS, STATS_NOTE: C.STATS_NOTE, ADDRESS: C.ADDRESS, CTA: C.OFFER.button, readFile: (p) => fs.readFileSync(path.join(ROOT, p)) }), ABOUT_LD = aboutLd({ SITE, hrefOf });
 const SERVICES_FAQ = servicesFaq({ E, hrefOf }), SERVICES_LD = servicesLd({ SERVICES, PRICING: C.PRICING, SITE, hrefOf });
@@ -662,10 +639,9 @@ function transform(html, url, L, enHtml, zhHtml) {
   if (url === "/") h = h.replace("</head>", '  <link rel="stylesheet" href="/assets/css/home.css?v=1">\n</head>');
   if (url === "/about/") h = h.replace("</head>", () => `  <link rel="stylesheet" href="/assets/css/about.css?v=1">\n  <script type="application/ld+json">${JSON.stringify(ABOUT_LD(L)).replace(/<\//g, "<\\/")}</script>\n</head>`);
   if (url === "/services/") h = h.replace("</head>", () => '  <link rel="stylesheet" href="/assets/css/services.css?v=1">\n' + SERVICES_LD(L).map((o) => `  <script type="application/ld+json">${JSON.stringify(o).replace(/<\//g, "<\\/")}</script>\n`).join("") + "</head>");
-  // /projects/: the case cards use the case-study styles and script (hover previews)
-  if (url === "/projects/" && !h.includes("case-study.css")) h = h.replace("</head>", '  <link rel="stylesheet" href="/assets/css/case-study.css?v=1">\n</head>');
+  if (url === "/projects/") h = h.replace("</head>", () => '  <link rel="stylesheet" href="/assets/css/projects.css?v=1">\n' + PROJECTS_LD(L).map((o) => `  <script type="application/ld+json">${JSON.stringify(o).replace(/<\//g, "<\\/")}</script>\n`).join("") + "</head>");
   let b = bodyPart;
-  if (url === "/projects/" && !b.includes("case-study.js")) b = b.replace(/<\/body>/, '  <script src="/assets/js/case-study.js?v=1" defer></script>\n</body>');
+  if (url === "/projects/") b = b.replace(/<\/body>/, '  <script src="/assets/js/projects-motion.js?v=1" defer></script>\n</body>');
   if (url === "/") b = b.replace(/<\/body>/, '  <script src="/assets/js/home-motion.js?v=1" defer></script>\n</body>');
   if (url === "/about/") b = b.replace(/<\/body>/, '  <script src="/assets/js/about-motion.js?v=1" defer></script>\n</body>');
   if (url === "/services/") b = b.replace(/<\/body>/, '  <script src="/assets/js/services-motion.js?v=1" defer></script>\n</body>');
@@ -707,8 +683,10 @@ function transform(html, url, L, enHtml, zhHtml) {
     m = replaceBlock(m, /<section class="rk-consult"[^>]*>/, "section", "");
     // Squoobee case study and feedback (projects), cards on home and website development
     if (url === "/projects/") {
-      m = m.replace(/(<section class="proof-band")/, (x) => caseHub(L) + x);
-      if (FEED.length && !m.includes('class="brief hx-feedback"')) m = m.replace(/(<section class="proof-band")/, (x) => feedbackBlock(L) + x);
+      for (const k of ["top", "end"]) {
+        if (!m.includes(`data-projects-${k}`)) throw new Error(`projects/index.html lost its <div data-projects-${k}></div>`);
+        m = m.replace(new RegExp(`[ \\t]*<div data-projects-${k}></div>\\n?`), () => PROJECTS[k](L));
+      }
     }
     if (url === "/") {
       m = m.replace(/(<section class="rk-services")/, (x) => HOME.workBlock(L) + x);

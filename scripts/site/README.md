@@ -27,6 +27,7 @@ languages as static HTML (header language links, footer, consultation form, stat
 pricing, comparison, case study, client feedback), plus canonical, hreflang (zh-CN, en,
 x-default → zh-CN), Open Graph, JSON-LD, `sitemap.xml` and `llms.txt`.
 
+- `projects-blocks.mjs`: the Projects page in both languages (hero, project panels, table, reports, questions and their structured data). Styles in `assets/css/projects.css`, motion in `assets/js/projects-motion.js`. Client logos and client words stay in `projects/index.html`.
 - `about-blocks.mjs`: the About page in both languages (team, promises, posts, offices). Styles in `assets/css/about.css`, motion in `assets/js/about-motion.js`. The Hostinger partner card stays in `about/index.html`.
 - **Services hub:** `/services/` and `/en/services/` get their hero, services, projects, process and guides from
   `services-blocks.mjs` (text in both languages). Questions and answers, and the matching structured data: `services-faq.mjs`. Feedback stays in `services/index.html`.
