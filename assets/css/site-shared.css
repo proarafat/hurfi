@@ -46,7 +46,6 @@ html[lang="zh-CN"] p, html[lang="zh-CN"] li{line-height: 1.75;}
 .hx-compare-table td.is-no{color: rgba(232, 237, 245, 0.55);}
 .hx-compare-table tbody tr:last-child th, .hx-compare-table tbody tr:last-child td{border-bottom: 0;}
 .sr-only{position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;}
-.hx-case-kicker{margin: 0; color: #7dbaff; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;}
 .hx-case-link{color: #7dbaff; font-weight: 700; text-decoration: none;}
 .hx-case-link:hover{color: #fff;}
 .hx-contact-line{margin: 1rem 0 0.5rem; color: rgba(232, 237, 245, 0.78); font-size: 0.92rem;}
@@ -78,11 +77,6 @@ html, body{overflow-x: clip;}
 .cs-card strong{color: #fff; font-size: 1.12rem;}
 .cs-card-body > span:last-child{color: rgba(232, 237, 245, 0.74); font-size: 0.92rem; line-height: 1.5;}
 .cs-all{margin-top: 1.2rem; text-align: center;}
-.brief.cs-hub{padding-top: 3rem;}
-.cs-hub > p{max-width: 44rem;}
-.cs-group{margin: 2rem 0 0;}
-.cs-group h3{margin: 0; color: #fff; font-size: 1.2rem; text-align: left;}
-.cs-group > p{margin: 0.3rem 0 0; color: rgba(232, 237, 245, 0.7); font-size: 0.95rem; text-align: left;}
 @media (max-width: 960px){.cs-cards, .cs-cards--3{grid-template-columns: repeat(2, minmax(0, 1fr));}}
 @media (max-width: 560px){.cs-cards, .cs-cards--3{grid-template-columns: 1fr;}}
 .ck-bar{position: fixed; left: 0; right: 0; bottom: 0; z-index: 72; display: flex; align-items: center; justify-content: center; gap: 0.6rem 1.5rem; padding: 0.55rem 1.25rem calc(0.55rem + env(safe-area-inset-bottom)); border-top: 1px solid rgba(255, 255, 255, 0.12); background: #10141c; color: #e8edf5; font-size: 0.9rem; line-height: 1.45;}
