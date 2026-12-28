@@ -687,6 +687,8 @@ html[lang^="zh"] body[data-page="services"] .svx-hero h1{font-size: clamp(2rem, 
 .svx-hero h1 span{display: inline-block;}
 .svx-lead{max-width: 32rem; margin: 1.5rem 0 0; color: rgba(232, 237, 245, 0.82); font-size: clamp(1.05rem, 1.4vw, 1.2rem); line-height: 1.6;}
 .svx-actions{display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem;}
+@media (max-width: 480px){.svx-actions{flex-wrap: nowrap; gap: 0.5rem;}
+.svx-actions .svx-btn{flex: 1 1 auto; justify-content: center; padding-inline: 0.7rem; font-size: clamp(0.74rem, 3.6vw, 0.95rem); white-space: nowrap;}}
 .svx-wall{display: grid; gap: 14px; margin-inline: calc(-1 * var(--edge)); overflow: hidden;}
 .svx-wall-run{display: flex; gap: 14px; width: max-content; animation: svx-side 60s linear infinite;}
 .svx-wall-col:nth-child(2){display: none;}
@@ -734,14 +736,16 @@ html[lang^="zh"] .svx-pick strong{letter-spacing: 0;}
 .svx-ch h3{margin: 0; color: #fff; font-size: clamp(1.75rem, 3vw, 2.6rem); font-weight: 700; line-height: 1.08; letter-spacing: -0.04em; text-wrap: balance;}
 html[lang^="zh"] .svx-ch h3{line-height: 1.25; letter-spacing: 0;}
 .svx-price{margin: 0.7rem 0 0; color: #8ec3ff; font-weight: 700;}
-.svx-ch-text > div:last-child > p:first-child{margin: 0; font-size: 1.12rem; line-height: 1.62; color: rgba(240, 244, 250, 0.9);}
+.svx-ch-text > div:nth-child(2) > p:first-child{margin: 0; font-size: 1.12rem; line-height: 1.62; color: rgba(240, 244, 250, 0.9);}
 .svx-ch-text ul{display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 0.65rem 1.6rem; margin: 1.4rem 0 0; padding: 0; list-style: none;}
 .svx-ch-text li{position: relative; padding-left: 1.6rem; line-height: 1.45;}
 .svx-ch-text li::before{content: ""; position: absolute; left: 0; top: 0.36em; width: 0.8rem; height: 0.42rem; border: solid #00b872; border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg);}
 .svx-proof{margin: 1.3rem 0 0; color: rgba(232, 237, 245, 0.72);}
 .svx-proof a{color: #8ec3ff; font-weight: 600;}
-.svx-ch-text .svx-btn{margin-top: 1.7rem;}
-@media (min-width: 760px){.svx-ch-text{grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: 2.5rem;}}
+.svx-ch-text .svx-btn{justify-self: start; align-self: start; margin-top: 0.5rem;}
+@media (min-width: 760px){.svx-ch-text{grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 1.4rem 2.5rem;}
+.svx-ch-text > div:nth-child(2){grid-column: 2; grid-row: 1 / 3;}
+.svx-ch-text .svx-btn{grid-column: 1; grid-row: 2; margin-top: 0;}}
 @media (min-width: 1080px){.svx-grid{display: grid; grid-template-columns: 232px minmax(0, 1fr); gap: 56px;}
 .svx-chs{margin-top: 0;}
 .svx-rail ul{position: sticky; top: 118px; display: grid; gap: 0; margin: 0; padding: 0; overflow: visible;}
@@ -787,6 +791,9 @@ html[lang^="zh"] .svx-ch h3{line-height: 1.25; letter-spacing: 0;}
 .svx-filter{display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 2rem;}
 .svx-filter[hidden]{display: none;}
 .svx-filter button{min-height: 46px; padding: 0 1.25rem; border: 1.5px solid #b9cbe6; border-radius: 999px; background: transparent; color: #111827; font: inherit; font-weight: 600; cursor: pointer; transition: background 0.2s ease, color 0.2s ease;}
+@media (max-width: 759px){.svx-filter{flex-wrap: nowrap; margin-inline: calc(var(--edge) * -1); padding: 4px var(--edge); overflow-x: auto; overscroll-behavior-x: contain; scroll-padding-inline: var(--edge); -webkit-overflow-scrolling: touch; scrollbar-width: none;}
+.svx-filter::-webkit-scrollbar{display: none;}
+.svx-filter button{flex: none; white-space: nowrap;}}
 .svx-filter button:hover{border-color: #0062d1;}
 .svx-filter button[aria-pressed="true"]{background: #111827; border-color: #111827; color: #fff;}
 .svx-cards{display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 2.4rem 1.4rem; margin: 2rem 0 2.8rem; padding: 0; list-style: none;}
@@ -838,7 +845,7 @@ html[lang^="zh"] .svx-ch h3{line-height: 1.25; letter-spacing: 0;}
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://hurfi.com/#professionalservice","name":"Hurfi Global","url":"https://hurfi.com","email":"yasir@hurfi.com","telephone":"+8617792239260","description":"Hurfi Global helps Chinese manufacturers, suppliers, and B2B companies build a strong digital presence through websites, SEO, digital marketing, and social media management — helping them become more visible, trusted, and scalable globally.","areaServed":{"@type":"Country","name":"China"},"address":[{"@type":"PostalAddress","streetAddress":"Colony Chokforid Road","addressLocality":"Bogura","addressCountry":"BD"},{"@type":"PostalAddress","streetAddress":"Dongxiang Road, Chang'an District","addressLocality":"Xi'an","addressRegion":"Shaanxi","postalCode":"710129","addressCountry":"CN"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Hurfi Global services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website Development","serviceType":"Website Development","audience":{"@type":"BusinessAudience","audienceType":"Chinese manufacturers, Chinese suppliers, Chinese exporters, and Chinese B2B companies"},"provider":{"@id":"https://hurfi.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"SEO","serviceType":"SEO","audience":{"@type":"BusinessAudience","audienceType":"Chinese manufacturers, Chinese suppliers, Chinese exporters, and Chinese B2B companies"},"provider":{"@id":"https://hurfi.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Digital Marketing","serviceType":"Digital Marketing","audience":{"@type":"BusinessAudience","audienceType":"Chinese manufacturers, Chinese suppliers, Chinese exporters, and Chinese B2B companies"},"provider":{"@id":"https://hurfi.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Social Media Management","serviceType":"Social Media Management","audience":{"@type":"BusinessAudience","audienceType":"Chinese manufacturers, Chinese suppliers, Chinese exporters, and Chinese B2B companies"},"provider":{"@id":"https://hurfi.com/#organization"}}}]}}</script>
   <!-- hurfi:gen:jsonld:end -->
 <script>var _hmt=_hmt||[];(function(){var h=location.hostname;if(h!=="hurfi.com"&&h!=="www.hurfi.com")return;function go(){var hm=document.createElement("script");hm.async=true;hm.src="https://hm.baidu.com/hm.js?5e1db8368a36ab2ad2b2d0d609dfad52";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);}function ok(){try{var c=JSON.parse(localStorage.getItem("hurfi-consent"));return !!c&&c.v==="yes"&&Date.now()-c.t<31536e6}catch(e){return false}}if(ok())go();else addEventListener("hurfi-consent",go,{once:true});})();</script>
-  <link rel="preload" href="/assets/css/services.css?v=e0f7e63176" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/services.css?v=e0f7e63176"></noscript>
+  <link rel="preload" href="/assets/css/services.css?v=e1a439b2b4" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/css/services.css?v=e1a439b2b4"></noscript>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","@id":"https://hurfi.com/services/#services","name":"Hurfi Global 的五项服务","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Service","@id":"https://hurfi.com/services/website-development/#service-summary","name":"外贸网站建设","description":"一个清楚展示产品、产能和资质的B2B网站，买家可以方便地向您询价。","url":"https://hurfi.com/services/website-development/","provider":{"@id":"https://hurfi.com/#organization"},"areaServed":{"@type":"Country","name":"中国"},"offers":{"@type":"Offer","priceCurrency":"CNY","url":"https://hurfi.com/services/website-development/","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"CNY","minPrice":7999}}}},{"@type":"ListItem","position":2,"item":{"@type":"Service","@id":"https://hurfi.com/services/seo/#service-summary","name":"谷歌SEO","description":"让海外买家在谷歌和AI搜索工具中，通过参数、应用场景和产品类型找到您。","url":"https://hurfi.com/services/seo/","provider":{"@id":"https://hurfi.com/#organization"},"areaServed":{"@type":"Country","name":"中国"},"offers":{"@type":"Offer","priceCurrency":"CNY","url":"https://hurfi.com/services/seo/","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"CNY","minPrice":3800,"unitCode":"MON"}}}},{"@type":"ListItem","position":3,"item":{"@type":"Service","@id":"https://hurfi.com/services/digital-marketing/#service-summary","name":"数字营销与广告","description":"以获取询盘为目标的搜索、内容和付费广告。花费与效果直接来自您自己的广告账户。","url":"https://hurfi.com/services/digital-marketing/","provider":{"@id":"https://hurfi.com/#organization"},"areaServed":{"@type":"Country","name":"中国"},"offers":{"@type":"Offer","priceCurrency":"CNY","url":"https://hurfi.com/services/digital-marketing/","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"CNY","minPrice":3000,"unitCode":"MON"}}}},{"@type":"ListItem","position":4,"item":{"@type":"Service","@id":"https://hurfi.com/services/social-media-management/#service-summary","name":"海外社媒运营","description":"有计划地发布真实的生产、工程和团队内容。每一条内容都由您的团队确认后再发布。","url":"https://hurfi.com/services/social-media-management/","provider":{"@id":"https://hurfi.com/#organization"},"areaServed":{"@type":"Country","name":"中国"},"offers":{"@type":"Offer","priceCurrency":"CNY","url":"https://hurfi.com/services/social-media-management/","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"CNY","minPrice":2800,"unitCode":"MON"}}}},{"@type":"ListItem","position":5,"item":{"@type":"Service","@id":"https://hurfi.com/services/green-export-marketing/#service-summary","name":"绿色出海营销","description":"用可持续发展页面，向欧盟买家展示工厂已有的证书和经核查的数据。我们负责呈现证明，不负责核查碳数据。","url":"https://hurfi.com/services/green-export-marketing/","provider":{"@id":"https://hurfi.com/#organization"},"areaServed":{"@type":"Country","name":"中国"},"offers":{"@type":"Offer","priceCurrency":"CNY","url":"https://hurfi.com/services/green-export-marketing/","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"CNY","minPrice":7999}}}}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://hurfi.com/services/#faq","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"Hurfi Global 提供哪些服务？","acceptedAnswer":{"@type":"Answer","text":"Hurfi Global 为中国制造商、供应商和出口企业提供五项服务：外贸网站建设、谷歌SEO、数字营销与谷歌广告、海外社媒运营和绿色出海营销。每项服务都可以单独购买，也可以组合使用。"}},{"@type":"Question","name":"工厂做外贸推广，应该先做哪一项？","acceptedAnswer":{"@type":"Answer","text":"先看买家在哪一步流失。有访问却没有询盘，先做网站；在谷歌上搜不到您，先做SEO；希望更早收到询盘，先做广告；领英主页是空的，先做社媒；欧盟买家索要碳数据或证书，先做绿色出海营销。"}},{"@type":"Question","name":"做谷歌SEO或广告之前，一定要重新建站吗？","acceptedAnswer":{"@type":"Answer","text":"不一定。SEO和广告都会把买家带到您的网站，所以网站要讲清楚产品和资质，并让买家方便询价。我们会先查看您现有的网站，再告诉您适合改进还是新建。"}},{"@type":"Question","name":"外贸企业做谷歌SEO和谷歌广告，有什么区别？","acceptedAnswer":{"@type":"Answer","text":"SEO是优化网站页面，让买家在谷歌的自然搜索结果中找到您，需要持续投入，优化好的页面之后仍然有用。谷歌广告按点击付费，可以更早带来访问，停止投放后展示也随之停止。不少出口企业会两者同时做。"}},{"@type":"Question","name":"外贸独立站和阿里巴巴国际站，哪个更适合工厂？","acceptedAnswer":{"@type":"Answer","text":"两者作用不同。国际站面向已经在平台上找货的买家；独立站可以被谷歌搜索到，按您自己的方式展示工厂，询盘直接发给您。很多制造企业两者都在用。"}},{"@type":"Question","name":"外贸网站、谷歌SEO和海外推广多少钱？","acceptedAnswer":{"@type":"Answer","text":"Hurfi Global 的起步价：外贸独立站 ¥7,999（一次性），谷歌SEO每月 ¥3,800，谷歌广告代运营每月 ¥3,000（广告费另计），海外社媒运营每月 ¥2,800，绿色出海营销 ¥7,999（一次性）。具体报价视项目范围而定，开工前书面确认。"}},{"@type":"Question","name":"需要签长期合同吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。按月的服务可以按月、按季或按年付费，没有长期合约，可随时取消。"}},{"@type":"Question","name":"咨询是免费的吗？","acceptedAnswer":{"@type":"Answer","text":"是的，并包含免费美国买家视角诊断：我们以美国买家的视角检查您的网站和阿里巴巴或中国制造网店铺，并给出3条您可以自己改进的建议。预约免费咨询。"}},{"@type":"Question","name":"外贸推广多久能收到海外询盘？","acceptedAnswer":{"@type":"Answer","text":"取决于产品、目标市场、竞争情况和网站现状。广告上线后可以较早带来访问；SEO需要持续投入，竞争激烈的关键词见效更慢。我们不承诺具体时间，只根据数据如实汇报。"}},{"@type":"Question","name":"你们保证谷歌排名或询盘数量吗？","acceptedAnswer":{"@type":"Answer","text":"不保证。排名和询盘数量受竞争、谷歌算法变化、产品价格和贵司回复速度等因素影响。我们会书面约定工作内容，并如实汇报进展。"}},{"@type":"Question","name":"能让买家在 ChatGPT 等AI搜索工具中找到我们吗？","acceptedAnswer":{"@type":"Answer","text":"这是我们SEO工作的一部分。我们会把问答、参数和结构化数据写清楚，方便AI搜索工具读取和引用。AI工具的回答不受任何服务商控制，因此我们不保证一定被提及。"}},{"@type":"Question","name":"Hurfi Global 适合哪些企业？","acceptedAnswer":{"@type":"Answer","text":"适合面向海外买家的中国制造商、供应商、出口企业和B2B公司。我们的工作围绕海外买家发询盘前如何考察供应商展开。可以查看我们服务的行业。"}},{"@type":"Question","name":"可以用中文沟通吗？","acceptedAnswer":{"@type":"Answer","text":"可以。团队位于西安，提供中英文双语服务，以人民币报价；面向买家的内容用英文撰写。"}},{"@type":"Question","name":"你们做百度SEO吗？","acceptedAnswer":{"@type":"Answer","text":"不做。我们的SEO服务面向谷歌和海外买家。如果您的客户在国内、主要使用百度搜索，则需要另外制定百度方案。"}}]}</script>
 </head>
@@ -905,8 +912,8 @@ html[lang^="zh"] .svx-ch h3{line-height: 1.25; letter-spacing: 0;}
               <div><h3 id="website-title">外贸网站建设</h3><p class="svx-price">¥7,999 起（一次性）</p></div>
               <div><p>一个清楚展示产品、产能和资质的B2B网站，买家可以方便地向您询价。</p>
               <ul><li>B2B网站与企业官网</li><li>产品展示页面</li><li>营销落地页</li><li>手机与电脑都好用</li></ul>
-              <p class="svx-proof">相关案例 <a href="/projects/squoobee/">Squoobee</a>、<a href="/projects/get-a-drip-manila/">Get A Drip Manila</a>、<a href="/projects/cendria-health/">Cendria Health</a></p>
-              <a class="svx-btn" href="/services/website-development/">了解外贸网站建设</a></div>
+              <p class="svx-proof">相关案例 <a href="/projects/squoobee/">Squoobee</a>、<a href="/projects/get-a-drip-manila/">Get A Drip Manila</a>、<a href="/projects/cendria-health/">Cendria Health</a></p></div>
+              <a class="svx-btn" href="/services/website-development/">了解外贸网站建设</a>
             </div>
           </article>
           <article class="svx-ch svx-ch--seo" id="seo" aria-labelledby="seo-title">
@@ -917,8 +924,8 @@ html[lang^="zh"] .svx-ch h3{line-height: 1.25; letter-spacing: 0;}
             <div class="svx-ch-text">
               <div><h3 id="seo-title">谷歌SEO</h3><p class="svx-price">¥3,800/月 起</p></div>
               <div><p>让海外买家在谷歌和AI搜索工具中，通过参数、应用场景和产品类型找到您。</p>
-              <ul><li>技术SEO与页面优化</li><li>国际SEO</li><li>本地SEO</li><li>面向B2B行业的SEO</li></ul>
-              <a class="svx-btn" href="/services/seo/">了解谷歌SEO</a></div>
+              <ul><li>技术SEO与页面优化</li><li>国际SEO</li><li>本地SEO</li><li>面向B2B行业的SEO</li></ul></div>
+              <a class="svx-btn" href="/services/seo/">了解谷歌SEO</a>
             </div>
           </article>
           <article class="svx-ch svx-ch--marketing" id="marketing" aria-labelledby="marketing-title">
@@ -931,8 +938,8 @@ html[lang^="zh"] .svx-ch h3{line-height: 1.25; letter-spacing: 0;}
               <div><h3 id="marketing-title">数字营销与广告</h3><p class="svx-price">¥3,000/月 起（广告费另计）</p></div>
               <div><p>以获取询盘为目标的搜索、内容和付费广告。花费与效果直接来自您自己的广告账户。</p>
               <ul><li>搜索营销</li><li>付费广告投放</li><li>内容策略</li><li>面向制造企业的获客</li></ul>
-              <p class="svx-proof">相关案例 <a href="/projects/ieye-magnet/">iEye Magnet</a>、<a href="/projects/bwba/">BWBA</a></p>
-              <a class="svx-btn" href="/services/digital-marketing/">了解数字营销</a></div>
+              <p class="svx-proof">相关案例 <a href="/projects/ieye-magnet/">iEye Magnet</a>、<a href="/projects/bwba/">BWBA</a></p></div>
+              <a class="svx-btn" href="/services/digital-marketing/">了解数字营销</a>
             </div>
           </article>
           <article class="svx-ch svx-ch--social" id="social" aria-labelledby="social-title">
@@ -944,8 +951,8 @@ html[lang^="zh"] .svx-ch h3{line-height: 1.25; letter-spacing: 0;}
               <div><h3 id="social-title">海外社媒运营</h3><p class="svx-price">¥2,800/月 起</p></div>
               <div><p>有计划地发布真实的生产、工程和团队内容。每一条内容都由您的团队确认后再发布。</p>
               <ul><li>内容规划</li><li>LinkedIn运营</li><li>B2B行业内容</li><li>品牌故事</li></ul>
-              <p class="svx-proof">相关案例 <a href="/projects/squoobee/">Squoobee</a></p>
-              <a class="svx-btn" href="/services/social-media-management/">了解海外社媒运营</a></div>
+              <p class="svx-proof">相关案例 <a href="/projects/squoobee/">Squoobee</a></p></div>
+              <a class="svx-btn" href="/services/social-media-management/">了解海外社媒运营</a>
             </div>
           </article>
           <article class="svx-ch svx-ch--green" id="green" aria-labelledby="green-title">
@@ -957,8 +964,8 @@ html[lang^="zh"] .svx-ch h3{line-height: 1.25; letter-spacing: 0;}
             <div class="svx-ch-text">
               <div><h3 id="green-title">绿色出海营销</h3><p class="svx-price">¥7,999 起（一次性）</p></div>
               <div><p>用可持续发展页面，向欧盟买家展示工厂已有的证书和经核查的数据。我们负责呈现证明，不负责核查碳数据。</p>
-              <ul><li>可持续发展页面</li><li>证书库</li><li>碳与能耗数据模块</li><li>绿色SEO</li></ul>
-              <a class="svx-btn" href="/services/green-export-marketing/">了解绿色出海营销</a></div>
+              <ul><li>可持续发展页面</li><li>证书库</li><li>碳与能耗数据模块</li><li>绿色SEO</li></ul></div>
+              <a class="svx-btn" href="/services/green-export-marketing/">了解绿色出海营销</a>
             </div>
           </article>
           </div>
@@ -1266,7 +1273,7 @@ html[lang^="zh"] .svx-ch h3{line-height: 1.25; letter-spacing: 0;}
 })();
 </script>
 <script src="/assets/js/site.js?v=76720cb174" defer></script>
-  <script src="/assets/js/services-motion.js?v=21eade4472" defer></script>
+  <script src="/assets/js/services-motion.js?v=13d6237bd5" defer></script>
 <script>
   (function () {
     var key = "hurfi-en-bar-closed";

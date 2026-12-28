@@ -30,6 +30,8 @@
     if (!b) return;
     var kind = b.getAttribute("data-filter"), before = cards.map(function (c) { return c.hidden ? null : c.getBoundingClientRect(); });
     buttons.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+    // phones: the filter row scrolls sideways, so bring the chosen button to the middle
+    if (bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: b.offsetLeft - bar.offsetLeft - (bar.clientWidth - b.offsetWidth) / 2, behavior: still ? "auto" : "smooth" });
     cards.forEach(function (c) { c.hidden = kind !== "all" && c.getAttribute("data-kind").split(" ").indexOf(kind) < 0; });
     if (window.ScrollTrigger) window.ScrollTrigger.refresh();
     if (still || !cards[0].animate) return;
