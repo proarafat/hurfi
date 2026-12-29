@@ -3,13 +3,13 @@
  "site": "https://hurfi.com",
  "submitted": {
   "https://hurfi.com/": {
-   "hash": "8d26f82c4c83b02f4aa507dacb83207b5961ab01",
-   "at": "2026-12-25",
+   "hash": "c28eb186b61a294ea392d795964150ffc126f3a1",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/about/": {
-   "hash": "c5adeeb4085d88245720cbe51e986d82bc71f060",
-   "at": "2026-12-20",
+   "hash": "7803fa5c031adac9644e78c4fcaf62054c68d450",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/book-consultation/": {
@@ -228,33 +228,33 @@
    "source": "github-actions"
   },
   "https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/": {
-   "hash": "69e75a79a71686601821723caa238ab03e56be8c",
-   "at": "2026-12-16",
+   "hash": "57e73f924a632385fcf2a99b798f07a0c66fbb12",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/certifications-page-for-export-websites/": {
-   "hash": "5c818a5f297a90eb7a900fb8c3c40d23136d7cf6",
-   "at": "2026-12-16",
+   "hash": "4bb57d0295422b62092842d06a31084101696625",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/china-export-markets-2025/": {
-   "hash": "751e97b804754f62d4da5c6a537449eab368d07d",
-   "at": "2026-12-16",
+   "hash": "c169c8a96e0e3d55461a9e266c23f5c8e64f1b00",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/choosing-an-export-marketing-agency/": {
-   "hash": "30252b08da9c5a627666f0121a7db994943581b4",
-   "at": "2026-12-16",
+   "hash": "63e27aa5b616a904f7daa52f33e2888313f51d94",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/cnc-machining-quote-comparison/": {
-   "hash": "03aeb4e8def67bc6ce07f200225da4c0b0fedf41",
-   "at": "2026-12-16",
+   "hash": "c7908009f81236e93fc82ad0120ca473ad9bab5d",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/commercial-energy-storage-procurement/": {
-   "hash": "7ba8fdc6b7f36018ca1044da9bce380d6cd20564",
-   "at": "2026-12-17",
+   "hash": "cb631b0f5a4fc85df1a9ea233a8dcea7f56bdd0a",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/export-website-speed-for-overseas-buyers/": {
@@ -608,8 +608,8 @@
    "source": "github-actions"
   },
   "https://hurfi.com/projects/": {
-   "hash": "cc388ddec093db67ce5d4164918c0b1c6c90a265",
-   "at": "2026-12-20",
+   "hash": "5232649a1ce6d42e8fd78318d895f7ba7c3859b9",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/refund-policy/": {
@@ -628,8 +628,8 @@
    "source": "github-actions"
   },
   "https://hurfi.com/services/": {
-   "hash": "7fea2bf5de2e8cf022448f05c72095c7e7dcabc5",
-   "at": "2026-12-20",
+   "hash": "f2bef665fb04e7a70693ecc0376455309f270b6f",
+   "at": "2026-12-29",
    "source": "github-actions"
   },
   "https://hurfi.com/services/digital-marketing/": {
@@ -744,36 +744,6 @@
   }
  },
  "pending": [
-  {
-   "url": "https://hurfi.com/insights/ce-marking-for-chinese-manufacturers/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/certifications-page-for-export-websites/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/china-export-markets-2025/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/choosing-an-export-marketing-agency/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/cnc-machining-quote-comparison/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/commercial-energy-storage-procurement/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
   {
    "url": "https://hurfi.com/insights/export-website-speed-for-overseas-buyers/",
    "reason": "resend",
@@ -1137,7 +1107,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-28",
+ "quotaUsedUpOn": "2026-12-29",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1458,17 +1428,27 @@
    "remain": 0,
    "stillQueued": 78,
    "calls": 1
+  },
+  {
+   "date": "2026-12-29",
+   "queued": 82,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 72,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-28T08:23:51.918Z",
-  "date": "2026-12-28",
-  "queued": 88,
+  "at": "2026-12-29T08:30:41.438Z",
+  "date": "2026-12-29",
+  "queued": 82,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 78,
+  "stillQueued": 72,
   "calls": 1
  }
 }
