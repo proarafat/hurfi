@@ -308,33 +308,33 @@
    "source": "github-actions"
   },
   "https://hurfi.com/insights/pdf-catalogue-to-product-pages/": {
-   "hash": "9a46c4bb545ec46abe41b7121dbedcd337da991c",
-   "at": "2026-12-18",
+   "hash": "e6a1776aff46226ae735faa430d2f2cabdeaee00",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/shipping-logistics-page-for-exporters/": {
-   "hash": "6fea33f1b13cac104e968c5ed2a384b15a6f73c0",
-   "at": "2026-12-18",
+   "hash": "9badafda84ce09fb6b18e4d2dde1ca769927aed2",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/standing-out-in-an-industrial-cluster/": {
-   "hash": "d46f179cc65471e465290b3bdefd768c5c1abc2b",
-   "at": "2026-12-18",
+   "hash": "e5b5c950ab74459f9d0aa276dfe9c88f008022e6",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/": {
-   "hash": "a1e94bc7c9d91f059528fd393955eacd43c3f198",
-   "at": "2026-12-18",
+   "hash": "bfff356817f1dcb23f1fb4b4177c4aec6496c15c",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/what-is-an-oem-manufacturer/": {
-   "hash": "f389ceec97598d99085668de6a5bf30214d27386",
-   "at": "2026-12-18",
+   "hash": "b2fa93586743954a1038e7179a8d979613d07fca",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/insights/what-is-international-seo/": {
-   "hash": "fe3888652a6e768a1a5de313e56c8c15dfccd038",
-   "at": "2026-12-18",
+   "hash": "e1eb06e8351138b63d11bb6f48bf68718474326d",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/": {
@@ -343,23 +343,23 @@
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/": {
-   "hash": "5e4c95b352cac13f7c0c1e3e6b67328ecba28797",
-   "at": "2026-12-18",
+   "hash": "9d73c566d5f322a8dd7404dfcfb3591230cefc6a",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/anhui/": {
-   "hash": "b9b0ff301134951845e627d348c80ed9d174cd64",
-   "at": "2026-12-18",
+   "hash": "f2ce74b6cdf8f607533d9cb797f575b0152c7beb",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/beijing/": {
-   "hash": "737879da772cb05f3af59b8703e7b1f153878e68",
-   "at": "2026-12-19",
+   "hash": "f7518c215a0b6a15d26eaf314b39a8a8ee02a620",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/changsha/": {
-   "hash": "6d23866ad13640f49b3e4588c17877efc38cada7",
-   "at": "2026-12-19",
+   "hash": "b3c4b3958549228afdb36960c9fb828a8fab1dcc",
+   "at": "2026-12-31",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/changzhou/": {
@@ -745,56 +745,6 @@
  },
  "pending": [
   {
-   "url": "https://hurfi.com/insights/pdf-catalogue-to-product-pages/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/shipping-logistics-page-for-exporters/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/standing-out-in-an-industrial-cluster/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/trade-show-follow-up-for-manufacturers/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/what-is-an-oem-manufacturer/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/insights/what-is-international-seo/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/anhui/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/beijing/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/changsha/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
    "url": "https://hurfi.com/locations/china/changzhou/",
    "reason": "resend",
    "since": "2026-12-20"
@@ -1057,7 +1007,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-30",
+ "quotaUsedUpOn": "2026-12-31",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1398,17 +1348,27 @@
    "remain": 0,
    "stillQueued": 62,
    "calls": 1
+  },
+  {
+   "date": "2026-12-31",
+   "queued": 62,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 52,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-30T08:04:58.005Z",
-  "date": "2026-12-30",
-  "queued": 72,
+  "at": "2026-12-31T08:06:35.404Z",
+  "date": "2026-12-31",
+  "queued": 62,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 62,
+  "stillQueued": 52,
   "calls": 1
  }
 }
