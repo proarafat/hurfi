@@ -363,53 +363,53 @@
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/changzhou/": {
-   "hash": "06b5a593d13bc422c78f424fe8ca85ad30618c22",
-   "at": "2026-12-19",
+   "hash": "4cd14a291a524bc06bc14c853a34889b8a7e5069",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/chengdu/": {
-   "hash": "d4234b67f21c2a6f57b1d90f6d0687f8d66209b1",
-   "at": "2026-12-19",
+   "hash": "6153b9851bd5f9db867ce058c9e9bdb12458a1f5",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/chongqing/": {
-   "hash": "a02b693f9fe5bde73b68de1b4b5d8c9bb43a4c64",
-   "at": "2026-12-19",
+   "hash": "7ca06a490e4e441f280fcbbc58408ae3e0676de7",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/dalian/": {
-   "hash": "9fc520e5403f10dc84788f8b0e82d030750ad6f4",
-   "at": "2026-12-19",
+   "hash": "4cfff306cc31b78de39c4eed8166ac73160a319c",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/dongguan/": {
-   "hash": "91de8a8ab4b152ed83eb26fdbc29108190403249",
-   "at": "2026-12-19",
+   "hash": "360eb5a881bf0c55879db9c21be3704e99a58e7b",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/foshan/": {
-   "hash": "8eb8af045972b0a7af519d081a1c54ac68340195",
-   "at": "2026-12-19",
+   "hash": "e01fac82b0888a04364424c206b2cce6e9ac3259",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/fujian/": {
-   "hash": "0f42f25715be3725a71f826f462214d71620250d",
-   "at": "2026-12-19",
+   "hash": "c5ca0f43b9713bffac4a5152778be2b7340e34bf",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/fuzhou/": {
-   "hash": "9a23aaa7081e80dd3087b8921666b3053765dc1b",
-   "at": "2026-12-19",
+   "hash": "87a61ec9a72f56c73cb78b132d2171cc2986b8d7",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/guangdong/": {
-   "hash": "78619e402f457f635a170902948788b010c80fe7",
-   "at": "2026-12-04",
+   "hash": "6b60398e20dab1f592d71d136b19b0e02adcb266",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/guangzhou/": {
-   "hash": "d4baf817b7fb53df5882282580f24ed4f00e135d",
-   "at": "2026-12-04",
+   "hash": "94a1e704652730b0c43d5e3906f56fdf232555de",
+   "at": "2027-01-01",
    "source": "github-actions"
   },
   "https://hurfi.com/locations/china/hangzhou/": {
@@ -745,56 +745,6 @@
  },
  "pending": [
   {
-   "url": "https://hurfi.com/locations/china/changzhou/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/chengdu/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/chongqing/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/dalian/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/dongguan/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/foshan/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/fujian/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/fuzhou/",
-   "reason": "resend",
-   "since": "2026-12-20"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/guangdong/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
-   "url": "https://hurfi.com/locations/china/guangzhou/",
-   "reason": "changed",
-   "since": "2026-12-10"
-  },
-  {
    "url": "https://hurfi.com/locations/china/hangzhou/",
    "reason": "changed",
    "since": "2026-12-10"
@@ -1007,7 +957,7 @@
  ],
  "rejected": {},
  "dailyQuota": 10,
- "quotaUsedUpOn": "2026-12-31",
+ "quotaUsedUpOn": "2027-01-01",
  "runs": [
   {
    "date": "2026-11-24",
@@ -1358,17 +1308,27 @@
    "remain": 0,
    "stillQueued": 52,
    "calls": 1
+  },
+  {
+   "date": "2027-01-01",
+   "queued": 52,
+   "posted": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "remain": 0,
+   "stillQueued": 42,
+   "calls": 1
   }
  ],
  "lastRun": {
-  "at": "2026-12-31T08:06:35.404Z",
-  "date": "2026-12-31",
-  "queued": 62,
+  "at": "2027-01-01T08:36:31.479Z",
+  "date": "2027-01-01",
+  "queued": 52,
   "posted": 10,
   "accepted": 10,
   "rejected": 0,
   "remain": 0,
-  "stillQueued": 52,
+  "stillQueued": 42,
   "calls": 1
  }
 }
